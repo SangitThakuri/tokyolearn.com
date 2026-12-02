@@ -218,8 +218,8 @@ export function KanjiHighlighter() {
                   Example words
                 </p>
                 <ul className="mt-2 flex flex-col divide-y divide-slate-200 dark:divide-slate-800">
-                  {selectedEntry.examples.slice(0, 2).map((example) => (
-                    <li key={example.word} className="flex items-baseline justify-between gap-3 py-2">
+                  {selectedEntry.examples.slice(0, 2).map((example, index) => (
+                    <li key={`${example.word}-${index}`} className="flex items-baseline justify-between gap-3 py-2">
                       <span lang="ja" className="text-lg font-bold text-slate-950 dark:text-white">
                         {example.word}
                         <span className="ml-2 text-xs font-normal text-emerald-700 dark:text-emerald-400">

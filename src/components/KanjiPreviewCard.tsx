@@ -150,9 +150,9 @@ export function KanjiPreviewCard({
               Example words
             </p>
             <ul className="mt-3 flex flex-col gap-3">
-              {examples.map((example) => (
+              {examples.map((example, index) => (
                 <li
-                  key={example.word}
+                  key={`${example.word}-${index}`}
                   className="flex items-baseline justify-between gap-3 border-b border-slate-800 pb-3 last:border-0 last:pb-0"
                 >
                   <div>
