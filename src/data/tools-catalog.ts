@@ -296,6 +296,239 @@ export const TOOLS = [
         "Convert any Gregorian date into Japanese era notation with kanji numerals and kana readings. Includes Reiwa, Heisei, Showa, Taisho and Meiji.",
     },
   },
+  {
+    slug: "kanji-checklist",
+    path: toolPath("kanji-checklist"),
+    title: "N5 kanji checklist",
+    jaTitle: "N5漢字チェックリスト",
+    category: "reference-study",
+    icon: "✓",
+    summary: "A printable checklist of every JLPT N5 kanji with readings and meanings.",
+    description:
+      "Track which N5 kanji you have reviewed. Switch levels, tick characters, and print a clean checklist for offline study.",
+    keywords: ["checklist", "N5 kanji", "printable", "list", "チェックリスト", "一覧"],
+    datasetIds: ["kanji-n5", "kanji-n4", "kanji-n3", "kanji-n2", "kanji-n1"],
+    seo: {
+      title: "Printable JLPT N5 Kanji Checklist — 84 Characters",
+      description:
+        "A free printable N5 kanji checklist with readings and meanings. Track your progress across all five JLPT levels.",
+    },
+  },
+  {
+    slug: "kanji-worksheet",
+    path: toolPath("kanji-worksheet"),
+    title: "Kanji worksheet generator",
+    jaTitle: "漢字練習帳",
+    category: "reference-study",
+    icon: "✎",
+    summary: "Generate printable handwriting worksheets for any JLPT level.",
+    description:
+      "Pick a level and 10, 20 or 30 kanji. Get a print-friendly grid with each character, its reading, meaning and blank boxes for handwriting practice.",
+    keywords: ["worksheet", "handwriting", "printable", "kanji practice", "練習帳", "書き取り"],
+    datasetIds: ["kanji-n5", "kanji-n4", "kanji-n3", "kanji-n2", "kanji-n1"],
+    seo: {
+      title: "Kanji Worksheet Generator — Printable JLPT Practice Sheets",
+      description:
+        "Create free printable kanji worksheets from the N5–N1 datasets with reading, meaning and handwriting grids.",
+    },
+  },
+  {
+    slug: "daily-challenge",
+    path: toolPath("daily-challenge"),
+    title: "Daily kanji challenge",
+    jaTitle: "毎日の漢字チャレンジ",
+    category: "quizzes-games",
+    icon: "⚡",
+    summary: "Ten fresh kanji questions every day, with an automatic study streak.",
+    description:
+      "A new deterministic set of ten kanji questions each day. Finish it to log a study day and keep your streak alive — no account required.",
+    keywords: ["daily", "challenge", "kanji quiz", "streak", "毎日", "チャレンジ"],
+    datasetIds: ["kanji-n5", "kanji-n4", "kanji-n3", "kanji-n2", "kanji-n1"],
+    seo: {
+      title: "Daily Kanji Challenge — 10 Questions a Day",
+      description:
+        "Take a fresh ten-question kanji quiz every day and build a study streak, all in your browser with no account.",
+    },
+  },
+  {
+    slug: "streak-tracker",
+    path: toolPath("streak-tracker"),
+    title: "Study streak tracker",
+    jaTitle: "学習ストリーク",
+    category: "reference-study",
+    icon: "🔥",
+    summary: "Mark the days you studied and see your current and longest streaks.",
+    description:
+      "A simple five-week calendar for your Japanese study habit. Tap a day to mark it, and track current streak, longest streak and the last seven days.",
+    keywords: ["streak", "habit", "calendar", "study tracker", "ストリーク", "習慣"],
+    seo: {
+      title: "Japanese Study Streak Tracker — Build a Daily Habit",
+      description:
+        "Track your daily Japanese study streak in a simple calendar, with current streak, longest streak and weekly consistency.",
+    },
+  },
+  {
+    slug: "color-names",
+    path: toolPath("color-names"),
+    title: "Japanese color names",
+    jaTitle: "色の名前",
+    category: "reference-study",
+    icon: "色",
+    summary: "Traditional and modern Japanese colors with kanji and readings.",
+    description:
+      "Browse Japanese color words with kanji, kana readings, romaji and example phrases, grouped into basic and derived colors.",
+    keywords: ["colors", "色", "iro", "vocabulary", "色の名前"],
+    datasetIds: ["colors"],
+    seo: {
+      title: "Japanese Color Names — Kanji, Readings & Examples",
+      description:
+        "Learn Japanese color names with kanji, kana readings, romaji and example phrases, from basic colors to traditional shades.",
+    },
+  },
+  {
+    slug: "counter-reference",
+    path: toolPath("counter-reference"),
+    title: "Japanese counters",
+    jaTitle: "助数詞",
+    category: "reference-study",
+    icon: "個",
+    summary: "Counters for people, objects, animals and more, with examples.",
+    description:
+      "Look up Japanese counter suffixes by group, with readings, romaji and example phrases for counting people, objects and animals.",
+    keywords: ["counters", "助数詞", "counting", "numbers", "個"],
+    datasetIds: ["counters"],
+    seo: {
+      title: "Japanese Counters Reference — 助数詞 with Examples",
+      description:
+        "Browse Japanese counters by group with kanji, readings, romaji and example phrases for counting people, objects and animals.",
+    },
+  },
+  {
+    slug: "body-parts",
+    path: toolPath("body-parts"),
+    title: "Japanese body parts",
+    jaTitle: "体の部位",
+    category: "reference-study",
+    icon: "体",
+    summary: "Head-to-toe body vocabulary with kanji, readings and examples.",
+    description:
+      "Learn the Japanese words for body parts with kanji, kana readings, romaji and short example phrases.",
+    keywords: ["body parts", "体", "vocabulary", "head to toe"],
+    datasetIds: ["body-parts"],
+    seo: {
+      title: "Japanese Body Parts Vocabulary — Kanji & Readings",
+      description:
+        "A searchable list of Japanese body part words with kanji, kana readings, romaji and example phrases.",
+    },
+  },
+  {
+    slug: "family-terms",
+    path: toolPath("family-terms"),
+    title: "Japanese family terms",
+    jaTitle: "家族の呼び方",
+    category: "reference-study",
+    icon: "家",
+    summary: "Immediate, extended and honorific family vocabulary.",
+    description:
+      "Look up Japanese family terms with kanji, readings and notes on when to use neutral versus honorific forms.",
+    keywords: ["family", "家族", "honorific", "vocabulary"],
+    datasetIds: ["family-terms"],
+    seo: {
+      title: "Japanese Family Terms — Kanji, Readings & Honorific Forms",
+      description:
+        "Browse Japanese family vocabulary with kanji, readings and guidance on neutral and honorific forms.",
+    },
+  },
+  {
+    slug: "time-guide",
+    path: toolPath("time-guide"),
+    title: "Japanese time expressions",
+    jaTitle: "時間の表現",
+    category: "reference-study",
+    icon: "時",
+    summary: "Hours, minutes, days, months and relative time expressions.",
+    description:
+      "A searchable guide to Japanese time words with kanji, readings, romaji and examples — from 時 and 分 to 昨日 and 来週.",
+    keywords: ["time", "時間", "days", "months", "relative time"],
+    datasetIds: ["time-directions"],
+    seo: {
+      title: "Japanese Time Expressions — Hours, Days & Months",
+      description:
+        "Learn Japanese time vocabulary with kanji, kana readings and examples for hours, minutes, days, months and relative time.",
+    },
+  },
+  {
+    slug: "direction-words",
+    path: toolPath("direction-words"),
+    title: "Japanese direction words",
+    jaTitle: "方向の言葉",
+    category: "reference-study",
+    icon: "向",
+    summary: "Left, right, up, down, inside, outside and compass directions.",
+    description:
+      "Learn Japanese directional and positional words with kanji, readings, romaji and example phrases.",
+    keywords: ["directions", "方向", "left right", "位置", "compass"],
+    datasetIds: ["time-directions"],
+    seo: {
+      title: "Japanese Direction Words — Left, Right, Compass & Position",
+      description:
+        "Browse Japanese direction and position vocabulary with kanji, kana readings and example phrases.",
+    },
+  },
+  {
+    slug: "weather-vocab",
+    path: toolPath("weather-vocab"),
+    title: "Japanese weather vocabulary",
+    jaTitle: "天気の言葉",
+    category: "reference-study",
+    icon: "天",
+    summary: "Weather, seasons and temperature words with example phrases.",
+    description:
+      "Learn Japanese weather and seasonal vocabulary with kanji, readings, romaji and example sentences.",
+    keywords: ["weather", "天気", "seasons", "vocabulary"],
+    datasetIds: ["weather"],
+    seo: {
+      title: "Japanese Weather Vocabulary — Kanji, Readings & Seasons",
+      description:
+        "A searchable Japanese weather and season word list with kanji, kana readings and example phrases.",
+    },
+  },
+  {
+    slug: "food-drink",
+    path: toolPath("food-drink"),
+    title: "Japanese food & drink",
+    jaTitle: "食べ物・飲み物",
+    category: "reference-study",
+    icon: "食",
+    summary: "Everyday food, drink and restaurant vocabulary.",
+    description:
+      "Browse Japanese food and drink words with kanji, readings, romaji and example phrases for everyday meals and restaurants.",
+    keywords: ["food", "飲食", "restaurant", "vocabulary", "食べ物"],
+    datasetIds: ["food-drink"],
+    seo: {
+      title: "Japanese Food & Drink Vocabulary — Kanji & Readings",
+      description:
+        "Learn Japanese food and drink words with kanji, kana readings and example phrases for everyday meals.",
+    },
+  },
+  {
+    slug: "professions",
+    path: toolPath("professions"),
+    title: "Japanese professions",
+    jaTitle: "職業",
+    category: "reference-study",
+    icon: "職",
+    summary: "Jobs and professions with kanji, readings and examples.",
+    description:
+      "Look up Japanese job and profession words with kanji, kana readings, romaji and short example phrases.",
+    keywords: ["professions", "職業", "jobs", "work", "vocabulary"],
+    datasetIds: ["professions"],
+    seo: {
+      title: "Japanese Professions Vocabulary — Jobs with Kanji & Readings",
+      description:
+        "Browse Japanese profession and job words with kanji, kana readings and example phrases.",
+    },
+  },
 ] as const satisfies readonly ToolEntry[];
 
 export type ToolSlug = (typeof TOOLS)[number]["slug"];
