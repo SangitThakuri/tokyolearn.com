@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { BLOG_POSTS } from "@/data/blog-catalog";
+import { grammarByLevel } from "@/data/grammar-catalog";
 import { TOOLS } from "@/data/tools-catalog";
 import { allKanji } from "@/lib/data.server";
 import { allExamPapers } from "@/lib/exams.server";
@@ -61,6 +62,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
+    ...LEVELS.flatMap((level) =>
+      grammarByLevel[level].map((point) => ({
+        url: absoluteUrl(`${levelHref(level)}/grammar/${point.id}/`),
+        lastModified,
+        changeFrequency: "monthly" as const,
+        priority: 0.6,
+      })),
+    ),
     {
       url: absoluteUrl("/practice/flashcards/"),
       lastModified,

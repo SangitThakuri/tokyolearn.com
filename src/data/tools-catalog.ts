@@ -529,6 +529,75 @@ export const TOOLS = [
         "Browse Japanese profession and job words with kanji, kana readings and example phrases.",
     },
   },
+  {
+    slug: "verb-conjugation",
+    path: toolPath("verb-conjugation"),
+    title: "Japanese verb conjugation",
+    jaTitle: "動詞の活用",
+    category: "reference-study",
+    icon: "動",
+    summary: "Reference tables for godan, ichidan, する, 来る and 行く verbs.",
+    description:
+      "See the dictionary, ます, ない, て, た, ば, volitional and ている forms side by side for every Japanese verb group, with audio.",
+    keywords: ["conjugation", "verb", "godan", "ichidan", "活用", "動詞"],
+    seo: {
+      title: "Japanese Verb Conjugation Tables — Godan, Ichidan & Irregular",
+      description:
+        "Complete Japanese verb conjugation tables for godan, ichidan, する, 来る and 行く verbs with eight common forms and audio.",
+    },
+  },
+  {
+    slug: "onomatopoeia",
+    path: toolPath("onomatopoeia"),
+    title: "Japanese onomatopoeia",
+    jaTitle: "オノマトペ",
+    category: "reference-study",
+    icon: "音",
+    summary: "Giongo and gitaigo words with readings and example sentences.",
+    description:
+      "Explore Japanese sound words and state words with kana readings, romaji and examples. Filter between giongo and gitaigo.",
+    keywords: ["onomatopoeia", "giongo", "gitaigo", "オノマトペ", "擬音語", "擬態語"],
+    datasetIds: ["onomatopoeia"],
+    seo: {
+      title: "Japanese Onomatopoeia — Giongo & Gitaigo with Examples",
+      description:
+        "Learn Japanese onomatopoeia: sound words (giongo) and state words (gitaigo) with readings, romaji and example sentences.",
+    },
+  },
+  {
+    slug: "level-finder",
+    path: toolPath("level-finder"),
+    title: "Find your JLPT level",
+    jaTitle: "レベル診断",
+    category: "quizzes-games",
+    icon: "診",
+    summary: "Four questions to find your starting level and a study plan.",
+    description:
+      "Not sure where to begin? Answer four quick questions and get a recommended JLPT level with a personalized next-step plan and links to the right tools.",
+    keywords: ["level check", "placement", "which JLPT level", "level quiz", "レベル診断"],
+    seo: {
+      title: "Find Your Japanese Level — 4-Question JLPT Placement Quiz",
+      description:
+        "A free four-question quiz that recommends your starting JLPT level and gives you a focused study plan with the right practice tools.",
+    },
+  },
+  {
+    slug: "shadowing-practice",
+    path: toolPath("shadowing-practice"),
+    title: "Shadowing practice",
+    jaTitle: "シャドーイング",
+    category: "quizzes-games",
+    icon: "話",
+    summary: "Listen to a sentence, repeat it, and get a rough speech score.",
+    description:
+      "Practise Japanese speaking alone: listen to a graded sentence at slow speed, say it into your microphone, and compare what your browser heard with the target.",
+    keywords: ["shadowing", "speaking", "pronunciation", "speech recognition", "シャドーイング", "発音"],
+    seo: {
+      title: "Japanese Shadowing Practice — Speak & Score in Your Browser",
+      description:
+        "Practise Japanese shadowing with audio and browser speech recognition. Listen, repeat and compare your pronunciation with the target sentence.",
+    },
+  },
 ] as const satisfies readonly ToolEntry[];
 
 export type ToolSlug = (typeof TOOLS)[number]["slug"];

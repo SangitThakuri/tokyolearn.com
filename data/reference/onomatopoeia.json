@@ -1,0 +1,167 @@
+{
+  "id": "onomatopoeia",
+  "kind": "topic",
+  "title": { "ja": "オノマトペ", "en": "Japanese onomatopoeia" },
+  "description": {
+    "ja": "音を表すゲンゴと状態を表すギタイゴの語彙集です。",
+    "en": "Sound words (giongo) and state words (gitaigo) with readings and examples."
+  },
+  "icon": "音",
+  "category": "vocabulary",
+  "levels": ["N5", "N4", "N3"],
+  "items": [
+    {
+      "id": "wanwan",
+      "term": { "ja": "わんわん", "en": "dog barking" },
+      "reading": "わんわん",
+      "romaji": "wanwan",
+      "group": "giongo",
+      "detail": { "ja": "犬の鳴き声", "en": "The sound a dog makes" },
+      "examples": [{ "ja": "犬がわんわん鳴いています。", "en": "The dog is barking." }]
+    },
+    {
+      "id": "nyaa",
+      "term": { "ja": "にゃあにゃあ", "en": "cat meowing" },
+      "reading": "にゃあにゃあ",
+      "romaji": "nyaanya",
+      "group": "giongo",
+      "detail": { "ja": "猫の鳴き声", "en": "The sound a cat makes" },
+      "examples": [{ "ja": "猫がにゃあにゃあ鳴いています。", "en": "The cat is meowing." }]
+    },
+    {
+      "id": "pyonpyon",
+      "term": { "ja": "ぴょんぴょん", "en": "hopping" },
+      "reading": "ぴょんぴょん",
+      "romaji": "pyonpyon",
+      "group": "giongo",
+      "detail": { "ja": "跳ねる音・様子", "en": "Sound or manner of hopping" },
+      "examples": [{ "ja": "うさぎがぴょんぴょん跳ねています。", "en": "The rabbit is hopping around." }]
+    },
+    {
+      "id": "gorogoro",
+      "term": { "ja": "ごろごろ", "en": "rumbling / rolling" },
+      "reading": "ごろごろ",
+      "romaji": "gorogoro",
+      "group": "giongo",
+      "detail": { "ja": "重いものが転がる音", "en": "Sound of something heavy rolling" },
+      "examples": [{ "ja": "雷がごろごろ鳴っています。", "en": "Thunder is rumbling." }]
+    },
+    {
+      "id": "zaazaa",
+      "term": { "ja": "ざあざあ", "en": "heavy rain" },
+      "reading": "ざあざあ",
+      "romaji": "zaazaa",
+      "group": "giongo",
+      "detail": { "ja": "雨が強く降る音", "en": "Sound of heavy rain" },
+      "examples": [{ "ja": "雨がざあざあ降っています。", "en": "It is raining heavily." }]
+    },
+    {
+      "id": "parapara",
+      "term": { "ja": "ぱらぱら", "en": "light rain / scattered" },
+      "reading": "ぱらぱら",
+      "romaji": "parapara",
+      "group": "giongo",
+      "detail": { "ja": "小雨が降る音", "en": "Sound of light rain or scattered drops" },
+      "examples": [{ "ja": "ぱらぱらと雨が降り出しました。", "en": "It started to drizzle." }]
+    },
+    {
+      "id": "dondon",
+      "term": { "ja": "どんどん", "en": "rapidly / steadily" },
+      "reading": "どんどん",
+      "romaji": "dondon",
+      "group": "giongo",
+      "detail": { "ja": "物事が順調に進む様子", "en": "Doing something steadily and quickly" },
+      "examples": [{ "ja": "日本語がどんどん上手になります。", "en": "My Japanese is improving steadily." }]
+    },
+    {
+      "id": "katakata",
+      "term": { "ja": "カタカタ", "en": "clattering" },
+      "reading": "カタカタ",
+      "romaji": "katakata",
+      "group": "giongo",
+      "detail": { "ja": "硬いものがぶつかる音", "en": "Sound of hard objects knocking together" },
+      "examples": [{ "ja": "列車がカタカタと走っています。", "en": "The train clatters along." }]
+    },
+    {
+      "id": "pikapika",
+      "term": { "ja": "ぴかぴか", "en": "sparkling / shiny" },
+      "reading": "ぴかぴか",
+      "romaji": "pikapika",
+      "group": "gitaigo",
+      "detail": { "ja": "光ってきらきらする様子", "en": "Shining or sparkling clean" },
+      "examples": [{ "ja": "窓がぴかぴかに磨かれています。", "en": "The window is polished until it shines." }]
+    },
+    {
+      "id": "nurunuru",
+      "term": { "ja": "ぬるぬる", "en": "slippery / slimy" },
+      "reading": "ぬるぬる",
+      "romaji": "nurunuru",
+      "group": "gitaigo",
+      "detail": { "ja": "ぬめりがある様子", "en": "Wet and slippery" },
+      "examples": [{ "ja": "海藻がぬるぬるしています。", "en": "The seaweed feels slippery." }]
+    },
+    {
+      "id": "betabeta",
+      "term": { "ja": "べたべた", "en": "sticky" },
+      "reading": "べたべた",
+      "romaji": "betabeta",
+      "group": "gitaigo",
+      "detail": { "ja": "ねばねばくっつく様子", "en": "Sticky or clinging" },
+      "examples": [{ "ja": "飴が手にべたべたくっつきました。", "en": "The candy stuck stickily to my hand." }]
+    },
+    {
+      "id": "fuwafuwa",
+      "term": { "ja": "ふわふわ", "en": "fluffy / light" },
+      "reading": "ふわふわ",
+      "romaji": "fuwafuwa",
+      "group": "gitaigo",
+      "detail": { "ja": "軽くて柔らかい様子", "en": "Soft, light and fluffy" },
+      "examples": [{ "ja": "ケーキがふわふわしています。", "en": "The cake is fluffy." }]
+    },
+    {
+      "id": "dokidoki",
+      "term": { "ja": "どきどき", "en": "heart pounding" },
+      "reading": "どきどき",
+      "romaji": "dokidoki",
+      "group": "gitaigo",
+      "detail": { "ja": "心臓が速く打つ様子", "en": "Heart beating fast from excitement or nerves" },
+      "examples": [{ "ja": "試験の前はどきどきします。", "en": "My heart pounds before an exam." }]
+    },
+    {
+      "id": "iraira",
+      "term": { "ja": "いらいら", "en": "irritated" },
+      "reading": "いらいら",
+      "romaji": "iraira",
+      "group": "gitaigo",
+      "detail": { "ja": "焦ってイライラする様子", "en": "Feeling annoyed or impatient" },
+      "examples": [{ "ja": "待たされていらいらしました。", "en": "I got irritated from waiting." }]
+    },
+    {
+      "id": "ukiuki",
+      "term": { "ja": "うきうき", "en": "excited / cheerful" },
+      "reading": "うきうき",
+      "romaji": "ukiuki",
+      "group": "gitaigo",
+      "detail": { "ja": "楽しくて気分が高まる様子", "en": "Feeling cheerful and excited" },
+      "examples": [{ "ja": "旅行の前はうきうきします。", "en": "I get excited before a trip." }]
+    },
+    {
+      "id": "shinshin",
+      "term": { "ja": "しんしん", "en": "quietly falling snow" },
+      "reading": "しんしん",
+      "romaji": "shinshin",
+      "group": "gitaigo",
+      "detail": { "ja": "雪が静かに降る様子", "en": "Snow falling silently" },
+      "examples": [{ "ja": "雪がしんしんと降っています。", "en": "Snow is falling quietly." }]
+    },
+    {
+      "id": "mojimoji",
+      "term": { "ja": "もじもじ", "en": "hesitating / fidgeting" },
+      "reading": "もじもじ",
+      "romaji": "mojimoji",
+      "group": "gitaigo",
+      "detail": { "ja": "言いにくそうにするためらう様子", "en": "Hesitating because something is hard to say" },
+      "examples": [{ "ja": "彼はもじもじしていました。", "en": "He was fidgeting hesitantly." }]
+    }
+  ]
+}

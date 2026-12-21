@@ -20,3 +20,4 @@ export const DirectionWordsTool = referenceTool("time-directions", "direction");
 export const WeatherVocabTool = referenceTool("weather");
 export const FoodDrinkTool = referenceTool("food-drink");
 export const ProfessionsTool = referenceTool("professions");
+export const OnomatopoeiaTool = referenceTool("onomatopoeia");

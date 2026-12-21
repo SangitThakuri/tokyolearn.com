@@ -10,10 +10,13 @@ import {
   DirectionWordsTool,
   FamilyTermsTool,
   FoodDrinkTool,
+  OnomatopoeiaTool,
   ProfessionsTool,
   TimeGuideTool,
   WeatherVocabTool,
 } from "@/components/tools/ReferenceTools";
+import { LevelFinder } from "@/components/tools/LevelFinder";
+import { ShadowingPractice } from "@/components/tools/ShadowingPractice";
 import { JlptCountdown } from "@/components/tools/JlptCountdown";
 import { JlptScoreChecker } from "@/components/tools/JlptScoreChecker";
 import { KanaChart } from "@/components/tools/KanaChart";
@@ -28,6 +31,7 @@ import { RomajiConverter } from "@/components/tools/RomajiConverter";
 import { StreakTracker } from "@/components/tools/StreakTracker";
 import { StudyTimer } from "@/components/tools/StudyTimer";
 import { TextAnalyzer } from "@/components/tools/TextAnalyzer";
+import { VerbConjugation } from "@/components/tools/VerbConjugation";
 
 /** Maps registry slugs to their interactive client components. */
 export const TOOL_COMPONENTS: Record<ToolSlug, ComponentType> = {
@@ -57,4 +61,8 @@ export const TOOL_COMPONENTS: Record<ToolSlug, ComponentType> = {
   "weather-vocab": WeatherVocabTool,
   "food-drink": FoodDrinkTool,
   "professions": ProfessionsTool,
+  "onomatopoeia": OnomatopoeiaTool,
+  "verb-conjugation": VerbConjugation,
+  "level-finder": LevelFinder,
+  "shadowing-practice": ShadowingPractice,
 };

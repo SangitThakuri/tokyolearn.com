@@ -8,6 +8,7 @@ import counters from "../../data/reference/counters.json";
 import familyTerms from "../../data/reference/family-terms.json";
 import foodDrink from "../../data/reference/food-drink.json";
 import jlptOverview from "../../data/reference/jlpt-overview.json";
+import onomatopoeia from "../../data/reference/onomatopoeia.json";
 import professions from "../../data/reference/professions.json";
 import timeDirections from "../../data/reference/time-directions.json";
 import weather from "../../data/reference/weather.json";
@@ -27,6 +28,7 @@ export const referenceDatasets: readonly ReferenceDataset[] = [
   weather,
   foodDrink,
   professions,
+  onomatopoeia,
   jlptOverview,
 ] as unknown as readonly ReferenceDataset[];
 
