@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { BLOG_POSTS } from "@/data/blog-catalog";
 import { TOOLS } from "@/data/tools-catalog";
 import { allKanji } from "@/lib/data.server";
 import { allExamPapers } from "@/lib/exams.server";
@@ -54,6 +55,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
+    ...LEVELS.map((level) => ({
+      url: absoluteUrl(`${levelHref(level)}/kanji/`),
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
     {
       url: absoluteUrl("/practice/flashcards/"),
       lastModified,
@@ -75,6 +82,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...TOOLS.map((tool) => ({
       url: absoluteUrl(tool.path),
       lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+    {
+      url: absoluteUrl("/blog/"),
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    ...BLOG_POSTS.map((post) => ({
+      url: absoluteUrl(`/blog/${post.slug}/`),
+      lastModified: new Date(post.date),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),

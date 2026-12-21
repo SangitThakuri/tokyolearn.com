@@ -57,6 +57,7 @@ export default function RootLayout({
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                 <p>© {new Date().getFullYear()} TokyoLearn. Study at your own pace.</p>
                 <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-5 gap-y-2 font-semibold">
+                  <Link href="/blog/" className="hover:text-emerald-700 hover:underline dark:hover:text-emerald-400">Blog</Link>
                   <Link href="/about/" className="hover:text-emerald-700 hover:underline dark:hover:text-emerald-400">About</Link>
                   <Link href="/open-source/" className="hover:text-emerald-700 hover:underline dark:hover:text-emerald-400">Open Data</Link>
                   <Link href="/privacy/" className="hover:text-emerald-700 hover:underline dark:hover:text-emerald-400">Privacy</Link>

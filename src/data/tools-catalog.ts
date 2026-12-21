@@ -244,6 +244,58 @@ export const TOOLS = [
         "A customizable Pomodoro study timer with sound alerts, visual cues, and a session counter saved in your browser.",
     },
   },
+  {
+    slug: "furigana-generator",
+    path: toolPath("furigana-generator"),
+    title: "Furigana generator",
+    jaTitle: "ふりがな生成器",
+    category: "text-converters",
+    icon: "ふ",
+    summary: "Add kana readings above the kanji in any Japanese text.",
+    description:
+      "Paste Japanese text and get instant furigana from the N5–N1 kanji dictionary. Copy the ruby HTML or a plain-text version with readings.",
+    keywords: ["furigana", "ruby", "reading", "kana", "ふりがな", "振り仮名"],
+    datasetIds: ["kanji-n5", "kanji-n4", "kanji-n3", "kanji-n2", "kanji-n1"],
+    seo: {
+      title: "Furigana Generator — Add Kana Readings to Japanese Text",
+      description:
+        "Generate furigana for any Japanese text using the N5–N1 kanji readings. Copy ruby HTML or plain text with readings instantly.",
+    },
+  },
+  {
+    slug: "number-to-japanese",
+    path: toolPath("number-to-japanese"),
+    title: "Number to Japanese",
+    jaTitle: "数字を日本語に",
+    category: "text-converters",
+    icon: "数",
+    summary: "Convert numbers to kanji numerals and kana readings, up to 999 billion.",
+    description:
+      "Turn any whole number into Japanese kanji numerals with the matching kana reading. Handles 万, 億 and 兆 groups with correct rendaku.",
+    keywords: ["number", "kanji numerals", "counting", "kana", "数字", "漢数字"],
+    seo: {
+      title: "Number to Japanese — Kanji Numerals & Kana Readings",
+      description:
+        "Convert numbers to Japanese kanji numerals and kana readings instantly, from zero up to 999,999,999,999.",
+    },
+  },
+  {
+    slug: "date-converter",
+    path: toolPath("date-converter"),
+    title: "Japanese date converter",
+    jaTitle: "日付変換",
+    category: "reference-study",
+    icon: "日",
+    summary: "Convert a Gregorian date to Japanese era notation and kanji dates.",
+    description:
+      "See any date as 令和/平成/昭和/大正/明治 with kanji numerals and a kana reading, including the 元 convention for a first year.",
+    keywords: ["date", "era", "reiwa", "heisei", "kanji date", "日付", "元号"],
+    seo: {
+      title: "Japanese Date Converter — Reiwa, Heisei & Kanji Dates",
+      description:
+        "Convert any Gregorian date into Japanese era notation with kanji numerals and kana readings. Includes Reiwa, Heisei, Showa, Taisho and Meiji.",
+    },
+  },
 ] as const satisfies readonly ToolEntry[];
 
 export type ToolSlug = (typeof TOOLS)[number]["slug"];

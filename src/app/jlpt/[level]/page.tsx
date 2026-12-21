@@ -100,6 +100,7 @@ export default async function LevelPage({
       >
         {(
           [
+            { label: "Kanji List", ja: "漢字一覧", href: `${levelHref(level)}/kanji/`, current: false },
             { label: "Study", ja: "学習", href: `${levelHref(level)}#explorer`, current: true },
             { label: "Vocabulary", ja: "語彙", href: `${levelHref(level)}#vocab`, current: false },
             { label: "Flashcards", ja: "フラッシュカード", href: practiceHref("flashcards", level), current: false },

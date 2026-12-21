@@ -6,8 +6,7 @@ import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Free Japanese Learning Tools — TokyoLearn",
-  description:
-    "Ten browser-based Japanese study tools: analyze text, highlight and search kanji, learn kana, check JLPT scores, and plan study sessions. No login required.",
+  description: `${TOOLS.length} browser-based Japanese study tools: analyze text, add furigana, convert numbers and dates, search kanji, learn kana, check JLPT scores, and plan study sessions. No login required.`,
   alternates: { canonical: absoluteUrl("/tools/") },
   openGraph: {
     title: "Japanese Learning Tools | TokyoLearn",
