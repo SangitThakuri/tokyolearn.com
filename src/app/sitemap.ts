@@ -33,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         ["/learn/radicals/", 0.6],
         ["/learn/particles/", 0.6],
         ["/stories/", 0.6],
+        ["/progress/", 0.6],
         ["/about/", 0.5],
         ["/open-source/", 0.5],
         ["/privacy/", 0.3],

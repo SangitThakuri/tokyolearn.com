@@ -15,6 +15,18 @@ export interface DeckProgress {
   reviewed: number;
 }
 
+/** SM-2-lite scheduling state for one card, keyed by deck + card id. */
+export interface SrsCard {
+  ease: number;
+  /** Interval in days. */
+  interval: number;
+  /** Epoch milliseconds when the card is next due. */
+  dueAt: number;
+  reps: number;
+  lapses: number;
+  lastReviewed: number;
+}
+
 export interface QuizResult {
   level: JlptLevel;
   type: QuizType;
@@ -35,6 +47,7 @@ export interface ExamProgress {
 
 export interface StudyProgress {
   flashcards: Record<string, DeckProgress>;
+  srs: Record<string, SrsCard>;
   quizBest: Record<string, number>;
   quizHistory: QuizResult[];
   exams: ExamProgress;
@@ -42,6 +55,7 @@ export interface StudyProgress {
 
 export const EMPTY_PROGRESS: StudyProgress = {
   flashcards: {},
+  srs: {},
   quizBest: {},
   quizHistory: [],
   exams: { best: {}, attempts: {}, recent: [] },
@@ -71,6 +85,24 @@ function parse(raw: string | null): StudyProgress {
         };
       }
     }
+    const srs: StudyProgress["srs"] = {};
+    if (isRecord(value.srs)) {
+      for (const [key, raw] of Object.entries(value.srs)) {
+        if (!isRecord(raw)) continue;
+        const { ease, interval, dueAt, reps, lapses, lastReviewed } = raw;
+        if (
+          typeof ease === "number" && Number.isFinite(ease) && ease >= 1.3 &&
+          typeof interval === "number" && Number.isFinite(interval) && interval >= 0 &&
+          typeof dueAt === "number" && Number.isFinite(dueAt) &&
+          typeof reps === "number" && Number.isFinite(reps) &&
+          typeof lapses === "number" && Number.isFinite(lapses) &&
+          typeof lastReviewed === "number" && Number.isFinite(lastReviewed)
+        ) {
+          srs[key] = { ease, interval, dueAt, reps, lapses, lastReviewed };
+        }
+      }
+    }
+
     const quizBest: StudyProgress["quizBest"] = {};
     if (isRecord(value.quizBest)) {
       for (const [key, score] of Object.entries(value.quizBest)) {
@@ -116,7 +148,7 @@ function parse(raw: string | null): StudyProgress {
       }
     }
 
-    return { flashcards, quizBest, quizHistory, exams };
+    return { flashcards, srs, quizBest, quizHistory, exams };
   } catch {
     return EMPTY_PROGRESS;
   }
@@ -175,6 +207,57 @@ export function deckKey(level: JlptLevel, mode: StudyMode): string {
   return `${mode}:${level}`;
 }
 
+export function srsCardKey(deck: string, cardId: string): string {
+  return `${deck}:${cardId}`;
+}
+
+/** SM-2-lite: three grades, increasing intervals and an ease factor. */
+function nextSrsCard(
+  previous: SrsCard | undefined,
+  rating: Rating,
+  now: number,
+): SrsCard {
+  const ease = Math.max(
+    1.3,
+    Math.round(
+      ((previous?.ease ?? 2.5) +
+        (rating === "again" ? -0.2 : rating === "mastered" ? 0.15 : 0)) * 100,
+    ) / 100,
+  );
+
+  if (rating === "again") {
+    return {
+      ease,
+      interval: 0,
+      dueAt: now + 10 * 60 * 1000,
+      reps: 0,
+      lapses: (previous?.lapses ?? 0) + 1,
+      lastReviewed: now,
+    };
+  }
+
+  const reps = (previous?.reps ?? 0) + 1;
+  const interval =
+    rating === "mastered"
+      ? reps === 1
+        ? 4
+        : Math.max(1, Math.round((previous?.interval ?? 4) * ease * 1.3))
+      : reps === 1
+        ? 1
+        : reps === 2
+          ? 6
+          : Math.max(1, Math.round((previous?.interval ?? 6) * ease));
+
+  return {
+    ease,
+    interval,
+    dueAt: now + interval * 24 * 60 * 60 * 1000,
+    reps,
+    lapses: previous?.lapses ?? 0,
+    lastReviewed: now,
+  };
+}
+
 export function recordRating(
   level: JlptLevel,
   mode: StudyMode,
@@ -184,6 +267,9 @@ export function recordRating(
   const current = getProgressSnapshot();
   const key = deckKey(level, mode);
   const deck = current.flashcards[key] ?? { ratings: {}, reviewed: 0 };
+  const now = Date.now();
+  const cardKey = srsCardKey(key, cardId);
+
   persist({
     ...current,
     flashcards: {
@@ -193,14 +279,41 @@ export function recordRating(
         reviewed: deck.reviewed + 1,
       },
     },
+    srs: {
+      ...current.srs,
+      [cardKey]: nextSrsCard(current.srs[cardKey], rating, now),
+    },
   });
+}
+
+/** Card ids in a deck whose SRS due time has passed. */
+export function dueCardIds(
+  srs: Record<string, SrsCard>,
+  deck: string,
+  cardIds: readonly string[],
+  now: number,
+): string[] {
+  return cardIds.filter((id) => {
+    const card = srs[srsCardKey(deck, id)];
+    return Boolean(card && card.dueAt <= now);
+  });
+}
+
+/** Replaces all local study progress from an exported JSON string. */
+export function importProgress(raw: string): void {
+  persist(parse(raw));
 }
 
 export function resetDeck(level: JlptLevel, mode: StudyMode): void {
   const current = getProgressSnapshot();
+  const key = deckKey(level, mode);
   const flashcards = { ...current.flashcards };
-  delete flashcards[deckKey(level, mode)];
-  persist({ ...current, flashcards });
+  delete flashcards[key];
+  const prefix = `${key}:`;
+  const srs = Object.fromEntries(
+    Object.entries(current.srs).filter(([cardKey]) => !cardKey.startsWith(prefix)),
+  );
+  persist({ ...current, flashcards, srs });
 }
 
 export function quizResultKey(

@@ -10,10 +10,16 @@ import {
 import Link from "next/link";
 import { PronounceButton } from "@/components/PronounceButton";
 import { LevelPicker, ProgressBar } from "@/components/study/StudyControls";
+import {
+  getNowSnapshot,
+  getServerNowSnapshot,
+  subscribeNoop,
+} from "@/lib/daily-streak";
 import { kanjiHref, practiceHref } from "@/lib/site";
 import { loadCards, type Flashcard } from "@/lib/study-data";
 import {
   deckKey,
+  dueCardIds,
   getProgressSnapshot,
   getServerProgressSnapshot,
   masteryStats,
@@ -69,6 +75,7 @@ export function FlashcardDeck() {
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [reviewOnly, setReviewOnly] = useState(false);
+  const [dueOnly, setDueOnly] = useState(false);
 
   // Reset the deck when the selected level or mode changes.
   if (key !== loadedKey) {
@@ -79,6 +86,7 @@ export function FlashcardDeck() {
     setIndex(0);
     setFlipped(false);
     setReviewOnly(false);
+    setDueOnly(false);
   }
 
   useEffect(() => {
@@ -99,6 +107,11 @@ export function FlashcardDeck() {
     };
   }, [level, mode]);
 
+  const now = useSyncExternalStore(
+    subscribeNoop,
+    getNowSnapshot,
+    getServerNowSnapshot,
+  );
   const deckProgress = progress.flashcards[key];
   const ratings = useMemo(() => deckProgress?.ratings ?? {}, [deckProgress]);
   const stats = useMemo(
@@ -106,12 +119,27 @@ export function FlashcardDeck() {
     [cards, ratings],
   );
 
+  const dueIds = useMemo(
+    () =>
+      new Set(
+        dueCardIds(
+          progress.srs,
+          key,
+          cards.map((card) => card.id),
+          now,
+        ),
+      ),
+    [key, cards, progress.srs, now],
+  );
+
   const visibleCards = useMemo(
     () =>
       reviewOnly
         ? cards.filter((card) => ratings[card.id] === "again")
-        : cards,
-    [cards, ratings, reviewOnly],
+        : dueOnly
+          ? cards.filter((card) => dueIds.has(card.id))
+          : cards,
+    [cards, ratings, reviewOnly, dueOnly, dueIds],
   );
 
   const position = visibleCards.length > 0 ? index % visibleCards.length : 0;
@@ -172,7 +200,15 @@ export function FlashcardDeck() {
   }, [flip, grade, next, previous]);
 
   function toggleReviewOnly() {
+    setDueOnly(false);
     setReviewOnly((value) => !value);
+    setIndex(0);
+    setFlipped(false);
+  }
+
+  function toggleDueOnly() {
+    setReviewOnly(false);
+    setDueOnly((value) => !value);
     setIndex(0);
     setFlipped(false);
   }
@@ -235,9 +271,20 @@ export function FlashcardDeck() {
           <span>{stats.good} good</span>
           <span>{stats.again} to review</span>
           <span>{stats.untouched} unseen</span>
+          <span className="font-bold text-emerald-700 dark:text-emerald-400">
+            {dueIds.size} due now
+          </span>
           <span className="ml-auto">{deckProgress?.reviewed ?? 0} total reviews</span>
         </div>
         <div className="mt-4 flex flex-wrap gap-3">
+          <button
+            type="button"
+            onClick={toggleDueOnly}
+            disabled={dueIds.size === 0 && !dueOnly}
+            className="rounded-lg border border-emerald-500 px-3 py-1.5 text-xs font-bold text-emerald-800 disabled:opacity-50 dark:border-emerald-700 dark:text-emerald-300"
+          >
+            {dueOnly ? "Show full deck" : `Review due (${dueIds.size})`}
+          </button>
           <button
             type="button"
             onClick={toggleReviewOnly}

@@ -1,0 +1,19 @@
+{
+  "name": "TokyoLearn — Japanese & JLPT Study",
+  "short_name": "TokyoLearn",
+  "description": "Free JLPT N5–N1 kanji, vocabulary, grammar, flashcards and practice exams. No account needed.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#007956",
+  "lang": "en",
+  "categories": ["education", "reference"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

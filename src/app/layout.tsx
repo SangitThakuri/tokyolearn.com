@@ -3,11 +3,13 @@ import Link from "next/link";
 import Script from "next/script";
 import "./globals.css";
 import { Navbar } from "@/components/Navbar";
+import { ServiceWorkerRegistrar } from "@/components/ServiceWorkerRegistrar";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  manifest: "/manifest.webmanifest",
   title: {
     default: `${SITE_NAME} | JLPT N5–N1 Japanese Learning`,
     template: `%s | ${SITE_NAME}`,
@@ -48,6 +50,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen bg-slate-50 font-sans text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-50">
         <div className="flex min-h-screen flex-col">
+          <ServiceWorkerRegistrar />
           <Navbar />
 
           <div className="flex-1">{children}</div>
@@ -58,6 +61,7 @@ export default function RootLayout({
                 <p>© {new Date().getFullYear()} TokyoLearn. Study at your own pace.</p>
                 <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-5 gap-y-2 font-semibold">
                   <Link href="/blog/" className="hover:text-emerald-700 hover:underline dark:hover:text-emerald-400">Blog</Link>
+                  <Link href="/progress/" className="hover:text-emerald-700 hover:underline dark:hover:text-emerald-400">Progress</Link>
                   <Link href="/about/" className="hover:text-emerald-700 hover:underline dark:hover:text-emerald-400">About</Link>
                   <Link href="/open-source/" className="hover:text-emerald-700 hover:underline dark:hover:text-emerald-400">Open Data</Link>
                   <Link href="/privacy/" className="hover:text-emerald-700 hover:underline dark:hover:text-emerald-400">Privacy</Link>

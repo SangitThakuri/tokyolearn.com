@@ -40,6 +40,14 @@ export function getServerTodaySnapshot(): string {
   return "";
 }
 
+export function getNowSnapshot(): number {
+  return typeof window === "undefined" ? 0 : Date.now();
+}
+
+export function getServerNowSnapshot(): number {
+  return 0;
+}
+
 export function subscribeNoop(): () => void {
   return () => {};
 }
