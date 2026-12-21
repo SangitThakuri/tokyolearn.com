@@ -77,8 +77,8 @@ const SECTION_FILTERS: readonly { value: ChartSection | "all"; label: string }[]
   { value: "yōon", label: "Yōon" },
 ];
 
-export function KanaChart() {
-  const [script, setScript] = useState<Script>("hiragana");
+export function KanaChart({ initialScript = "hiragana" }: { initialScript?: Script }) {
+  const [script, setScript] = useState<Script>(initialScript);
   const [section, setSection] = useState<ChartSection | "all">("all");
   const [playing, setPlaying] = useState("");
 

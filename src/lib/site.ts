@@ -1,6 +1,13 @@
 import type { JlptLevel } from "@/types/japanese";
 
-export const SITE_URL = "https://tokyolearn.com";
+/**
+ * Canonical origin used in metadata, canonical tags, robots.txt and the
+ * sitemap. Override at build time once the final domain is live, e.g.
+ * `NEXT_PUBLIC_SITE_URL=https://www.example.com npm run build`.
+ */
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://tokyolearn.com"
+).replace(/\/$/, "");
 export const SITE_NAME = "TokyoLearn";
 
 export const LEVELS: readonly JlptLevel[] = ["N5", "N4", "N3", "N2", "N1"];

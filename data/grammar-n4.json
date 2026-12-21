@@ -1,0 +1,92 @@
+[
+  {
+    "id": "n4-teiru",
+    "level": "N4",
+    "title": { "ja": "〜ている", "en": "Ongoing action / state ている" },
+    "pattern": "Verb て + いる",
+    "function": { "ja": "進行中や結果の状態を表す", "en": "Describes an action in progress or a resulting state" },
+    "explanation": {
+      "ja": "「〜ている」は今行われている動作や、変化後の状態を表します。",
+      "en": "〜ている describes something happening now or a state that results from a change."
+    },
+    "examples": [
+      { "ja": "今、雨が降っています。", "reading": "いま、あめがふっています。", "en": "It is raining now." },
+      { "ja": "ドアが開いています。", "reading": "ドアがあいています。", "en": "The door is open." }
+    ]
+  },
+  {
+    "id": "n4-nagara",
+    "level": "N4",
+    "title": { "ja": "〜ながら", "en": "Doing two actions at once ながら" },
+    "pattern": "Verb ます-stem ながら …",
+    "function": { "ja": "二つの動作を同時に行う", "en": "Does two actions at the same time" },
+    "explanation": {
+      "ja": "「〜ながら」は主な動作と、それと同時に行う動作を結びます。",
+      "en": "〜ながら links a main action with another action done at the same time."
+    },
+    "examples": [
+      { "ja": "音楽を聞きながら勉強します。", "reading": "おんがくをききながらべんきょうします。", "en": "I study while listening to music." },
+      { "ja": "歩きながら電話します。", "reading": "あるきながらでんわします。", "en": "I talk on the phone while walking." }
+    ]
+  },
+  {
+    "id": "n4-tari",
+    "level": "N4",
+    "title": { "ja": "〜たり〜たりする", "en": "Listing actions たり〜たり" },
+    "pattern": "Verb た form + り … する",
+    "function": { "ja": "動作を列挙する", "en": "Lists example actions" },
+    "explanation": {
+      "ja": "「〜たり〜たりする」は同じ種類の動作をいくつか挙げるときに使います。",
+      "en": "〜たり〜たりする lists several actions of the same kind among others."
+    },
+    "examples": [
+      { "ja": "週末は映画を見たり本を読んだりします。", "reading": "しゅうまつはえいがをみたりほんをよんだりします。", "en": "On weekends I watch movies, read books, and so on." },
+      { "ja": "旅行で買い物したり写真を撮ったりしました。", "reading": "りょこうでかいものしたりしゃしんをとったりしました。", "en": "On the trip we shopped, took photos, and did other things." }
+    ]
+  },
+  {
+    "id": "n4-sou-appearance",
+    "level": "N4",
+    "title": { "ja": "〜そうです（様態）", "en": "Looks like そうです" },
+    "pattern": "Stem / い-adjective そうです",
+    "function": { "ja": "見た目や様子を表す", "en": "Describes how something looks" },
+    "explanation": {
+      "ja": "「〜そうです」は見た目から判断した様子を表します。",
+      "en": "〜そうです reports an appearance or impression based on what you see."
+    },
+    "examples": [
+      { "ja": "このケーキはおいしそうです。", "reading": "このケーキはおいしそうです。", "en": "This cake looks delicious." },
+      { "ja": "雨が降りそうです。", "reading": "あめがふりそうです。", "en": "It looks like rain." }
+    ]
+  },
+  {
+    "id": "n4-you",
+    "level": "N4",
+    "title": { "ja": "〜ようです", "en": "Seems / appears ようです" },
+    "pattern": "Plain form + ようです",
+    "function": { "ja": "推測や様子を表す", "en": "Expresses a judgement or inference" },
+    "explanation": {
+      "ja": "「〜ようです」は状況から判断した推測を表します。",
+      "en": "〜ようです conveys an inference based on the situation or evidence."
+    },
+    "examples": [
+      { "ja": "彼は疲れているようです。", "reading": "かれはつかれているようです。", "en": "He seems tired." },
+      { "ja": "この問題は難しいようです。", "reading": "このもんだいはむずかしいようです。", "en": "This problem seems difficult." }
+    ]
+  },
+  {
+    "id": "n4-tame",
+    "level": "N4",
+    "title": { "ja": "〜ため（に）", "en": "Purpose / reason ため" },
+    "pattern": "Noun の / Plain form + ため（に）",
+    "function": { "ja": "目的や理由を表す", "en": "States a purpose or reason" },
+    "explanation": {
+      "ja": "「〜ため」は目的や原因・理由を表します。書き言葉でよく使います。",
+      "en": "〜ため expresses a purpose or a cause/reason and is common in writing."
+    },
+    "examples": [
+      { "ja": "健康のために運動します。", "reading": "けんこうのためにうんどうします。", "en": "I exercise for my health." },
+      { "ja": "遅刻したため、電話しました。", "reading": "ちこくしたため、でんわしました。", "en": "Because I was late, I called." }
+    ]
+  }
+]

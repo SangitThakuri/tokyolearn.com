@@ -19,6 +19,20 @@ import {
 
 type LevelFilter = "all" | JlptLevel;
 
+function subscribeHash(onChange: () => void): () => void {
+  if (typeof window === "undefined") return () => {};
+  window.addEventListener("hashchange", onChange);
+  return () => window.removeEventListener("hashchange", onChange);
+}
+
+function readHash(): string {
+  return typeof window === "undefined" ? "" : window.location.hash.slice(1);
+}
+
+function readServerHash(): string {
+  return "";
+}
+
 const LEVEL_FILTERS: readonly { value: LevelFilter; label: string }[] = [
   { value: "all", label: "All levels" },
   ...LEVELS.map((level) => ({ value: level, label: `JLPT ${level}` })),
@@ -55,8 +69,22 @@ export function ExamsHub({ papers }: { papers: readonly ExamPaper[] }) {
     getProgressSnapshot,
     getServerProgressSnapshot,
   );
-  const [level, setLevel] = useState<LevelFilter>("all");
-  const [section, setSection] = useState<ExamSectionFilter>("all");
+  // Hash filters (e.g. #level=n5&section=grammar) keep deep links static-safe:
+  // no request-time searchParams are read by this client component.
+  const hash = useSyncExternalStore(subscribeHash, readHash, readServerHash);
+  const hashParams = useMemo(() => new URLSearchParams(hash), [hash]);
+  const hashLevelValue = hashParams.get("level")?.toUpperCase();
+  const hashLevel: LevelFilter =
+    LEVELS.find((candidate) => candidate === hashLevelValue) ?? "all";
+  const hashSectionValue = hashParams.get("section");
+  const hashSection: ExamSectionFilter =
+    EXAM_SECTION_FILTERS.find((filter) => filter.value === hashSectionValue)
+      ?.value ?? "all";
+
+  const [manualLevel, setManualLevel] = useState<LevelFilter | null>(null);
+  const [manualSection, setManualSection] = useState<ExamSectionFilter | null>(null);
+  const level = manualLevel ?? hashLevel;
+  const section = manualSection ?? hashSection;
 
   const filtered = useMemo(
     () =>
@@ -103,7 +131,7 @@ export function ExamsHub({ papers }: { papers: readonly ExamPaper[] }) {
                 <FilterButton
                   key={filter.value}
                   active={level === filter.value}
-                  onClick={() => setLevel(filter.value)}
+                  onClick={() => setManualLevel(filter.value)}
                 >
                   {filter.label}
                 </FilterButton>
@@ -120,7 +148,7 @@ export function ExamsHub({ papers }: { papers: readonly ExamPaper[] }) {
                 <FilterButton
                   key={filter.value}
                   active={section === filter.value}
-                  onClick={() => setSection(filter.value)}
+                  onClick={() => setManualSection(filter.value)}
                 >
                   <span lang="ja">{filter.label.ja}</span>
                   <span className="ml-1 font-semibold">{filter.label.en}</span>

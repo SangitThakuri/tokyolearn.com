@@ -23,11 +23,36 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
     },
+    ...(
+      [
+        ["/learn/", 0.7],
+        ["/learn/hiragana/", 0.6],
+        ["/learn/katakana/", 0.6],
+        ["/learn/radicals/", 0.6],
+        ["/learn/particles/", 0.6],
+        ["/stories/", 0.6],
+        ["/about/", 0.5],
+        ["/open-source/", 0.5],
+        ["/privacy/", 0.3],
+        ["/terms/", 0.3],
+      ] as const
+    ).map(([path, priority]) => ({
+      url: absoluteUrl(path),
+      lastModified,
+      changeFrequency: "yearly" as const,
+      priority,
+    })),
     ...LEVELS.map((level) => ({
       url: absoluteUrl(`${levelHref(level)}/`),
       lastModified,
       changeFrequency: "monthly" as const,
       priority: 0.8,
+    })),
+    ...LEVELS.map((level) => ({
+      url: absoluteUrl(`${levelHref(level)}/grammar/`),
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
     })),
     {
       url: absoluteUrl("/practice/flashcards/"),

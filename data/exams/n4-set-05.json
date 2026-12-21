@@ -1,0 +1,449 @@
+{
+  "id": "n4-set-05",
+  "level": "N4",
+  "session": "Set 05",
+  "title": {
+    "ja": "JLPT N4 練習問題集 05",
+    "en": "JLPT N4 Practice Set 05"
+  },
+  "description": {
+    "ja": "過去問題風の練習問題集です。語彙・文法・読解をまとめて復習できます。",
+    "en": "A mixed review set: fresh vocabulary questions from the open datasets plus curated grammar and reading practice."
+  },
+  "passages": [
+    {
+      "id": "n4-set-05-passage-01",
+      "title": {
+        "ja": "引っ越し",
+        "en": "Moving house"
+      },
+      "text": {
+        "ja": "来月、私は駅の近くに引っ越します。今の家は学校から遠くて、毎朝一時間かかります。新しい家は少し狭いですが、駅まで歩いて五分です。近くにスーパーと図書館もあります。引っ越しの日は、友達が手伝ってくれる予定です。荷物が多いので、とても助かります。",
+        "en": "Next month I am moving near the station. My current home is far from school and takes an hour every morning. The new place is a little small, but it is a five-minute walk to the station. There is also a supermarket and a library nearby. On moving day, my friends are planning to help me. I have a lot of luggage, so that is a big help."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "n4-set-05-q01",
+      "section": "vocab",
+      "type": "kanji-reading",
+      "prompt": {
+        "ja": "「口」の読み方として正しいものはどれですか。",
+        "en": "Which is the correct reading of 口?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "くち"
+        },
+        {
+          "label": "2",
+          "text": "たつ"
+        },
+        {
+          "label": "3",
+          "text": "かた"
+        },
+        {
+          "label": "4",
+          "text": "めし"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「口」は「くち」と読み、mouth という意味です。",
+        "en": "口 is read くち and means \"mouth\"."
+      }
+    },
+    {
+      "id": "n4-set-05-q02",
+      "section": "vocab",
+      "type": "orthography",
+      "prompt": {
+        "ja": "「やける」を漢字で書くとどれですか。",
+        "en": "Which kanji spells やける?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "御主人"
+        },
+        {
+          "label": "2",
+          "text": "焼ける"
+        },
+        {
+          "label": "3",
+          "text": "壊す"
+        },
+        {
+          "label": "4",
+          "text": "お金持ち"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "ja": "「焼ける」は「やける」と読み、to burn という意味です。",
+        "en": "焼ける is read やける and means \"to burn\"."
+      }
+    },
+    {
+      "id": "n4-set-05-q03",
+      "section": "vocab",
+      "type": "usage",
+      "prompt": {
+        "ja": "「理由」の意味はどれですか。",
+        "en": "What does 理由 mean?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "strength"
+        },
+        {
+          "label": "2",
+          "text": "reason"
+        },
+        {
+          "label": "3",
+          "text": "the end"
+        },
+        {
+          "label": "4",
+          "text": "a particular"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "ja": "「理由」（りゆう）は reason という意味です。",
+        "en": "理由 (りゆう) means \"reason\"."
+      }
+    },
+    {
+      "id": "n4-set-05-q04",
+      "section": "vocab",
+      "type": "contextual-expression",
+      "prompt": {
+        "ja": "「to drop」という意味の動詞はどれですか。",
+        "en": "Which verb means \"to drop\"?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "ごらんになる"
+        },
+        {
+          "label": "2",
+          "text": "落す"
+        },
+        {
+          "label": "3",
+          "text": "釣る"
+        },
+        {
+          "label": "4",
+          "text": "乾く"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "ja": "「落す」（おとす）は to drop という意味の動詞です。",
+        "en": "落す (おとす) is the verb meaning \"to drop\"."
+      }
+    },
+    {
+      "id": "n4-set-05-q05",
+      "section": "vocab",
+      "type": "paraphrase",
+      "prompt": {
+        "ja": "「画」の意味はどれですか。",
+        "en": "What does the kanji 画 mean?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "evening"
+        },
+        {
+          "label": "2",
+          "text": "brush-stroke"
+        },
+        {
+          "label": "3",
+          "text": "elder sister"
+        },
+        {
+          "label": "4",
+          "text": "teach"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "ja": "「画」は brush-stroke という意味です。",
+        "en": "画 means \"brush-stroke\"."
+      }
+    },
+    {
+      "id": "n4-set-05-q06",
+      "section": "vocab",
+      "type": "kanji-reading",
+      "prompt": {
+        "ja": "「考」の読み方として正しいものはどれですか。",
+        "en": "Which is the correct reading of 考?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "つくる"
+        },
+        {
+          "label": "2",
+          "text": "や"
+        },
+        {
+          "label": "3",
+          "text": "たち"
+        },
+        {
+          "label": "4",
+          "text": "かんがえる"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "ja": "「考」は「かんがえる」と読み、consider という意味です。",
+        "en": "考 is read かんがえる and means \"consider\"."
+      }
+    },
+    {
+      "id": "n4-set-05-curated-grammar-01",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": {
+        "ja": "週末は、映画を見＿、本を読んだりします。",
+        "en": "On weekends I do things like watch movies and read books."
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "たり",
+          "translation": "and similar actions"
+        },
+        {
+          "label": "2",
+          "text": "て",
+          "translation": "te-form"
+        },
+        {
+          "label": "3",
+          "text": "ながら",
+          "translation": "while"
+        },
+        {
+          "label": "4",
+          "text": "そう",
+          "translation": "looks like"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「〜たり〜たりする」は、動作を例として挙げる文型です。",
+        "en": "The pattern 〜たり〜たりする lists example activities."
+      }
+    },
+    {
+      "id": "n4-set-05-curated-grammar-02",
+      "section": "grammar",
+      "type": "scrambled-sentence",
+      "prompt": {
+        "ja": "駅で ＿ ＿ ★ ＿ 。",
+        "en": "At the station I ＿ ＿ ★ ＿ . Put the four options in order; the ★ slot is the answer."
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "友達を",
+          "translation": "a friend"
+        },
+        {
+          "label": "2",
+          "text": "待ちながら",
+          "translation": "while waiting for"
+        },
+        {
+          "label": "3",
+          "text": "読みました",
+          "translation": "read"
+        },
+        {
+          "label": "4",
+          "text": "新聞を",
+          "translation": "a newspaper"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "ja": "正しい順序は 1→2→4→3 で、「駅で友達を待ちながら、新聞を読みました。」になります。★ には 4「新聞を」が入ります。",
+        "en": "The correct order is 1→2→4→3: 駅で友達を待ちながら、新聞を読みました。The ★ slot takes option 4, 新聞を."
+      },
+      "scrambled": {
+        "correctOrder": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "starSlotIndex": 2,
+        "completedSentence": "駅で友達を待ちながら、新聞を読みました。"
+      }
+    },
+    {
+      "id": "n4-set-05-curated-grammar-03",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": {
+        "ja": "来月から新しい仕事を始めます。今の仕事を＿、勉強しています。",
+        "en": "I will start a new job next month. I am studying ＿ my current job."
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "続けながら",
+          "translation": "while continuing"
+        },
+        {
+          "label": "2",
+          "text": "続けたり",
+          "translation": "and other actions"
+        },
+        {
+          "label": "3",
+          "text": "続けるそう",
+          "translation": "I hear that"
+        },
+        {
+          "label": "4",
+          "text": "続けよう",
+          "translation": "let's continue"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "二つの動作を同時に行うので、「続けながら」が合います。",
+        "en": "Two actions happen at the same time, so 続けながら is appropriate."
+      }
+    },
+    {
+      "id": "n4-set-05-curated-reading-01",
+      "section": "reading",
+      "type": "mid-length-reading",
+      "prompt": {
+        "ja": "どうして引っ越しますか。",
+        "en": "Why is the writer moving?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "今の家が学校から遠いから",
+          "translation": "the current home is far from school"
+        },
+        {
+          "label": "2",
+          "text": "新しい家が広いから",
+          "translation": "the new home is spacious"
+        },
+        {
+          "label": "3",
+          "text": "駅が好きだから",
+          "translation": "they like the station"
+        },
+        {
+          "label": "4",
+          "text": "友達が待っているから",
+          "translation": "friends are waiting"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「今の家は学校から遠くて、毎朝一時間かかります」とあるのが理由です。",
+        "en": "The reason given is 今の家は学校から遠くて、毎朝一時間かかります."
+      },
+      "passageId": "n4-set-05-passage-01"
+    },
+    {
+      "id": "n4-set-05-curated-reading-02",
+      "section": "reading",
+      "type": "mid-length-reading",
+      "prompt": {
+        "ja": "新しい家から駅まで、どのくらいかかりますか。",
+        "en": "How long does it take from the new home to the station?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "歩いて五分",
+          "translation": "five minutes on foot"
+        },
+        {
+          "label": "2",
+          "text": "電車で五分",
+          "translation": "five minutes by train"
+        },
+        {
+          "label": "3",
+          "text": "歩いて一時間",
+          "translation": "one hour on foot"
+        },
+        {
+          "label": "4",
+          "text": "バスで十五分",
+          "translation": "fifteen minutes by bus"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「駅まで歩いて五分です」とあります。",
+        "en": "The passage says 駅まで歩いて五分です."
+      },
+      "passageId": "n4-set-05-passage-01"
+    },
+    {
+      "id": "n4-set-05-curated-reading-03",
+      "section": "reading",
+      "type": "mid-length-reading",
+      "prompt": {
+        "ja": "引っ越しの日、だれが手伝ってくれますか。",
+        "en": "Who will help on moving day?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "友達",
+          "translation": "friends"
+        },
+        {
+          "label": "2",
+          "text": "先生",
+          "translation": "the teacher"
+        },
+        {
+          "label": "3",
+          "text": "店員",
+          "translation": "the shop clerk"
+        },
+        {
+          "label": "4",
+          "text": "だれも手伝いません",
+          "translation": "no one"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「友達が手伝ってくれる予定です」とあります。",
+        "en": "The text says 友達が手伝ってくれる予定です."
+      },
+      "passageId": "n4-set-05-passage-01"
+    }
+  ]
+}

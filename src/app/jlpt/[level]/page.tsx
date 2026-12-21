@@ -94,6 +94,37 @@ export default async function LevelPage({
         </p>
       </header>
 
+      <nav
+        aria-label={`JLPT ${level} sections`}
+        className="flex flex-wrap gap-2 rounded-2xl border border-slate-200 bg-white p-2 dark:border-slate-800 dark:bg-slate-900"
+      >
+        {(
+          [
+            { label: "Study", ja: "学習", href: `${levelHref(level)}#explorer`, current: true },
+            { label: "Vocabulary", ja: "語彙", href: `${levelHref(level)}#vocab`, current: false },
+            { label: "Flashcards", ja: "フラッシュカード", href: practiceHref("flashcards", level), current: false },
+            { label: "Grammar", ja: "文法", href: `${levelHref(level)}/grammar/`, current: false },
+            { label: "Tests", ja: "試験", href: `/exams/#level=${levelSlug(level)}`, current: false },
+          ] as const
+        ).map((item) => (
+          <Link
+            key={item.label}
+            href={item.href}
+            aria-current={item.current ? "page" : undefined}
+            className={`rounded-xl px-4 py-2 text-sm font-bold transition-colors ${
+              item.current
+                ? "bg-emerald-700 text-white dark:bg-emerald-600"
+                : "text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 dark:text-slate-300 dark:hover:bg-emerald-950/40 dark:hover:text-emerald-400"
+            }`}
+          >
+            {item.label}{" "}
+            <span lang="ja" className="ml-1 text-xs font-semibold opacity-70">
+              {item.ja}
+            </span>
+          </Link>
+        ))}
+      </nav>
+
       <section
         aria-labelledby="practice-heading"
         className="flex flex-col gap-4 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6 dark:border-emerald-900 dark:bg-emerald-950/30"

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00694e"/>
+      <stop offset="1" stop-color="#002c22"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <circle cx="1010" cy="315" r="250" fill="#ffffff" fill-opacity="0.035"/>
+  <text x="1040" y="430" text-anchor="middle" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif" font-size="360" font-weight="700" fill="#004e3b">東</text>
+
+  <rect x="72" y="72" width="10" height="10" rx="3" fill="#5ee9b5"/>
+
+  <text x="104" y="83" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4" fill="#a4f4cf">日本語を学ぼう · LEARN JAPANESE</text>
+
+  <text x="72" y="248" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="96" font-weight="700" letter-spacing="-3" fill="#ffffff">TokyoLearn</text>
+
+  <text x="76" y="316" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" fill="#d0fae5">Master JLPT Japanese, one character at a time.</text>
+
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600">
+    <rect x="72" y="372" width="170" height="48" rx="24" fill="#ffffff" fill-opacity="0.12" stroke="#5ee9b5" stroke-opacity="0.6"/>
+    <text x="157" y="403" text-anchor="middle" fill="#ffffff">JLPT N5–N1</text>
+
+    <rect x="258" y="372" width="186" height="48" rx="24" fill="#ffffff" fill-opacity="0.12" stroke="#5ee9b5" stroke-opacity="0.6"/>
+    <text x="351" y="403" text-anchor="middle" fill="#ffffff">2,383 kanji</text>
+
+    <rect x="460" y="372" width="186" height="48" rx="24" fill="#ffffff" fill-opacity="0.12" stroke="#5ee9b5" stroke-opacity="0.6"/>
+    <text x="553" y="403" text-anchor="middle" fill="#ffffff">7,811 words</text>
+
+    <rect x="662" y="372" width="210" height="48" rx="24" fill="#ffffff" fill-opacity="0.12" stroke="#5ee9b5" stroke-opacity="0.6"/>
+    <text x="767" y="403" text-anchor="middle" fill="#ffffff">No account · Free</text>
+  </g>
+
+  <text x="76" y="560" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#a4f4cf" fill-opacity="0.85">tokyolearn.com</text>
+</svg>

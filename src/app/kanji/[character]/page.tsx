@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PronounceButton } from "@/components/PronounceButton";
+import { RubifiedWord } from "@/components/RubifiedWord";
 import {
   allKanji,
   getKanji,
@@ -243,12 +244,11 @@ export default async function KanjiPage({
               key={`${example.word}-${example.reading}-${index}`}
               className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900"
             >
-              <p lang="ja" className="text-2xl font-black text-slate-950 dark:text-white">
-                {example.word}
-              </p>
-              <p lang="ja" className="mt-1 text-sm font-bold text-emerald-700 dark:text-emerald-400">
-                {example.reading}
-              </p>
+              <RubifiedWord
+                word={example.word}
+                reading={example.reading}
+                className="text-2xl font-black text-slate-950 dark:text-white"
+              />
               <p className="mt-2 text-sm text-slate-700 dark:text-slate-300">
                 {example.meaning}
               </p>

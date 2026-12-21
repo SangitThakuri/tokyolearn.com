@@ -1,0 +1,92 @@
+[
+  {
+    "id": "n1-iza",
+    "level": "N1",
+    "title": { "ja": "いざとなると", "en": "When it comes down to it" },
+    "pattern": "いざとなると …",
+    "function": { "ja": "実際にその場になると", "en": "Means 'when the moment actually arrives'" },
+    "explanation": {
+      "ja": "「いざとなると」は、普段は問題なくても実際の場面で迷うことを表します。",
+      "en": "いざとなると describes hesitation or difficulty when a situation actually arises."
+    },
+    "examples": [
+      { "ja": "いざとなると、彼は何も言えませんでした。", "reading": "いざとなると、かれはなにもいえませんでした。", "en": "When it came down to it, he could not say anything." },
+      { "ja": "いざとなると、思ったより難しかったです。", "reading": "いざとなると、おもったよりむずかしかったです。", "en": "When I actually tried it, it was harder than I expected." }
+    ]
+  },
+  {
+    "id": "n1-kiwamarinai",
+    "level": "N1",
+    "title": { "ja": "〜極まりない", "en": "Extremely 極まりない" },
+    "pattern": "い-adjective stem / Noun の + 極まりない",
+    "function": { "ja": "程度が甚だしいことを表す", "en": "Emphasises an extreme degree" },
+    "explanation": {
+      "ja": "「〜極まりない」は「これ以上ないほど」という意味の強い表現です。",
+      "en": "〜極まりない is a strong expression meaning 'extremely / as much as possible'."
+    },
+    "examples": [
+      { "ja": "彼の態度は失礼極まりない。", "reading": "かれのたいどはしつれいきわまりない。", "en": "His attitude is extremely rude." },
+      { "ja": "この作品は見事極まりない。", "reading": "このさくひんはみごときわまりない。", "en": "This work is absolutely superb." }
+    ]
+  },
+  {
+    "id": "n1-mono-nara",
+    "level": "N1",
+    "title": { "ja": "〜ものなら", "en": "If only I could ものなら" },
+    "pattern": "Verb possible form + ものなら",
+    "function": { "ja": "実現すればという願望を表す", "en": "Expresses a wish that something were possible" },
+    "explanation": {
+      "ja": "「〜ものなら」は「できたらぜひ」という願望や、無理を伴う仮定を表します。",
+      "en": "〜ものなら conveys a strong wish ('if only I could') or a difficult hypothetical."
+    },
+    "examples": [
+      { "ja": "行けるものなら、行きたいです。", "reading": "いけるものなら、いきたいです。", "en": "If I could go, I would love to." },
+      { "ja": "彼を説得できるものなら、してみたい。", "reading": "かれをせっとくできるものなら、してみたい。", "en": "I would love to persuade him, if that were possible." }
+    ]
+  },
+  {
+    "id": "n1-sanzan",
+    "level": "N1",
+    "title": { "ja": "さんざん", "en": "Thoroughly / a great deal" },
+    "pattern": "さんざん + Verb / さんざん + た",
+    "function": { "ja": "程度が甚だしいことを表す副詞", "en": "An adverb meaning 'a lot / thoroughly'" },
+    "explanation": {
+      "ja": "「さんざん」は苦労や後悔が多いときに使う副詞です。",
+      "en": "さんざん is used when there has been a great deal of trouble or regret."
+    },
+    "examples": [
+      { "ja": "さんざん待たされました。", "reading": "さんざんまたされました。", "en": "I was kept waiting forever." },
+      { "ja": "さんざん迷った末に、辞めました。", "reading": "さんざんまよったすえに、やめました。", "en": "After much hesitation, I quit." }
+    ]
+  },
+  {
+    "id": "n1-wo-motte",
+    "level": "N1",
+    "title": { "ja": "〜をもって", "en": "By means of をもって" },
+    "pattern": "Noun + をもって",
+    "function": { "ja": "手段・根拠・時点を改まって表す", "en": "Formally marks a means, basis, or point in time" },
+    "explanation": {
+      "ja": "「〜をもって」は「〜によって」「〜で」の改まった表現です。",
+      "en": "〜をもって is a formal equivalent of 'by / with / through'."
+    },
+    "examples": [
+      { "ja": "彼は実力をもって選ばれました。", "reading": "かれはじつりょくをもってえらばれました。", "en": "He was chosen on the basis of his ability." },
+      { "ja": "本日をもって閉店いたします。", "reading": "ほんじつをもってへいてんいたします。", "en": "We will close as of today." }
+    ]
+  },
+  {
+    "id": "n1-tadashi",
+    "level": "N1",
+    "title": { "ja": "ただし", "en": "However ただし" },
+    "pattern": "文。ただし、文。",
+    "function": { "ja": "例外や条件を付け加える", "en": "Adds an exception or condition to a previous statement" },
+    "explanation": {
+      "ja": "「ただし」は前に述べたことに例外や制限を付け加える接続表現です。",
+      "en": "ただし introduces a caveat or exception to what was just said."
+    },
+    "examples": [
+      { "ja": "入場は無料です。ただし、予約が必要です。", "reading": "にゅうじょうはむりょうです。ただし、よやくがひつようです。", "en": "Admission is free; however, a reservation is required." },
+      { "ja": "誰でも参加できます。ただし、人数に限りがあります。", "reading": "だれでもさんかできます。ただし、にんずうにかぎりがあります。", "en": "Anyone can join, though places are limited." }
+    ]
+  }
+]

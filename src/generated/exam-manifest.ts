@@ -2,11 +2,61 @@
 import type { ExamPaper } from "../types/exam";
 
 import paper0 from "../../data/exams/n1-sample-01.json";
-import paper1 from "../../data/exams/n2-sample-01.json";
-import paper2 from "../../data/exams/n3-sample-01.json";
-import paper3 from "../../data/exams/n4-sample-01.json";
-import paper4 from "../../data/exams/n5-sample-01.json";
-import paper5 from "../../data/exams/n5-sample-02.json";
+import paper1 from "../../data/exams/n1-set-01.json";
+import paper2 from "../../data/exams/n1-set-02.json";
+import paper3 from "../../data/exams/n1-set-03.json";
+import paper4 from "../../data/exams/n1-set-04.json";
+import paper5 from "../../data/exams/n1-set-05.json";
+import paper6 from "../../data/exams/n1-set-06.json";
+import paper7 from "../../data/exams/n1-set-07.json";
+import paper8 from "../../data/exams/n1-set-08.json";
+import paper9 from "../../data/exams/n1-set-09.json";
+import paper10 from "../../data/exams/n1-set-10.json";
+import paper11 from "../../data/exams/n2-sample-01.json";
+import paper12 from "../../data/exams/n2-set-01.json";
+import paper13 from "../../data/exams/n2-set-02.json";
+import paper14 from "../../data/exams/n2-set-03.json";
+import paper15 from "../../data/exams/n2-set-04.json";
+import paper16 from "../../data/exams/n2-set-05.json";
+import paper17 from "../../data/exams/n2-set-06.json";
+import paper18 from "../../data/exams/n2-set-07.json";
+import paper19 from "../../data/exams/n2-set-08.json";
+import paper20 from "../../data/exams/n2-set-09.json";
+import paper21 from "../../data/exams/n2-set-10.json";
+import paper22 from "../../data/exams/n3-sample-01.json";
+import paper23 from "../../data/exams/n3-set-01.json";
+import paper24 from "../../data/exams/n3-set-02.json";
+import paper25 from "../../data/exams/n3-set-03.json";
+import paper26 from "../../data/exams/n3-set-04.json";
+import paper27 from "../../data/exams/n3-set-05.json";
+import paper28 from "../../data/exams/n3-set-06.json";
+import paper29 from "../../data/exams/n3-set-07.json";
+import paper30 from "../../data/exams/n3-set-08.json";
+import paper31 from "../../data/exams/n3-set-09.json";
+import paper32 from "../../data/exams/n3-set-10.json";
+import paper33 from "../../data/exams/n4-sample-01.json";
+import paper34 from "../../data/exams/n4-set-01.json";
+import paper35 from "../../data/exams/n4-set-02.json";
+import paper36 from "../../data/exams/n4-set-03.json";
+import paper37 from "../../data/exams/n4-set-04.json";
+import paper38 from "../../data/exams/n4-set-05.json";
+import paper39 from "../../data/exams/n4-set-06.json";
+import paper40 from "../../data/exams/n4-set-07.json";
+import paper41 from "../../data/exams/n4-set-08.json";
+import paper42 from "../../data/exams/n4-set-09.json";
+import paper43 from "../../data/exams/n4-set-10.json";
+import paper44 from "../../data/exams/n5-sample-01.json";
+import paper45 from "../../data/exams/n5-sample-02.json";
+import paper46 from "../../data/exams/n5-set-01.json";
+import paper47 from "../../data/exams/n5-set-02.json";
+import paper48 from "../../data/exams/n5-set-03.json";
+import paper49 from "../../data/exams/n5-set-04.json";
+import paper50 from "../../data/exams/n5-set-05.json";
+import paper51 from "../../data/exams/n5-set-06.json";
+import paper52 from "../../data/exams/n5-set-07.json";
+import paper53 from "../../data/exams/n5-set-08.json";
+import paper54 from "../../data/exams/n5-set-09.json";
+import paper55 from "../../data/exams/n5-set-10.json";
 
 export const examPapers: ExamPaper[] = [
   paper0 as unknown as ExamPaper,
@@ -15,6 +65,56 @@ export const examPapers: ExamPaper[] = [
   paper3 as unknown as ExamPaper,
   paper4 as unknown as ExamPaper,
   paper5 as unknown as ExamPaper,
+  paper6 as unknown as ExamPaper,
+  paper7 as unknown as ExamPaper,
+  paper8 as unknown as ExamPaper,
+  paper9 as unknown as ExamPaper,
+  paper10 as unknown as ExamPaper,
+  paper11 as unknown as ExamPaper,
+  paper12 as unknown as ExamPaper,
+  paper13 as unknown as ExamPaper,
+  paper14 as unknown as ExamPaper,
+  paper15 as unknown as ExamPaper,
+  paper16 as unknown as ExamPaper,
+  paper17 as unknown as ExamPaper,
+  paper18 as unknown as ExamPaper,
+  paper19 as unknown as ExamPaper,
+  paper20 as unknown as ExamPaper,
+  paper21 as unknown as ExamPaper,
+  paper22 as unknown as ExamPaper,
+  paper23 as unknown as ExamPaper,
+  paper24 as unknown as ExamPaper,
+  paper25 as unknown as ExamPaper,
+  paper26 as unknown as ExamPaper,
+  paper27 as unknown as ExamPaper,
+  paper28 as unknown as ExamPaper,
+  paper29 as unknown as ExamPaper,
+  paper30 as unknown as ExamPaper,
+  paper31 as unknown as ExamPaper,
+  paper32 as unknown as ExamPaper,
+  paper33 as unknown as ExamPaper,
+  paper34 as unknown as ExamPaper,
+  paper35 as unknown as ExamPaper,
+  paper36 as unknown as ExamPaper,
+  paper37 as unknown as ExamPaper,
+  paper38 as unknown as ExamPaper,
+  paper39 as unknown as ExamPaper,
+  paper40 as unknown as ExamPaper,
+  paper41 as unknown as ExamPaper,
+  paper42 as unknown as ExamPaper,
+  paper43 as unknown as ExamPaper,
+  paper44 as unknown as ExamPaper,
+  paper45 as unknown as ExamPaper,
+  paper46 as unknown as ExamPaper,
+  paper47 as unknown as ExamPaper,
+  paper48 as unknown as ExamPaper,
+  paper49 as unknown as ExamPaper,
+  paper50 as unknown as ExamPaper,
+  paper51 as unknown as ExamPaper,
+  paper52 as unknown as ExamPaper,
+  paper53 as unknown as ExamPaper,
+  paper54 as unknown as ExamPaper,
+  paper55 as unknown as ExamPaper,
 ];
 
-export const examPaperIds = ["n1-sample-01","n2-sample-01","n3-sample-01","n4-sample-01","n5-sample-01","n5-sample-02"] as const;
+export const examPaperIds = ["n1-sample-01","n1-set-01","n1-set-02","n1-set-03","n1-set-04","n1-set-05","n1-set-06","n1-set-07","n1-set-08","n1-set-09","n1-set-10","n2-sample-01","n2-set-01","n2-set-02","n2-set-03","n2-set-04","n2-set-05","n2-set-06","n2-set-07","n2-set-08","n2-set-09","n2-set-10","n3-sample-01","n3-set-01","n3-set-02","n3-set-03","n3-set-04","n3-set-05","n3-set-06","n3-set-07","n3-set-08","n3-set-09","n3-set-10","n4-sample-01","n4-set-01","n4-set-02","n4-set-03","n4-set-04","n4-set-05","n4-set-06","n4-set-07","n4-set-08","n4-set-09","n4-set-10","n5-sample-01","n5-sample-02","n5-set-01","n5-set-02","n5-set-03","n5-set-04","n5-set-05","n5-set-06","n5-set-07","n5-set-08","n5-set-09","n5-set-10"] as const;

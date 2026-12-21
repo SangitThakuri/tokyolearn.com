@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
+import { RubifiedWord } from "@/components/RubifiedWord";
 import type { JlptLevel } from "@/types/japanese";
 import { kanjiHref } from "@/lib/site";
 
@@ -79,7 +80,7 @@ export function LevelExplorer({
   kanji,
   vocab,
 }: LevelExplorerProps) {
-  const [tab, setTab] = useState<Tab>("kanji");
+  const [manualTab, setManualTab] = useState<Tab | null>(null);
   const [query, setQuery] = useState("");
   const [strokeFilter, setStrokeFilter] = useState<StrokeFilter>("all");
   const [posFilter, setPosFilter] = useState<PosFilter>("all");
@@ -92,6 +93,12 @@ export function LevelExplorer({
   const [quizScore, setQuizScore] = useState(0);
 
   const normalizedQuery = query.trim().toLocaleLowerCase();
+
+  // Deep links such as /jlpt/n5#vocab open a dataset; #flashcards / #quiz open
+  // a tool. Deriving from the store avoids a cascading setState in an effect.
+  const hash = useSyncExternalStore(subscribeToHash, readHash, () => "");
+  const hashTab: Tab = hash === "vocab" ? "vocab" : "kanji";
+  const tab: Tab = manualTab ?? hashTab;
 
   // Reset pagination and drill state whenever the active filters change.
   // React's documented "adjust state while rendering" pattern avoids an
@@ -107,8 +114,6 @@ export function LevelExplorer({
     setRevealed(false);
   }
 
-  // Deep links such as /jlpt/n5#flashcards open the matching tool on load.
-  const hash = useSyncExternalStore(subscribeToHash, readHash, () => "");
   const [manualTool, setManualTool] = useState<Tool>("none");
   const hashTool: Tool =
     hash === "flashcards" || hash === "quiz" ? hash : "none";
@@ -408,7 +413,7 @@ export function LevelExplorer({
               type="button"
               role="tab"
               aria-selected={tab === value}
-              onClick={() => setTab(value)}
+              onClick={() => setManualTab(value)}
               className={`rounded-full px-4 py-2 text-sm font-bold transition-colors ${
                 tab === value
                   ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950"
@@ -502,12 +507,11 @@ export function LevelExplorer({
                 key={`${item.word}-${item.reading}`}
                 className="flex h-full flex-col gap-1.5 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900"
               >
-                <p lang="ja" className="text-2xl font-black text-slate-950 dark:text-white">
-                  {item.word}
-                </p>
-                <p lang="ja" className="text-sm font-semibold text-emerald-700 dark:text-emerald-400">
-                  {item.reading}
-                </p>
+                <RubifiedWord
+                  word={item.word}
+                  reading={item.reading}
+                  className="text-2xl font-black text-slate-950 dark:text-white"
+                />
                 <p className="text-sm text-slate-800 dark:text-slate-200">{item.meaning}</p>
                 <p className="mt-auto text-xs text-slate-500 dark:text-slate-400">
                   {item.partOfSpeech}

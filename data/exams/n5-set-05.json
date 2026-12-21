@@ -1,0 +1,449 @@
+{
+  "id": "n5-set-05",
+  "level": "N5",
+  "session": "Set 05",
+  "title": {
+    "ja": "JLPT N5 練習問題集 05",
+    "en": "JLPT N5 Practice Set 05"
+  },
+  "description": {
+    "ja": "過去問題風の練習問題集です。語彙・文法・読解をまとめて復習できます。",
+    "en": "A mixed review set: fresh vocabulary questions from the open datasets plus curated grammar and reading practice."
+  },
+  "passages": [
+    {
+      "id": "n5-set-05-passage-01",
+      "title": {
+        "ja": "学校の前の店",
+        "en": "The shop in front of the school"
+      },
+      "text": {
+        "ja": "私の学校は駅の近くにあります。毎朝、私は七時に家を出て、自転車で学校へ行きます。学校の前には小さな店があります。そこで牛乳とパンを買います。店の人はとても親切です。",
+        "en": "My school is near the station. Every morning I leave home at seven and ride a bicycle to school. In front of the school there is a small shop. I buy milk and bread there. The shopkeeper is very kind."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "n5-set-05-q01",
+      "section": "vocab",
+      "type": "kanji-reading",
+      "prompt": {
+        "ja": "「書」の読み方として正しいものはどれですか。",
+        "en": "Which is the correct reading of 書?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "ここの"
+        },
+        {
+          "label": "2",
+          "text": "む"
+        },
+        {
+          "label": "3",
+          "text": "かく"
+        },
+        {
+          "label": "4",
+          "text": "くう"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "ja": "「書」は「かく」と読み、write という意味です。",
+        "en": "書 is read かく and means \"write\"."
+      }
+    },
+    {
+      "id": "n5-set-05-q02",
+      "section": "vocab",
+      "type": "orthography",
+      "prompt": {
+        "ja": "「じしょ」を漢字で書くとどれですか。",
+        "en": "Which kanji spells じしょ?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "図書館"
+        },
+        {
+          "label": "2",
+          "text": "泳ぐ"
+        },
+        {
+          "label": "3",
+          "text": "軽い"
+        },
+        {
+          "label": "4",
+          "text": "辞書"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "ja": "「辞書」は「じしょ」と読み、dictionary という意味です。",
+        "en": "辞書 is read じしょ and means \"dictionary\"."
+      }
+    },
+    {
+      "id": "n5-set-05-q03",
+      "section": "vocab",
+      "type": "usage",
+      "prompt": {
+        "ja": "「姉」の意味はどれですか。",
+        "en": "What does 姉 mean?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "park"
+        },
+        {
+          "label": "2",
+          "text": "(humble) older sister"
+        },
+        {
+          "label": "3",
+          "text": "famous"
+        },
+        {
+          "label": "4",
+          "text": "calendar"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "ja": "「姉」（あね）は (humble) older sister という意味です。",
+        "en": "姉 (あね) means \"(humble) older sister\"."
+      }
+    },
+    {
+      "id": "n5-set-05-q04",
+      "section": "vocab",
+      "type": "contextual-expression",
+      "prompt": {
+        "ja": "「for the first time」という意味の動詞はどれですか。",
+        "en": "Which verb means \"for the first time\"?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "帰る"
+        },
+        {
+          "label": "2",
+          "text": "今週"
+        },
+        {
+          "label": "3",
+          "text": "初めて"
+        },
+        {
+          "label": "4",
+          "text": "質問"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "ja": "「初めて」（はじめて）は for the first time という意味の動詞です。",
+        "en": "初めて (はじめて) is the verb meaning \"for the first time\"."
+      }
+    },
+    {
+      "id": "n5-set-05-q05",
+      "section": "vocab",
+      "type": "paraphrase",
+      "prompt": {
+        "ja": "「年」の意味はどれですか。",
+        "en": "What does the kanji 年 mean?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "year"
+        },
+        {
+          "label": "2",
+          "text": "car"
+        },
+        {
+          "label": "3",
+          "text": "spirit"
+        },
+        {
+          "label": "4",
+          "text": "come"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「年」は year という意味です。",
+        "en": "年 means \"year\"."
+      }
+    },
+    {
+      "id": "n5-set-05-q06",
+      "section": "vocab",
+      "type": "kanji-reading",
+      "prompt": {
+        "ja": "「出」の読み方として正しいものはどれですか。",
+        "en": "Which is the correct reading of 出?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "ひと"
+        },
+        {
+          "label": "2",
+          "text": "でる"
+        },
+        {
+          "label": "3",
+          "text": "きた"
+        },
+        {
+          "label": "4",
+          "text": "やすむ"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "ja": "「出」は「でる」と読み、exit という意味です。",
+        "en": "出 is read でる and means \"exit\"."
+      }
+    },
+    {
+      "id": "n5-set-05-curated-grammar-01",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": {
+        "ja": "私は毎朝、コーヒー＿飲みます。",
+        "en": "I drink coffee every morning. Choose the correct particle."
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "を",
+          "translation": "direct object marker"
+        },
+        {
+          "label": "2",
+          "text": "が",
+          "translation": "subject marker"
+        },
+        {
+          "label": "3",
+          "text": "に",
+          "translation": "destination marker"
+        },
+        {
+          "label": "4",
+          "text": "で",
+          "translation": "location / means marker"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「飲みます」は他動詞なので、目的語の「コーヒー」には「を」を使います。",
+        "en": "飲みます is a transitive verb, so the object コーヒー takes the particle を."
+      }
+    },
+    {
+      "id": "n5-set-05-curated-grammar-02",
+      "section": "grammar",
+      "type": "scrambled-sentence",
+      "prompt": {
+        "ja": "きのう、私は ＿ ＿ ★ ＿ 。",
+        "en": "Yesterday I ＿ ＿ ★ ＿ . Put the four options in the correct order; the ★ slot is the answer."
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "本を",
+          "translation": "a book"
+        },
+        {
+          "label": "2",
+          "text": "読みました",
+          "translation": "read"
+        },
+        {
+          "label": "3",
+          "text": "図書館で",
+          "translation": "at the library"
+        },
+        {
+          "label": "4",
+          "text": "友達と",
+          "translation": "with a friend"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "正しい順序は 3→4→1→2 で、「きのう、私は図書館で友達と本を読みました。」になります。★ には 1「本を」が入ります。",
+        "en": "The correct order is 3→4→1→2: きのう、私は図書館で友達と本を読みました。The ★ slot takes option 1, 本を."
+      },
+      "scrambled": {
+        "correctOrder": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "starSlotIndex": 2,
+        "completedSentence": "きのう、私は図書館で友達と本を読みました。"
+      }
+    },
+    {
+      "id": "n5-set-05-curated-grammar-03",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": {
+        "ja": "これは私の犬です。名前はクロです。毎日、私と一緒に公園へ＿。",
+        "en": "This is my dog. Its name is Kuro. Every day it ＿ to the park with me."
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "行きます",
+          "translation": "goes"
+        },
+        {
+          "label": "2",
+          "text": "行きません",
+          "translation": "does not go"
+        },
+        {
+          "label": "3",
+          "text": "行った",
+          "translation": "went"
+        },
+        {
+          "label": "4",
+          "text": "行かなかった",
+          "translation": "did not go"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「毎日」という習慣を表す文なので、現在形の「行きます」が合います。",
+        "en": "毎日 describes a habit, so the present-tense 行きます fits."
+      }
+    },
+    {
+      "id": "n5-set-05-curated-reading-01",
+      "section": "reading",
+      "type": "short-reading",
+      "prompt": {
+        "ja": "学校はどこにありますか。",
+        "en": "Where is the school?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "駅の近く",
+          "translation": "near the station"
+        },
+        {
+          "label": "2",
+          "text": "公園の近く",
+          "translation": "near the park"
+        },
+        {
+          "label": "3",
+          "text": "店の中",
+          "translation": "inside the shop"
+        },
+        {
+          "label": "4",
+          "text": "家の前",
+          "translation": "in front of the house"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "本文の最初に「私の学校は駅の近くにあります」とあります。",
+        "en": "The first sentence says 私の学校は駅の近くにあります."
+      },
+      "passageId": "n5-set-05-passage-01"
+    },
+    {
+      "id": "n5-set-05-curated-reading-02",
+      "section": "reading",
+      "type": "short-reading",
+      "prompt": {
+        "ja": "私は、どうやって学校へ行きますか。",
+        "en": "How does the writer go to school?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "自転車で",
+          "translation": "by bicycle"
+        },
+        {
+          "label": "2",
+          "text": "電車で",
+          "translation": "by train"
+        },
+        {
+          "label": "3",
+          "text": "バスで",
+          "translation": "by bus"
+        },
+        {
+          "label": "4",
+          "text": "歩いて",
+          "translation": "on foot"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「自転車で学校へ行きます」とあるので、答えは 1 です。",
+        "en": "The text says 自転車で学校へ行きます, so the answer is option 1."
+      },
+      "passageId": "n5-set-05-passage-01"
+    },
+    {
+      "id": "n5-set-05-curated-reading-03",
+      "section": "reading",
+      "type": "short-reading",
+      "prompt": {
+        "ja": "店で何を買いますか。",
+        "en": "What does the writer buy at the shop?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "牛乳とパン",
+          "translation": "milk and bread"
+        },
+        {
+          "label": "2",
+          "text": "コーヒーとパン",
+          "translation": "coffee and bread"
+        },
+        {
+          "label": "3",
+          "text": "牛乳と卵",
+          "translation": "milk and eggs"
+        },
+        {
+          "label": "4",
+          "text": "水とパン",
+          "translation": "water and bread"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「そこで牛乳とパンを買います」の「そこ」は学校の前の店を指します。",
+        "en": "そこ refers to the shop in front of the school; the writer buys 牛乳とパン there."
+      },
+      "passageId": "n5-set-05-passage-01"
+    }
+  ]
+}

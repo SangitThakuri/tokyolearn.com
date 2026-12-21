@@ -1,0 +1,449 @@
+{
+  "id": "n3-set-02",
+  "level": "N3",
+  "session": "Set 02",
+  "title": {
+    "ja": "JLPT N3 練習問題集 02",
+    "en": "JLPT N3 Practice Set 02"
+  },
+  "description": {
+    "ja": "過去問題風の練習問題集です。語彙・文法・読解をまとめて復習できます。",
+    "en": "A mixed review set: fresh vocabulary questions from the open datasets plus curated grammar and reading practice."
+  },
+  "passages": [
+    {
+      "id": "n3-set-02-passage-01",
+      "title": {
+        "ja": "駅の掲示板",
+        "en": "The station noticeboard"
+      },
+      "text": {
+        "ja": "先週、駅の掲示板に、イベントの案内が貼ってありました。そのイベントは、土曜日に駅前の広場で開かれる予定でした。私は友人と行こうと思いましたが、当日は雨が降っていました。それでも、多くの人が集まっていて、子どもたちが歌を歌っていました。私は写真を何枚も撮りました。雨の日でしたが、楽しい午後になりました。",
+        "en": "Last week, a notice about an event was posted on the station noticeboard. The event was planned for Saturday in the plaza in front of the station. I thought about going with a friend, but it rained that day. Even so, many people had gathered and children were singing songs. I took many photos. It was a rainy day, but it turned into an enjoyable afternoon."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "n3-set-02-q01",
+      "section": "vocab",
+      "type": "kanji-reading",
+      "prompt": {
+        "ja": "「解」の読み方として正しいものはどれですか。",
+        "en": "Which is the correct reading of 解?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "し"
+        },
+        {
+          "label": "2",
+          "text": "とく"
+        },
+        {
+          "label": "3",
+          "text": "ねがう"
+        },
+        {
+          "label": "4",
+          "text": "つみ"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "ja": "「解」は「とく」と読み、unravel という意味です。",
+        "en": "解 is read とく and means \"unravel\"."
+      }
+    },
+    {
+      "id": "n3-set-02-q02",
+      "section": "vocab",
+      "type": "orthography",
+      "prompt": {
+        "ja": "「きにいる」を漢字で書くとどれですか。",
+        "en": "Which kanji spells きにいる?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "手術"
+        },
+        {
+          "label": "2",
+          "text": "霜"
+        },
+        {
+          "label": "3",
+          "text": "気に入る"
+        },
+        {
+          "label": "4",
+          "text": "歌手"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "ja": "「気に入る」は「きにいる」と読み、to be pleased with という意味です。",
+        "en": "気に入る is read きにいる and means \"to be pleased with\"."
+      }
+    },
+    {
+      "id": "n3-set-02-q03",
+      "section": "vocab",
+      "type": "usage",
+      "prompt": {
+        "ja": "「ラケット」の意味はどれですか。",
+        "en": "What does ラケット mean?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "handsome"
+        },
+        {
+          "label": "2",
+          "text": "paddle"
+        },
+        {
+          "label": "3",
+          "text": "stimulus"
+        },
+        {
+          "label": "4",
+          "text": "softly"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "ja": "「ラケット」（ラケット）は paddle という意味です。",
+        "en": "ラケット (ラケット) means \"paddle\"."
+      }
+    },
+    {
+      "id": "n3-set-02-q04",
+      "section": "vocab",
+      "type": "contextual-expression",
+      "prompt": {
+        "ja": "「to be lacking」という意味の動詞はどれですか。",
+        "en": "Which verb means \"to be lacking\"?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "欠ける"
+        },
+        {
+          "label": "2",
+          "text": "診察"
+        },
+        {
+          "label": "3",
+          "text": "直"
+        },
+        {
+          "label": "4",
+          "text": "繰り返す"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「欠ける」（かける）は to be lacking という意味の動詞です。",
+        "en": "欠ける (かける) is the verb meaning \"to be lacking\"."
+      }
+    },
+    {
+      "id": "n3-set-02-q05",
+      "section": "vocab",
+      "type": "paraphrase",
+      "prompt": {
+        "ja": "「亡」の意味はどれですか。",
+        "en": "What does the kanji 亡 mean?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "spot"
+        },
+        {
+          "label": "2",
+          "text": "once upon a time"
+        },
+        {
+          "label": "3",
+          "text": "invariably"
+        },
+        {
+          "label": "4",
+          "text": "deceased"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "ja": "「亡」は deceased という意味です。",
+        "en": "亡 means \"deceased\"."
+      }
+    },
+    {
+      "id": "n3-set-02-q06",
+      "section": "vocab",
+      "type": "kanji-reading",
+      "prompt": {
+        "ja": "「宿」の読み方として正しいものはどれですか。",
+        "en": "Which is the correct reading of 宿?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "やど"
+        },
+        {
+          "label": "2",
+          "text": "しょう"
+        },
+        {
+          "label": "3",
+          "text": "なく"
+        },
+        {
+          "label": "4",
+          "text": "あらう"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「宿」は「やど」と読み、inn という意味です。",
+        "en": "宿 is read やど and means \"inn\"."
+      }
+    },
+    {
+      "id": "n3-set-02-curated-grammar-01",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": {
+        "ja": "彼は日本語が上手な＿、英語も話せます。",
+        "en": "He is good at Japanese and ＿ can speak English."
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "うえに",
+          "translation": "in addition"
+        },
+        {
+          "label": "2",
+          "text": "一方で",
+          "translation": "on the other hand"
+        },
+        {
+          "label": "3",
+          "text": "かわりに",
+          "translation": "instead"
+        },
+        {
+          "label": "4",
+          "text": "ばかりに",
+          "translation": "just because"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "良い点を追加する意味では「〜うえに」を使います。",
+        "en": "〜うえに adds another positive point: he is good at Japanese and also speaks English."
+      }
+    },
+    {
+      "id": "n3-set-02-curated-grammar-02",
+      "section": "grammar",
+      "type": "scrambled-sentence",
+      "prompt": {
+        "ja": "雨が降った ＿ ＿ ★ ＿ 。",
+        "en": "Because it rained, ＿ ＿ ★ ＿ . Put the four options in order; the ★ slot is the answer."
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "花が",
+          "translation": "flowers"
+        },
+        {
+          "label": "2",
+          "text": "おかげで",
+          "translation": "thanks to"
+        },
+        {
+          "label": "3",
+          "text": "元気になりました",
+          "translation": "became lively"
+        },
+        {
+          "label": "4",
+          "text": "庭の",
+          "translation": "garden"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "ja": "正しい順序は 2→4→1→3 で、「雨が降ったおかげで、庭の花が元気になりました。」になります。★ には 4「庭の」が入ります。",
+        "en": "The correct order is 2→4→1→3: 雨が降ったおかげで、庭の花が元気になりました。The ★ slot takes option 4, 庭の."
+      },
+      "scrambled": {
+        "correctOrder": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "starSlotIndex": 1,
+        "completedSentence": "雨が降ったおかげで、庭の花が元気になりました。"
+      }
+    },
+    {
+      "id": "n3-set-02-curated-grammar-03",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": {
+        "ja": "この店は安いです。＿、味もいいです。",
+        "en": "This restaurant is cheap. ＿, the food is good too."
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "それに",
+          "translation": "besides"
+        },
+        {
+          "label": "2",
+          "text": "それで",
+          "translation": "so"
+        },
+        {
+          "label": "3",
+          "text": "だから",
+          "translation": "therefore"
+        },
+        {
+          "label": "4",
+          "text": "しかし",
+          "translation": "however"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "同じ方向の情報を追加するので、「それに」が合います。",
+        "en": "It adds another matching point, so それに (besides) is correct."
+      }
+    },
+    {
+      "id": "n3-set-02-curated-reading-01",
+      "section": "reading",
+      "type": "mid-length-reading",
+      "prompt": {
+        "ja": "掲示板には何が貼ってありましたか。",
+        "en": "What was posted on the noticeboard?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "イベントの案内",
+          "translation": "an event announcement"
+        },
+        {
+          "label": "2",
+          "text": "雨の知らせ",
+          "translation": "a rain notice"
+        },
+        {
+          "label": "3",
+          "text": "写真展のポスター",
+          "translation": "a photo exhibition poster"
+        },
+        {
+          "label": "4",
+          "text": "時間割",
+          "translation": "a timetable"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「イベントの案内が貼ってありました」とあります。",
+        "en": "The passage says イベントの案内が貼ってありました."
+      },
+      "passageId": "n3-set-02-passage-01"
+    },
+    {
+      "id": "n3-set-02-curated-reading-02",
+      "section": "reading",
+      "type": "mid-length-reading",
+      "prompt": {
+        "ja": "イベントはどこで開かれる予定でしたか。",
+        "en": "Where was the event planned to be held?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "駅前の広場",
+          "translation": "the plaza in front of the station"
+        },
+        {
+          "label": "2",
+          "text": "学校の体育館",
+          "translation": "the school gym"
+        },
+        {
+          "label": "3",
+          "text": "駅の中",
+          "translation": "inside the station"
+        },
+        {
+          "label": "4",
+          "text": "友人のお宅",
+          "translation": "a friend's home"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「土曜日に駅前の広場で開かれる予定でした」とあります。",
+        "en": "The text says it was planned for 駅前の広場."
+      },
+      "passageId": "n3-set-02-passage-01"
+    },
+    {
+      "id": "n3-set-02-curated-reading-03",
+      "section": "reading",
+      "type": "mid-length-reading",
+      "prompt": {
+        "ja": "筆者は、その日何をしましたか。",
+        "en": "What did the writer do that day?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "写真をたくさん撮りました",
+          "translation": "took many photos"
+        },
+        {
+          "label": "2",
+          "text": "歌を歌いました",
+          "translation": "sang songs"
+        },
+        {
+          "label": "3",
+          "text": "掲示板を書きました",
+          "translation": "wrote the noticeboard"
+        },
+        {
+          "label": "4",
+          "text": "雨の中を走りました",
+          "translation": "ran in the rain"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "子どもたちが歌を歌っていましたが、筆者は「写真を何枚も撮りました」と述べています。",
+        "en": "The children sang, but the writer says 写真を何枚も撮りました."
+      },
+      "passageId": "n3-set-02-passage-01"
+    }
+  ]
+}

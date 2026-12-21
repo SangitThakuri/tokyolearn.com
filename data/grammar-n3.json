@@ -1,0 +1,92 @@
+[
+  {
+    "id": "n3-keredo",
+    "level": "N3",
+    "title": { "ja": "〜けれど / 〜けど", "en": "Although けれど" },
+    "pattern": "Plain form + けれど / けど",
+    "function": { "ja": "逆接の関係を表す", "en": "Links two contrasting ideas" },
+    "explanation": {
+      "ja": "「〜けれど」は前の文と後ろの文が反対の関係にあることを表します。",
+      "en": "〜けれど connects clauses whose contents contrast with each other."
+    },
+    "examples": [
+      { "ja": "この服は高いけれど、質がいいです。", "reading": "このふくはたかいけれど、しつがいいです。", "en": "This clothing is expensive, but the quality is good." },
+      { "ja": "雨は降っていないけど、寒いです。", "reading": "あめはふっていないけど、さむいです。", "en": "It is not raining, but it is cold." }
+    ]
+  },
+  {
+    "id": "n3-node",
+    "level": "N3",
+    "title": { "ja": "〜ので", "en": "Because ので" },
+    "pattern": "Plain form + ので",
+    "function": { "ja": "理由や原因を穏やかに表す", "en": "Gives a soft, explanatory reason" },
+    "explanation": {
+      "ja": "「〜ので」は客観的な理由を表し、「から」より柔らかい印象です。",
+      "en": "〜ので gives a reason or cause with a gentler tone than から."
+    },
+    "examples": [
+      { "ja": "雨が降っているので、家にいます。", "reading": "あめがふっているので、いえにいます。", "en": "Because it is raining, I am staying home." },
+      { "ja": "時間がないので、急ぎます。", "reading": "じかんがないので、いそぎます。", "en": "I am in a hurry because there is no time." }
+    ]
+  },
+  {
+    "id": "n3-sou-hearsay",
+    "level": "N3",
+    "title": { "ja": "〜そうです（伝聞）", "en": "I heard that そうです" },
+    "pattern": "Plain form + そうです",
+    "function": { "ja": "伝聞を表す", "en": "Reports hearsay or information from others" },
+    "explanation": {
+      "ja": "「〜そうです」は他の人から聞いた情報を伝えます。様態の「そうです」と区別しましょう。",
+      "en": "〜そうです reports information heard from someone else, unlike the appearance use of そうです."
+    },
+    "examples": [
+      { "ja": "彼はもう帰ったそうです。", "reading": "かれはもうかえったそうです。", "en": "I heard he already went home." },
+      { "ja": "この店は高いそうです。", "reading": "このみせはたかいそうです。", "en": "I hear this restaurant is expensive." }
+    ]
+  },
+  {
+    "id": "n3-ba",
+    "level": "N3",
+    "title": { "ja": "〜ば", "en": "Conditional ば" },
+    "pattern": "Verb ば-form / い-adjective ければ",
+    "function": { "ja": "条件と結果を表す", "en": "Expresses a condition and its result" },
+    "explanation": {
+      "ja": "「〜ば」は「もし〜なら」という条件を表します。",
+      "en": "〜ば expresses 'if / when' conditions and their consequences."
+    },
+    "examples": [
+      { "ja": "春になれば、花が咲きます。", "reading": "はるになれば、はながさきます。", "en": "When spring comes, flowers bloom." },
+      { "ja": "安ければ、買います。", "reading": "やすければ、かいます。", "en": "If it is cheap, I will buy it." }
+    ]
+  },
+  {
+    "id": "n3-noni",
+    "level": "N3",
+    "title": { "ja": "〜のに", "en": "Even though のに" },
+    "pattern": "Plain form + のに",
+    "function": { "ja": "意外さを含む逆接を表す", "en": "Expresses surprise or frustration about a contrast" },
+    "explanation": {
+      "ja": "「〜のに」は期待と結果が食い違うときに使い、話し手の気持ちがこもります。",
+      "en": "〜のに marks a contrast that goes against expectation, often with regret or surprise."
+    },
+    "examples": [
+      { "ja": "たくさん勉強したのに、試験に落ちました。", "reading": "たくさんべんきょうしたのに、しけんにおちました。", "en": "Even though I studied a lot, I failed the exam." },
+      { "ja": "寒いのに、窓が開いています。", "reading": "さむいのに、まどがあいています。", "en": "Even though it is cold, the window is open." }
+    ]
+  },
+  {
+    "id": "n3-nagaramo",
+    "level": "N3",
+    "title": { "ja": "〜ながらも", "en": "Although ながらも" },
+    "pattern": "Stem / い-adjective ながらも",
+    "function": { "ja": "譲歩を含んだ逆接を表す", "en": "Shows concession: 'even though… still…'" },
+    "explanation": {
+      "ja": "「〜ながらも」は「〜なのに」より改まった表現で、逆接を表します。",
+      "en": "〜ながらも is a more formal way to say 'although / even though'."
+    },
+    "examples": [
+      { "ja": "狭いながらも、この家が好きです。", "reading": "せまいながらも、このいえがすきです。", "en": "Even though it is small, I like this house." },
+      { "ja": "彼は若いながらも、経験が豊富です。", "reading": "かれはわかいながらも、けいけんがほうふです。", "en": "Although he is young, he is very experienced." }
+    ]
+  }
+]

@@ -7,6 +7,17 @@
     "Yu Gothic", Meiryo, ui-sans-serif, system-ui, sans-serif;
 }
 
+ruby rt {
+  font-size: 0.48em;
+  font-weight: 600;
+  line-height: 1;
+  color: #007956;
+}
+
+.dark ruby rt {
+  color: #5ee9b5;
+}
+
 :root {
   color-scheme: light;
 }

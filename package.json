@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "generate:exams": "node scripts/generate-exam-manifest.mjs",
+    "generate:exam-sets": "node scripts/generate-exam-sets.mjs",
     "predev": "npm run generate:exams",
     "dev": "next dev",
     "prebuild": "npm run generate:exams",

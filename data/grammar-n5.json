@@ -1,0 +1,92 @@
+[
+  {
+    "id": "n5-wa",
+    "level": "N5",
+    "title": { "ja": "〜は", "en": "Topic marker は" },
+    "pattern": "Noun は …",
+    "function": { "ja": "文の主題を示す", "en": "Marks the topic of a sentence" },
+    "explanation": {
+      "ja": "「は」は文が何について話しているかを示します。既に知られている情報を topic として置くときに使います。",
+      "en": "は marks what a sentence is about. Use it to introduce the topic, especially information the listener already knows."
+    },
+    "examples": [
+      { "ja": "私は学生です。", "reading": "わたしはがくせいです。", "en": "I am a student." },
+      { "ja": "この本は面白いです。", "reading": "このほんはおもしろいです。", "en": "This book is interesting." }
+    ]
+  },
+  {
+    "id": "n5-ga",
+    "level": "N5",
+    "title": { "ja": "〜が", "en": "Subject marker が" },
+    "pattern": "Noun が …",
+    "function": { "ja": "主語や新情報を示す", "en": "Marks the subject or new information" },
+    "explanation": {
+      "ja": "「が」は動作の主語や、初めて出てくる情報を示します。「は」と違い、そのもの自体を強調します。",
+      "en": "が marks the subject or newly introduced information. Unlike は, it emphasises the thing itself."
+    },
+    "examples": [
+      { "ja": "誰が来ましたか。", "reading": "だれがきましたか。", "en": "Who came?" },
+      { "ja": "猫がいます。", "reading": "ねこがいます。", "en": "There is a cat." }
+    ]
+  },
+  {
+    "id": "n5-wo",
+    "level": "N5",
+    "title": { "ja": "〜を", "en": "Object marker を" },
+    "pattern": "Noun を Verb",
+    "function": { "ja": "動作の対象を示す", "en": "Marks the direct object of an action" },
+    "explanation": {
+      "ja": "「を」は動作が及ぶ対象を示します。他動詞と一緒に使います。",
+      "en": "を marks the object that receives an action. It is used with transitive verbs."
+    },
+    "examples": [
+      { "ja": "水を飲みます。", "reading": "みずをのみます。", "en": "I drink water." },
+      { "ja": "本を読みます。", "reading": "ほんをよみます。", "en": "I read a book." }
+    ]
+  },
+  {
+    "id": "n5-ni",
+    "level": "N5",
+    "title": { "ja": "〜に", "en": "Destination / time marker に" },
+    "pattern": "Place / Time に …",
+    "function": { "ja": "到達点や時点を示す", "en": "Marks a destination or a point in time" },
+    "explanation": {
+      "ja": "「に」は移動の目的地や、動作が行われる時点を示します。",
+      "en": "に marks the destination of movement and the specific time when something happens."
+    },
+    "examples": [
+      { "ja": "学校に行きます。", "reading": "がっこうにいきます。", "en": "I go to school." },
+      { "ja": "七時に起きます。", "reading": "しちじにおきます。", "en": "I get up at seven." }
+    ]
+  },
+  {
+    "id": "n5-de",
+    "level": "N5",
+    "title": { "ja": "〜で", "en": "Place / means marker で" },
+    "pattern": "Place / Tool で …",
+    "function": { "ja": "場所や手段を示す", "en": "Marks the place or means of an action" },
+    "explanation": {
+      "ja": "「で」は動作が行われる場所や、使う道具・手段を示します。",
+      "en": "で marks where an action takes place or the tool/method used to do it."
+    },
+    "examples": [
+      { "ja": "図書館で勉強します。", "reading": "としょかんでべんきょうします。", "en": "I study at the library." },
+      { "ja": "電車で行きます。", "reading": "でんしゃでいきます。", "en": "I go by train." }
+    ]
+  },
+  {
+    "id": "n5-nai",
+    "level": "N5",
+    "title": { "ja": "〜ない / 〜ません", "en": "Negative forms" },
+    "pattern": "Verb ない form / ません",
+    "function": { "ja": "否定を表す", "en": "Expresses negation" },
+    "explanation": {
+      "ja": "動詞のない形は話し言葉の否定、ません形は丁寧な否定です。",
+      "en": "The ない form is the plain negative; ません is the polite negative of a verb."
+    },
+    "examples": [
+      { "ja": "朝ご飯を食べません。", "reading": "あさごはんをたべません。", "en": "I do not eat breakfast." },
+      { "ja": "今日は行きたくないです。", "reading": "きょうはいきたくないです。", "en": "I do not want to go today." }
+    ]
+  }
+]

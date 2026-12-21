@@ -1,7 +1,19 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { KanjiPreviewCard } from "@/components/KanjiPreviewCard";
+import { ShareButtons } from "@/components/ShareButtons";
 import { levelCounts, previewKanji } from "@/lib/data.server";
-import { LEVELS, LEVEL_META, levelHref, practiceHref } from "@/lib/site";
+import {
+  LEVELS,
+  LEVEL_META,
+  absoluteUrl,
+  levelHref,
+  practiceHref,
+} from "@/lib/site";
+
+export const metadata: Metadata = {
+  alternates: { canonical: absoluteUrl("/") },
+};
 
 const levelTotals = LEVELS.reduce(
   (totals, level) => {
@@ -54,6 +66,38 @@ const studyModes = [
   },
 ] as const;
 
+const faqs = [
+  ...LEVELS.map((level) => ({
+    question: `How many kanji are in JLPT ${level}?`,
+    answer: `TokyoLearn includes ${levelCounts(level).kanji} JLPT ${level} kanji, each with readings, meanings, stroke counts and example words. Browse them in the ${level} hub.`,
+  })),
+  {
+    question: "Is TokyoLearn really free?",
+    answer:
+      "Yes. Every kanji page, flashcard deck, quiz, exam and tool is free, with no account, paywall, or ads.",
+  },
+  {
+    question: "Do I need an account to study?",
+    answer:
+      "No. Nothing is stored on a server: your progress lives in this browser's localStorage, so you can start studying immediately.",
+  },
+  {
+    question: "Where is my progress saved?",
+    answer:
+      "Flashcard ratings, quiz bests and exam scores are saved locally under the tokyolearn:progress:v1 localStorage key. Clearing your browser site data removes them.",
+  },
+];
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map(({ question, answer }) => ({
+    "@type": "Question",
+    name: question,
+    acceptedAnswer: { "@type": "Answer", text: answer },
+  })),
+};
+
 const eyebrowClass =
   "text-[11px] font-black tracking-[0.2em] text-emerald-700 uppercase dark:text-emerald-400";
 const sectionTitleClass =
@@ -62,6 +106,13 @@ const sectionTitleClass =
 export default function HomePage() {
   return (
     <main className="mx-auto flex w-full max-w-6xl flex-col gap-20 px-5 pt-12 pb-16 sm:px-8 sm:pt-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
+
       <section className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)] lg:gap-14">
         <div className="max-w-xl">
           <p className={eyebrowClass}>
@@ -251,6 +302,45 @@ export default function HomePage() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section aria-labelledby="faq-heading" className="flex flex-col gap-6">
+        <div>
+          <p className={eyebrowClass}>Questions</p>
+          <h2 id="faq-heading" className={`mt-1 ${sectionTitleClass}`}>
+            Frequently asked questions
+          </h2>
+        </div>
+        <ul className="grid gap-3 sm:grid-cols-2">
+          {faqs.map(({ question, answer }) => (
+            <li
+              key={question}
+              className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900"
+            >
+              <details className="group">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-sm font-bold text-slate-950 dark:text-white">
+                  {question}
+                  <span
+                    aria-hidden="true"
+                    className="text-lg font-bold text-emerald-700 transition-transform group-open:rotate-45 dark:text-emerald-400"
+                  >
+                    +
+                  </span>
+                </summary>
+                <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                  {answer}
+                </p>
+              </details>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="flex flex-col gap-3 border-t border-slate-200 pt-8 dark:border-slate-800">
+        <ShareButtons />
+        <p className="text-xs text-slate-500 dark:text-slate-500">
+          Free forever · No login · Your progress stays in this browser.
+        </p>
       </section>
     </main>
   );

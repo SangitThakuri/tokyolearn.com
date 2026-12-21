@@ -8,6 +8,7 @@ import { THEME_STORAGE_KEY } from "@/lib/theme";
 
 const STUDY_LINKS = [
   { href: "/exams/", label: "過去問題集", hint: "Exams" },
+  { href: "/learn/", label: "Learn" },
   { href: practiceHref("flashcards", "N5"), label: "Flashcards" },
   { href: practiceHref("quiz", "N5"), label: "Quiz" },
   { href: "/tools/", label: "Tools" },

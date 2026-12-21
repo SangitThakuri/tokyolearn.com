@@ -1,0 +1,449 @@
+{
+  "id": "n2-set-07",
+  "level": "N2",
+  "session": "Set 07",
+  "title": {
+    "ja": "JLPT N2 練習問題集 07",
+    "en": "JLPT N2 Practice Set 07"
+  },
+  "description": {
+    "ja": "過去問題風の練習問題集です。語彙・文法・読解をまとめて復習できます。",
+    "en": "A mixed review set: fresh vocabulary questions from the open datasets plus curated grammar and reading practice."
+  },
+  "passages": [
+    {
+      "id": "n2-set-07-passage-01",
+      "title": {
+        "ja": "地域図書館の再開",
+        "en": "The community library reopens"
+      },
+      "text": {
+        "ja": "閉鎖されていた地域図書館が、来月再開することになりました。改装中だった建物には、新しい机とパソコンが置かれ、閲覧室も広くなりました。館長によると、開館初日には地元の作家を招いて読み聞かせを行う予定です。利用者からは、静かに勉強できる場所が増えることを歓迎する声が上がっています。一方で、駐車場が少ないことを心配する人もいます。",
+        "en": "The community library, which had been closed, is set to reopen next month. During the renovation, new desks and computers were installed and the reading room was enlarged. According to the director, a local author will be invited to give a reading on the first day. Users have welcomed the extra quiet study space, although some are concerned that there is not enough parking."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "n2-set-07-q01",
+      "section": "vocab",
+      "type": "kanji-reading",
+      "prompt": {
+        "ja": "「召」の読み方として正しいものはどれですか。",
+        "en": "Which is the correct reading of 召?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "ふみ"
+        },
+        {
+          "label": "2",
+          "text": "あらす"
+        },
+        {
+          "label": "3",
+          "text": "のぼる"
+        },
+        {
+          "label": "4",
+          "text": "めす"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "ja": "「召」は「めす」と読み、seduce という意味です。",
+        "en": "召 is read めす and means \"seduce\"."
+      }
+    },
+    {
+      "id": "n2-set-07-q02",
+      "section": "vocab",
+      "type": "orthography",
+      "prompt": {
+        "ja": "「しょうひん」を漢字で書くとどれですか。",
+        "en": "Which kanji spells しょうひん?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "年度"
+        },
+        {
+          "label": "2",
+          "text": "県庁"
+        },
+        {
+          "label": "3",
+          "text": "賞品"
+        },
+        {
+          "label": "4",
+          "text": "万歳"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "ja": "「賞品」は「しょうひん」と読み、prize という意味です。",
+        "en": "賞品 is read しょうひん and means \"prize\"."
+      }
+    },
+    {
+      "id": "n2-set-07-q03",
+      "section": "vocab",
+      "type": "usage",
+      "prompt": {
+        "ja": "「撮影」の意味はどれですか。",
+        "en": "What does 撮影 mean?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "by all means (with sense of not taking no for an answer)"
+        },
+        {
+          "label": "2",
+          "text": "photographing"
+        },
+        {
+          "label": "3",
+          "text": "good-for-nothing"
+        },
+        {
+          "label": "4",
+          "text": "to shut up"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "ja": "「撮影」（さつえい）は photographing という意味です。",
+        "en": "撮影 (さつえい) means \"photographing\"."
+      }
+    },
+    {
+      "id": "n2-set-07-q04",
+      "section": "vocab",
+      "type": "contextual-expression",
+      "prompt": {
+        "ja": "「approval」という意味の動詞はどれですか。",
+        "en": "Which verb means \"approval\"?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "並行"
+        },
+        {
+          "label": "2",
+          "text": "のろのろ"
+        },
+        {
+          "label": "3",
+          "text": "可決"
+        },
+        {
+          "label": "4",
+          "text": "打ち消す"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "ja": "「可決」（かけつ）は approval という意味の動詞です。",
+        "en": "可決 (かけつ) is the verb meaning \"approval\"."
+      }
+    },
+    {
+      "id": "n2-set-07-q05",
+      "section": "vocab",
+      "type": "paraphrase",
+      "prompt": {
+        "ja": "「湯」の意味はどれですか。",
+        "en": "What does the kanji 湯 mean?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "heal"
+        },
+        {
+          "label": "2",
+          "text": "trouble"
+        },
+        {
+          "label": "3",
+          "text": "hot water"
+        },
+        {
+          "label": "4",
+          "text": "committee"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "ja": "「湯」は hot water という意味です。",
+        "en": "湯 means \"hot water\"."
+      }
+    },
+    {
+      "id": "n2-set-07-q06",
+      "section": "vocab",
+      "type": "kanji-reading",
+      "prompt": {
+        "ja": "「油」の読み方として正しいものはどれですか。",
+        "en": "Which is the correct reading of 油?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "がえんじる"
+        },
+        {
+          "label": "2",
+          "text": "かたむく"
+        },
+        {
+          "label": "3",
+          "text": "ふだ"
+        },
+        {
+          "label": "4",
+          "text": "あぶら"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "ja": "「油」は「あぶら」と読み、oil という意味です。",
+        "en": "油 is read あぶら and means \"oil\"."
+      }
+    },
+    {
+      "id": "n2-set-07-curated-grammar-01",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": {
+        "ja": "彼は経験が少ない＿、判断力が優れている。",
+        "en": "He has little experience, ＿ he has excellent judgement."
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "にもかかわらず",
+          "translation": "despite"
+        },
+        {
+          "label": "2",
+          "text": "にしたがって",
+          "translation": "according to"
+        },
+        {
+          "label": "3",
+          "text": "に加えて",
+          "translation": "in addition"
+        },
+        {
+          "label": "4",
+          "text": "に先行して",
+          "translation": "ahead of"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "前の事実と反対の結果が続くので、「〜にもかかわらず」が合います。",
+        "en": "The second clause contrasts with the first, so にもかかわらず is correct."
+      }
+    },
+    {
+      "id": "n2-set-07-curated-grammar-02",
+      "section": "grammar",
+      "type": "scrambled-sentence",
+      "prompt": {
+        "ja": "説明を聞いた ＿ ＿ ★ ＿ 。",
+        "en": "Although I heard the explanation, ＿ ＿ ★ ＿ . Put the four options in order; the ★ slot is the answer."
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "ものの",
+          "translation": "although"
+        },
+        {
+          "label": "2",
+          "text": "意味が",
+          "translation": "the meaning"
+        },
+        {
+          "label": "3",
+          "text": "分かりませんでした",
+          "translation": "I did not understand"
+        },
+        {
+          "label": "4",
+          "text": "よく",
+          "translation": "well"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "ja": "正しい順序は 1→4→2→3 で、「説明を聞いたものの、よく意味が分かりませんでした。」になります。★ には 2「意味が」が入ります。",
+        "en": "The correct order is 1→4→2→3: 説明を聞いたものの、よく意味が分かりませんでした。The ★ slot takes option 2, 意味が."
+      },
+      "scrambled": {
+        "correctOrder": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "starSlotIndex": 2,
+        "completedSentence": "説明を聞いたものの、よく意味が分かりませんでした。"
+      }
+    },
+    {
+      "id": "n2-set-07-curated-grammar-03",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": {
+        "ja": "この地域では雨が少ない。＿、農業は水源に大きく依存している。",
+        "en": "This region gets little rain. ＿, agriculture depends heavily on water sources."
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "そのため",
+          "translation": "therefore"
+        },
+        {
+          "label": "2",
+          "text": "それでも",
+          "translation": "even so"
+        },
+        {
+          "label": "3",
+          "text": "一方で",
+          "translation": "on the other hand"
+        },
+        {
+          "label": "4",
+          "text": "たえず",
+          "translation": "constantly"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "前の事実が後の結果の理由になっているので、「そのため」が合います。",
+        "en": "The first fact explains the second, so そのため (therefore) fits."
+      }
+    },
+    {
+      "id": "n2-set-07-curated-reading-01",
+      "section": "reading",
+      "type": "mid-length-reading",
+      "prompt": {
+        "ja": "図書館はいつ再開しますか。",
+        "en": "When will the library reopen?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "来月",
+          "translation": "next month"
+        },
+        {
+          "label": "2",
+          "text": "来週",
+          "translation": "next week"
+        },
+        {
+          "label": "3",
+          "text": "今日",
+          "translation": "today"
+        },
+        {
+          "label": "4",
+          "text": "来年",
+          "translation": "next year"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "最初の文に「来月再開することになりました」とあります。",
+        "en": "The first sentence says it will reopen 来月."
+      },
+      "passageId": "n2-set-07-passage-01"
+    },
+    {
+      "id": "n2-set-07-curated-reading-02",
+      "section": "reading",
+      "type": "mid-length-reading",
+      "prompt": {
+        "ja": "開館初日には、何が行われますか。",
+        "en": "What will happen on the opening day?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "地元の作家による読み聞かせ",
+          "translation": "a reading by a local author"
+        },
+        {
+          "label": "2",
+          "text": "パソコンの説明会",
+          "translation": "a computer workshop"
+        },
+        {
+          "label": "3",
+          "text": "古い本の販売",
+          "translation": "a used-book sale"
+        },
+        {
+          "label": "4",
+          "text": "駐車場の工事",
+          "translation": "parking-lot construction"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "「地元の作家を招いて読み聞かせを行う予定です」とあります。",
+        "en": "The director says they plan to invite a local author for a reading."
+      },
+      "passageId": "n2-set-07-passage-01"
+    },
+    {
+      "id": "n2-set-07-curated-reading-03",
+      "section": "reading",
+      "type": "mid-length-reading",
+      "prompt": {
+        "ja": "利用者が心配していることは何ですか。",
+        "en": "What are some users worried about?"
+      },
+      "choices": [
+        {
+          "label": "1",
+          "text": "駐車場が少ないこと",
+          "translation": "there is not enough parking"
+        },
+        {
+          "label": "2",
+          "text": "閲覧室が狭いこと",
+          "translation": "the reading room is small"
+        },
+        {
+          "label": "3",
+          "text": "パソコンが古いこと",
+          "translation": "the computers are old"
+        },
+        {
+          "label": "4",
+          "text": "作家が来ないこと",
+          "translation": "the author will not come"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "ja": "最後に「駐車場が少ないことを心配する人もいます」とあります。",
+        "en": "The final sentence mentions concern about limited parking."
+      },
+      "passageId": "n2-set-07-passage-01"
+    }
+  ]
+}

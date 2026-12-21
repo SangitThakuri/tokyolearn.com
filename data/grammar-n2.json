@@ -1,0 +1,92 @@
+[
+  {
+    "id": "n2-nikakawarazu",
+    "level": "N2",
+    "title": { "ja": "〜にもかかわらず", "en": "Despite にもかかわらず" },
+    "pattern": "Plain form / Noun である + にもかかわらず",
+    "function": { "ja": "逆接を改まって表す", "en": "Expresses 'despite' in formal style" },
+    "explanation": {
+      "ja": "「〜にもかかわらず」は予想に反する結果を表す、改まった表現です。",
+      "en": "〜にもかかわらず is a formal expression for a result contrary to expectation."
+    },
+    "examples": [
+      { "ja": "雨が降っているにもかかわらず、試合は続きました。", "reading": "あめがふっているにもかかわらず、しあいはつづきました。", "en": "Despite the rain, the match continued." },
+      { "ja": "注意したにもかかわらず、彼はまた遅れました。", "reading": "ちゅういしたにもかかわらず、かれはまたおくれました。", "en": "Despite being warned, he was late again." }
+    ]
+  },
+  {
+    "id": "n2-mono-no",
+    "level": "N2",
+    "title": { "ja": "〜ものの", "en": "Although ものの" },
+    "pattern": "Plain form + ものの",
+    "function": { "ja": "部分的な譲歩を表す", "en": "Concedes a point before adding a contrast" },
+    "explanation": {
+      "ja": "「〜ものの」は前半を認めつつ、後半で留保を加える表現です。",
+      "en": "〜ものの acknowledges the first clause while qualifying it in the second."
+    },
+    "examples": [
+      { "ja": "この本は面白いものの、少し長いです。", "reading": "このほんはおもしろいものの、すこしながいです。", "en": "The book is interesting, though a little long." },
+      { "ja": "彼は優秀なものの、経験は足りません。", "reading": "かれはゆうしゅうなものの、けいけんはたりません。", "en": "He is excellent, but lacks experience." }
+    ]
+  },
+  {
+    "id": "n2-to-iie",
+    "level": "N2",
+    "title": { "ja": "〜とはいえ", "en": "That said とはいえ" },
+    "pattern": "Plain form / Noun + とはいえ",
+    "function": { "ja": "once は認めつつ別の面を出す", "en": "Adds a qualification after acknowledging a point" },
+    "explanation": {
+      "ja": "「〜とはいえ」は「そうではあるが」という意味で、前に述べたことを一度受け止めます。",
+      "en": "〜とはいえ means 'even if that is true' and introduces a contrasting point."
+    },
+    "examples": [
+      { "ja": "彼は若いとはいえ、経験が豊富です。", "reading": "かれはわかいとはいえ、けいけんがほうふです。", "en": "He is young, but still highly experienced." },
+      { "ja": "安いとはいえ、品質は大切です。", "reading": "やすいとはいえ、ひんしつはたいせつです。", "en": "Even though it is cheap, quality still matters." }
+    ]
+  },
+  {
+    "id": "n2-bakari",
+    "level": "N2",
+    "title": { "ja": "〜ばかり", "en": "Nothing but ばかり" },
+    "pattern": "Verb dictionary form + ばかり",
+    "function": { "ja": "同じことばかり繰り返す様子を表す", "en": "Means 'nothing but / always doing'" },
+    "explanation": {
+      "ja": "「〜ばかり」は一つの動作や状態が繰り返されることを表します。",
+      "en": "〜ばかり describes repeatedly doing only one thing."
+    },
+    "examples": [
+      { "ja": "彼は食べるばかりで、働きません。", "reading": "かれはたべるばかりで、はたらきません。", "en": "He does nothing but eat and never works." },
+      { "ja": "最近、ゲームばかりしています。", "reading": "さいきん、ゲームばかりしています。", "en": "Lately I have been doing nothing but play games." }
+    ]
+  },
+  {
+    "id": "n2-okagede",
+    "level": "N2",
+    "title": { "ja": "〜おかげで", "en": "Thanks to おかげで" },
+    "pattern": "Noun の / Plain form + おかげで",
+    "function": { "ja": "良い結果の原因を表す", "en": "Expresses a cause of a favourable result" },
+    "explanation": {
+      "ja": "「〜おかげで」は良い結果が生じた理由を感謝を込めて表します。",
+      "en": "〜おかげで gives the reason for a good outcome, often with gratitude."
+    },
+    "examples": [
+      { "ja": "先生のおかげで、試験に合格しました。", "reading": "せんせいのおかげで、しけんにごうかくしました。", "en": "Thanks to my teacher, I passed the exam." },
+      { "ja": "天気がよかったおかげで、良い写真が撮れました。", "reading": "てんきがよかったおかげで、いいしゃしんがとれました。", "en": "Thanks to the good weather, we got great photos." }
+    ]
+  },
+  {
+    "id": "n2-kiri",
+    "level": "N2",
+    "title": { "ja": "〜たきり", "en": "Ever since 〜たきり" },
+    "pattern": "Verb た form + きり",
+    "function": { "ja": "その動作を最後に変化がないことを表す", "en": "Means 'did X and never did anything further'" },
+    "explanation": {
+      "ja": "「〜たきり」は一度何かをしたきり、その後変化がないことを表します。",
+      "en": "〜たきり expresses that after one action, nothing further happened."
+    },
+    "examples": [
+      { "ja": "彼は出かけたきり、戻ってきません。", "reading": "かれはでかけたきり、もどってきません。", "en": "He went out and has not come back since." },
+      { "ja": "一度会ったきり、連絡がありません。", "reading": "いちどあったきり、れんらくがありません。", "en": "We met once and have had no contact since." }
+    ]
+  }
+]
