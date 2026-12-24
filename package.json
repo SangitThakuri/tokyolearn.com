@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
   "scripts": {
     "generate:exams": "node scripts/generate-exam-manifest.mjs",
     "generate:exam-sets": "node scripts/generate-exam-sets.mjs",
