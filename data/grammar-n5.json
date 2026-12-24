@@ -2,91 +2,1161 @@
   {
     "id": "n5-wa",
     "level": "N5",
-    "title": { "ja": "〜は", "en": "Topic marker は" },
+    "title": {
+      "ja": "〜は",
+      "en": "Topic marker は"
+    },
     "pattern": "Noun は …",
-    "function": { "ja": "文の主題を示す", "en": "Marks the topic of a sentence" },
+    "function": {
+      "ja": "文の主題を示す",
+      "en": "Marks the topic of a sentence"
+    },
     "explanation": {
       "ja": "「は」は文が何について話しているかを示します。既に知られている情報を topic として置くときに使います。",
       "en": "は marks what a sentence is about. Use it to introduce the topic, especially information the listener already knows."
     },
     "examples": [
-      { "ja": "私は学生です。", "reading": "わたしはがくせいです。", "en": "I am a student." },
-      { "ja": "この本は面白いです。", "reading": "このほんはおもしろいです。", "en": "This book is interesting." }
+      {
+        "ja": "私は学生です。",
+        "reading": "わたしはがくせいです。",
+        "en": "I am a student."
+      },
+      {
+        "ja": "この本は面白いです。",
+        "reading": "このほんはおもしろいです。",
+        "en": "This book is interesting."
+      }
     ]
   },
   {
     "id": "n5-ga",
     "level": "N5",
-    "title": { "ja": "〜が", "en": "Subject marker が" },
+    "title": {
+      "ja": "〜が",
+      "en": "Subject marker が"
+    },
     "pattern": "Noun が …",
-    "function": { "ja": "主語や新情報を示す", "en": "Marks the subject or new information" },
+    "function": {
+      "ja": "主語や新情報を示す",
+      "en": "Marks the subject or new information"
+    },
     "explanation": {
       "ja": "「が」は動作の主語や、初めて出てくる情報を示します。「は」と違い、そのもの自体を強調します。",
       "en": "が marks the subject or newly introduced information. Unlike は, it emphasises the thing itself."
     },
     "examples": [
-      { "ja": "誰が来ましたか。", "reading": "だれがきましたか。", "en": "Who came?" },
-      { "ja": "猫がいます。", "reading": "ねこがいます。", "en": "There is a cat." }
+      {
+        "ja": "誰が来ましたか。",
+        "reading": "だれがきましたか。",
+        "en": "Who came?"
+      },
+      {
+        "ja": "猫がいます。",
+        "reading": "ねこがいます。",
+        "en": "There is a cat."
+      }
     ]
   },
   {
     "id": "n5-wo",
     "level": "N5",
-    "title": { "ja": "〜を", "en": "Object marker を" },
+    "title": {
+      "ja": "〜を",
+      "en": "Object marker を"
+    },
     "pattern": "Noun を Verb",
-    "function": { "ja": "動作の対象を示す", "en": "Marks the direct object of an action" },
+    "function": {
+      "ja": "動作の対象を示す",
+      "en": "Marks the direct object of an action"
+    },
     "explanation": {
       "ja": "「を」は動作が及ぶ対象を示します。他動詞と一緒に使います。",
       "en": "を marks the object that receives an action. It is used with transitive verbs."
     },
     "examples": [
-      { "ja": "水を飲みます。", "reading": "みずをのみます。", "en": "I drink water." },
-      { "ja": "本を読みます。", "reading": "ほんをよみます。", "en": "I read a book." }
+      {
+        "ja": "水を飲みます。",
+        "reading": "みずをのみます。",
+        "en": "I drink water."
+      },
+      {
+        "ja": "本を読みます。",
+        "reading": "ほんをよみます。",
+        "en": "I read a book."
+      }
     ]
   },
   {
     "id": "n5-ni",
     "level": "N5",
-    "title": { "ja": "〜に", "en": "Destination / time marker に" },
+    "title": {
+      "ja": "〜に",
+      "en": "Destination / time marker に"
+    },
     "pattern": "Place / Time に …",
-    "function": { "ja": "到達点や時点を示す", "en": "Marks a destination or a point in time" },
+    "function": {
+      "ja": "到達点や時点を示す",
+      "en": "Marks a destination or a point in time"
+    },
     "explanation": {
       "ja": "「に」は移動の目的地や、動作が行われる時点を示します。",
       "en": "に marks the destination of movement and the specific time when something happens."
     },
     "examples": [
-      { "ja": "学校に行きます。", "reading": "がっこうにいきます。", "en": "I go to school." },
-      { "ja": "七時に起きます。", "reading": "しちじにおきます。", "en": "I get up at seven." }
+      {
+        "ja": "学校に行きます。",
+        "reading": "がっこうにいきます。",
+        "en": "I go to school."
+      },
+      {
+        "ja": "七時に起きます。",
+        "reading": "しちじにおきます。",
+        "en": "I get up at seven."
+      }
     ]
   },
   {
     "id": "n5-de",
     "level": "N5",
-    "title": { "ja": "〜で", "en": "Place / means marker で" },
+    "title": {
+      "ja": "〜で",
+      "en": "Place / means marker で"
+    },
     "pattern": "Place / Tool で …",
-    "function": { "ja": "場所や手段を示す", "en": "Marks the place or means of an action" },
+    "function": {
+      "ja": "場所や手段を示す",
+      "en": "Marks the place or means of an action"
+    },
     "explanation": {
       "ja": "「で」は動作が行われる場所や、使う道具・手段を示します。",
       "en": "で marks where an action takes place or the tool/method used to do it."
     },
     "examples": [
-      { "ja": "図書館で勉強します。", "reading": "としょかんでべんきょうします。", "en": "I study at the library." },
-      { "ja": "電車で行きます。", "reading": "でんしゃでいきます。", "en": "I go by train." }
+      {
+        "ja": "図書館で勉強します。",
+        "reading": "としょかんでべんきょうします。",
+        "en": "I study at the library."
+      },
+      {
+        "ja": "電車で行きます。",
+        "reading": "でんしゃでいきます。",
+        "en": "I go by train."
+      }
     ]
   },
   {
     "id": "n5-nai",
     "level": "N5",
-    "title": { "ja": "〜ない / 〜ません", "en": "Negative forms" },
+    "title": {
+      "ja": "〜ない / 〜ません",
+      "en": "Negative forms"
+    },
     "pattern": "Verb ない form / ません",
-    "function": { "ja": "否定を表す", "en": "Expresses negation" },
+    "function": {
+      "ja": "否定を表す",
+      "en": "Expresses negation"
+    },
     "explanation": {
       "ja": "動詞のない形は話し言葉の否定、ません形は丁寧な否定です。",
       "en": "The ない form is the plain negative; ません is the polite negative of a verb."
     },
     "examples": [
-      { "ja": "朝ご飯を食べません。", "reading": "あさごはんをたべません。", "en": "I do not eat breakfast." },
-      { "ja": "今日は行きたくないです。", "reading": "きょうはいきたくないです。", "en": "I do not want to go today." }
+      {
+        "ja": "朝ご飯を食べません。",
+        "reading": "あさごはんをたべません。",
+        "en": "I do not eat breakfast."
+      },
+      {
+        "ja": "今日は行きたくないです。",
+        "reading": "きょうはいきたくないです。",
+        "en": "I do not want to go today."
+      }
+    ]
+  },
+  {
+    "id": "n5-desu",
+    "level": "N5",
+    "title": {
+      "ja": "〜です",
+      "en": "Polite copula です"
+    },
+    "pattern": "Noun / な-adjective stem です",
+    "function": {
+      "ja": "丁寧に物事を言う",
+      "en": "States something politely"
+    },
+    "explanation": {
+      "ja": "「です」は名詞やな形容詞の後ろに付けて、丁寧な言い方にします。話し手の丁寧さを表します。",
+      "en": "です follows nouns and な-adjectives to make a sentence polite. It shows the speaker's politeness rather than a change in meaning."
+    },
+    "examples": [
+      {
+        "ja": "私は田中です。",
+        "reading": "わたしはたなかです。",
+        "en": "I am Tanaka."
+      },
+      {
+        "ja": "この町は静かです。",
+        "reading": "このまちはしずかです。",
+        "en": "This town is quiet."
+      }
+    ]
+  },
+  {
+    "id": "n5-ja-arimasen",
+    "level": "N5",
+    "title": {
+      "ja": "〜ではありません",
+      "en": "Polite negative copula"
+    },
+    "pattern": "Noun ではありません / じゃありません",
+    "function": {
+      "ja": "丁寧に否定する",
+      "en": "Politely states that something is not the case"
+    },
+    "explanation": {
+      "ja": "「です」の否定形です。名詞やな形容詞が「〜ではない」と言いたいときに使います。「じゃありません」は会話でよく使われる短い形です。",
+      "en": "This is the negative form of です. Use it to say that something is not a certain noun or な-adjective. じゃありません is the shorter, conversational form."
+    },
+    "examples": [
+      {
+        "ja": "私は学生ではありません。",
+        "reading": "わたしはがくせいではありません。",
+        "en": "I am not a student."
+      },
+      {
+        "ja": "ここは駅じゃありません。",
+        "reading": "ここはえきじゃありません。",
+        "en": "This is not the station."
+      }
+    ]
+  },
+  {
+    "id": "n5-masu",
+    "level": "N5",
+    "title": {
+      "ja": "〜ます",
+      "en": "Polite verb ending ます"
+    },
+    "pattern": "Verb stem ます / ません / ました / ませんでした",
+    "function": {
+      "ja": "動詞を丁寧に言う",
+      "en": "Makes verbs polite in present, negative and past forms"
+    },
+    "explanation": {
+      "ja": "動詞のます形は丁寧な話し方の基本です。「ません」が現在否定、「ました」が過去、「ませんでした」が過去否定です。",
+      "en": "The ます form is the basic polite way to use verbs. ません is the present negative, ました is the past, and ませんでした is the past negative."
+    },
+    "examples": [
+      {
+        "ja": "毎日日本語を勉強します。",
+        "reading": "まいにちにほんごをべんきょうします。",
+        "en": "I study Japanese every day."
+      },
+      {
+        "ja": "昨日は行きませんでした。",
+        "reading": "きのうはいきませんでした。",
+        "en": "I did not go yesterday."
+      }
+    ]
+  },
+  {
+    "id": "n5-no-possessive",
+    "level": "N5",
+    "title": {
+      "ja": "〜の",
+      "en": "Possessive and linking の"
+    },
+    "pattern": "Noun の Noun",
+    "function": {
+      "ja": "名詞と名詞をつなぐ、所有を示す",
+      "en": "Links two nouns; shows possession or belonging"
+    },
+    "explanation": {
+      "ja": "「の」は二つの名詞をつなぎます。「私の本」のように持ち主を示したり、「日本語の先生」のように内容や種類を示したりします。",
+      "en": "の connects two nouns. It can show possession, as in 私の本 (my book), or describe what something is, as in 日本語の先生 (a teacher of Japanese)."
+    },
+    "examples": [
+      {
+        "ja": "これは私のかばんです。",
+        "reading": "これはわたしのかばんです。",
+        "en": "This is my bag."
+      },
+      {
+        "ja": "彼は英語の先生です。",
+        "reading": "かれはえいごのせんせいです。",
+        "en": "He is an English teacher."
+      }
+    ]
+  },
+  {
+    "id": "n5-mo",
+    "level": "N5",
+    "title": {
+      "ja": "〜も",
+      "en": "Also / too も"
+    },
+    "pattern": "Noun も …",
+    "function": {
+      "ja": "「〜も同じだ」と付け足す",
+      "en": "Adds something that applies in the same way"
+    },
+    "explanation": {
+      "ja": "「も」は「これも同じことが言える」と付け足すときに使います。同じ動作や状態が他のものにも当てはまることを示します。",
+      "en": "も adds the idea of 'also' or 'too'. It shows that the same action or state applies to another person or thing as well."
+    },
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "reading": "わたしもがくせいです。",
+        "en": "I am a student too."
+      },
+      {
+        "ja": "肉は食べません。魚も食べません。",
+        "reading": "にくはたべません。さかなもたべません。",
+        "en": "I don't eat meat. I don't eat fish either."
+      }
+    ]
+  },
+  {
+    "id": "n5-to",
+    "level": "N5",
+    "title": {
+      "ja": "〜と",
+      "en": "And / with と"
+    },
+    "pattern": "Noun と Noun / Noun と Verb",
+    "function": {
+      "ja": "名詞を並べる、一緒の相手を示す",
+      "en": "Lists nouns exhaustively; marks a companion"
+    },
+    "explanation": {
+      "ja": "「と」は二つの名詞を全部挙げて並べます。また、「友だちと行く」のように、一緒に何かをする相手にも使います。",
+      "en": "と joins two nouns to list all of them. It also marks the person you do something with, as in 友だちと行く (go with a friend)."
+    },
+    "examples": [
+      {
+        "ja": "ペンとノートを買いました。",
+        "reading": "ペンとノートをかいました。",
+        "en": "I bought a pen and a notebook."
+      },
+      {
+        "ja": "友だちと映画を見ます。",
+        "reading": "ともだちとえいがをみます。",
+        "en": "I will watch a movie with a friend."
+      }
+    ]
+  },
+  {
+    "id": "n5-ya",
+    "level": "N5",
+    "title": {
+      "ja": "〜や",
+      "en": "And (partial list) や"
+    },
+    "pattern": "Noun や Noun (など)",
+    "function": {
+      "ja": "例を挙げて並べる",
+      "en": "Lists some examples, implying there are more"
+    },
+    "explanation": {
+      "ja": "「や」はいくつかの例を挙げるときに使います。全部ではなく、代表的なものだけを並べ、他にもあることを示します。よく「〜など」と一緒に使います。",
+      "en": "や lists a few examples out of a larger group. Unlike と, the list is not complete. It is often used together with など (and so on)."
+    },
+    "examples": [
+      {
+        "ja": "かばんの中に本やペンなどがあります。",
+        "reading": "かばんのなかにほんやペンなどがあります。",
+        "en": "There are things like books and pens in the bag."
+      },
+      {
+        "ja": "私はりんごやバナナが好きです。",
+        "reading": "わたしはりんごやバナナがすきです。",
+        "en": "I like fruits such as apples and bananas."
+      }
+    ]
+  },
+  {
+    "id": "n5-kara-from",
+    "level": "N5",
+    "title": {
+      "ja": "〜から",
+      "en": "From から"
+    },
+    "pattern": "Place / Time から …",
+    "function": {
+      "ja": "起点を示す",
+      "en": "Marks a starting point in place or time"
+    },
+    "explanation": {
+      "ja": "「から」は場所や時間の始まりを示します。「駅から」なら出発点、「九時から」なら開始時刻です。",
+      "en": "から marks a starting point, either in place or in time. 駅から means 'from the station', and 九時から means 'from nine o'clock'."
+    },
+    "examples": [
+      {
+        "ja": "九時から会議があります。",
+        "reading": "くじからかいぎがあります。",
+        "en": "There is a meeting from nine o'clock."
+      },
+      {
+        "ja": "東京から大阪まで新幹線で行きます。",
+        "reading": "とうきょうからおおさかまでしんかんせんでいきます。",
+        "en": "I will go from Tokyo to Osaka by bullet train."
+      }
+    ]
+  },
+  {
+    "id": "n5-kara-because",
+    "level": "N5",
+    "title": {
+      "ja": "〜から",
+      "en": "Because から"
+    },
+    "pattern": "Clause から、…",
+    "function": {
+      "ja": "理由を示す",
+      "en": "Gives a reason or cause"
+    },
+    "explanation": {
+      "ja": "文の終わりに「から」を付けると理由になります。「寒いですから、ドアを閉めます」のように、結果の前に理由を言います。",
+      "en": "Adding から after a clause gives the reason for what follows. 寒いですから means 'because it is cold', so the next statement is the result of that reason."
+    },
+    "examples": [
+      {
+        "ja": "時間がありませんから、急ぎます。",
+        "reading": "じかんがありませんから、いそぎます。",
+        "en": "Because I have no time, I will hurry."
+      },
+      {
+        "ja": "今日は雨ですから、家にいます。",
+        "reading": "きょうはあめですから、いえにいます。",
+        "en": "Because it is raining today, I will stay home."
+      }
+    ]
+  },
+  {
+    "id": "n5-made",
+    "level": "N5",
+    "title": {
+      "ja": "〜まで",
+      "en": "Until / to まで"
+    },
+    "pattern": "Place / Time まで …",
+    "function": {
+      "ja": "終点や限界を示す",
+      "en": "Marks an end point in place or time"
+    },
+    "explanation": {
+      "ja": "「まで」は場所や時間の終わりを示します。「五時まで」ならその時まで続く、「駅まで」ならそこが目的地です。",
+      "en": "まで marks an end point. 五時まで means the action continues until five o'clock, and 駅まで means the station is the destination."
+    },
+    "examples": [
+      {
+        "ja": "九時から五時まで働きます。",
+        "reading": "くじからごじまではたらきます。",
+        "en": "I work from nine until five."
+      },
+      {
+        "ja": "バスで駅まで行きます。",
+        "reading": "バスでえきまでいきます。",
+        "en": "I will go as far as the station by bus."
+      }
+    ]
+  },
+  {
+    "id": "n5-e",
+    "level": "N5",
+    "title": {
+      "ja": "〜へ",
+      "en": "Direction へ"
+    },
+    "pattern": "Place へ 行く / 帰る",
+    "function": {
+      "ja": "向かう方向を示す",
+      "en": "Marks the direction of movement"
+    },
+    "explanation": {
+      "ja": "「へ」は移動の向かう先を示します。ここでは「え」と読みます。「〜に行く」とほぼ同じですが、方向をやわらかく表します。",
+      "en": "へ (pronounced え) shows the direction of a movement verb such as 行く or 帰る. It is similar to に, but puts the focus on the direction rather than the arrival."
+    },
+    "examples": [
+      {
+        "ja": "来週、京都へ行きます。",
+        "reading": "らいしゅう、きょうとへいきます。",
+        "en": "I am going to Kyoto next week."
+      },
+      {
+        "ja": "家へ帰ります。",
+        "reading": "いえへかえります。",
+        "en": "I am heading home."
+      }
+    ]
+  },
+  {
+    "id": "n5-ka",
+    "level": "N5",
+    "title": {
+      "ja": "〜か",
+      "en": "Question particle か"
+    },
+    "pattern": "Sentence か。",
+    "function": {
+      "ja": "疑問文を作る",
+      "en": "Turns a statement into a question"
+    },
+    "explanation": {
+      "ja": "文の終わりに「か」を付けると質問になります。「？」を書かなくても、丁寧な疑問文になります。",
+      "en": "Adding か at the end of a sentence makes it a polite question. You do not need to add a question mark in Japanese."
+    },
+    "examples": [
+      {
+        "ja": "学生ですか。",
+        "reading": "がくせいですか。",
+        "en": "Are you a student?"
+      },
+      {
+        "ja": "何時に帰りますか。",
+        "reading": "なんじにかえりますか。",
+        "en": "What time will you go home?"
+      }
+    ]
+  },
+  {
+    "id": "n5-ne",
+    "level": "N5",
+    "title": {
+      "ja": "〜ね",
+      "en": "Seeking agreement ね"
+    },
+    "pattern": "Sentence ね。",
+    "function": {
+      "ja": "同意を求める、確かめる",
+      "en": "Seeks the listener's agreement or confirmation"
+    },
+    "explanation": {
+      "ja": "「ね」は話し手の意見に相手が同意してほしいときに使います。やわらかく確かめる気持ちも表します。",
+      "en": "ね invites the listener to agree with what was said, or gently checks that the information is right. It softens the sentence."
+    },
+    "examples": [
+      {
+        "ja": "今日は暑いですね。",
+        "reading": "きょうはあついですね。",
+        "en": "It is hot today, isn't it?"
+      },
+      {
+        "ja": "お名前は田中さんですね。",
+        "reading": "おなまえたなかさんですね。",
+        "en": "Your name is Tanaka, correct?"
+      }
+    ]
+  },
+  {
+    "id": "n5-yo",
+    "level": "N5",
+    "title": {
+      "ja": "〜よ",
+      "en": "Assertive よ"
+    },
+    "pattern": "Sentence よ。",
+    "function": {
+      "ja": "確かだという気持ちを伝える",
+      "en": "Tells the listener something new with confidence"
+    },
+    "explanation": {
+      "ja": "「よ」は相手が知らないことを、確かだという気持ちで教えるときに使います。柔らかい命令や注意にもなります。",
+      "en": "よ is used when telling the listener something they do not know, with the feeling that the information is certain. It can also soften advice or warnings."
+    },
+    "examples": [
+      {
+        "ja": "この店は安いですよ。",
+        "reading": "このみせはやすいですよ。",
+        "en": "This shop is cheap, you know."
+      },
+      {
+        "ja": "危ないですよ。気をつけて。",
+        "reading": "あぶないですよ。きをつけて。",
+        "en": "It is dangerous, you know. Be careful."
+      }
+    ]
+  },
+  {
+    "id": "n5-tai",
+    "level": "N5",
+    "title": {
+      "ja": "〜たい",
+      "en": "Want to do たい"
+    },
+    "pattern": "Verb stem たい (です)",
+    "function": {
+      "ja": "したい気持ちを言う",
+      "en": "Expresses the speaker's desire to do something"
+    },
+    "explanation": {
+      "ja": "動詞のます形の「ます」を取って「たい」を付けると、「〜がしたい」という気持ちを表します。い形容詞のように変化します。",
+      "en": "Remove ます from the polite verb and add たい to say you want to do that action. It conjugates like an い-adjective, for example たくない or たかった."
+    },
+    "examples": [
+      {
+        "ja": "日本で働きたいです。",
+        "reading": "にほんではたらきたいです。",
+        "en": "I want to work in Japan."
+      },
+      {
+        "ja": "今日は何もしたくないです。",
+        "reading": "きょうはなにもしたくないです。",
+        "en": "I do not want to do anything today."
+      }
+    ]
+  },
+  {
+    "id": "n5-mashou",
+    "level": "N5",
+    "title": {
+      "ja": "〜ましょう",
+      "en": "Let's ましょう"
+    },
+    "pattern": "Verb stem ましょう",
+    "function": {
+      "ja": "一緒にしようと誘う",
+      "en": "Suggests doing something together"
+    },
+    "explanation": {
+      "ja": "「ましょう」は「一緒に〜しませんか」と誘うときや、丁寧に意思を示すときに使います。",
+      "en": "ましょう invites someone to do something together, or politely states the speaker's intention."
+    },
+    "examples": [
+      {
+        "ja": "一緒に昼ごはんを食べましょう。",
+        "reading": "いっしょにひるごはんをたべましょう。",
+        "en": "Let's have lunch together."
+      },
+      {
+        "ja": "そろそろ行きましょう。",
+        "reading": "そろそろいきましょう。",
+        "en": "Let's get going soon."
+      }
+    ]
+  },
+  {
+    "id": "n5-mashouka",
+    "level": "N5",
+    "title": {
+      "ja": "〜ましょうか",
+      "en": "Shall I ましょうか"
+    },
+    "pattern": "Verb stem ましょうか",
+    "function": {
+      "ja": "相手のために提案する",
+      "en": "Offers to do something for someone"
+    },
+    "explanation": {
+      "ja": "「ましょうか」は相手のために話し手が何かをしてあげると提案するときに使います。「手伝いましょうか」のように気遣いを表します。",
+      "en": "ましょうか offers to do something for the listener, such as 手伝いましょうか (Shall I help you?). It shows care for the other person."
+    },
+    "examples": [
+      {
+        "ja": "荷物を持ちましょうか。",
+        "reading": "にもつをもちましょうか。",
+        "en": "Shall I carry your bags?"
+      },
+      {
+        "ja": "窓を開けましょうか。",
+        "reading": "まどをあけましょうか。",
+        "en": "Shall I open the window?"
+      }
+    ]
+  },
+  {
+    "id": "n5-te-kudasai",
+    "level": "N5",
+    "title": {
+      "ja": "〜てください",
+      "en": "Please do てください"
+    },
+    "pattern": "Verb て-form ください",
+    "function": {
+      "ja": "丁寧にお願いする",
+      "en": "Politely asks someone to do something"
+    },
+    "explanation": {
+      "ja": "て形に「ください」を付けると丁寧な依頼になります。道を聞くときや店でお願いするときによく使います。",
+      "en": "Add ください to the て-form to make a polite request. It is commonly used when asking directions or making requests at shops."
+    },
+    "examples": [
+      {
+        "ja": "もう一度言ってください。",
+        "reading": "もういちどいってください。",
+        "en": "Please say that once more."
+      },
+      {
+        "ja": "ここに名前を書いてください。",
+        "reading": "ここになまえをかいてください。",
+        "en": "Please write your name here."
+      }
+    ]
+  },
+  {
+    "id": "n5-naide-kudasai",
+    "level": "N5",
+    "title": {
+      "ja": "〜ないでください",
+      "en": "Please don't ないでください"
+    },
+    "pattern": "Verb ない-form ないでください",
+    "function": {
+      "ja": "丁寧にやめてほしいと頼む",
+      "en": "Politely asks someone not to do something"
+    },
+    "explanation": {
+      "ja": "ない形に「ないでください」を付けると、「〜しないでほしい」という丁寧な禁止の依頼になります。看板や放送でもよく使われます。",
+      "en": "Add ないでください to the ない-form to politely ask someone not to do something. It is common on signs and announcements."
+    },
+    "examples": [
+      {
+        "ja": "ここで写真を撮らないでください。",
+        "reading": "ここでしゃしんをとらないでください。",
+        "en": "Please do not take photos here."
+      },
+      {
+        "ja": "ドアを開けないでください。",
+        "reading": "ドアをあけないでください。",
+        "en": "Please do not open the door."
+      }
+    ]
+  },
+  {
+    "id": "n5-temo-ii",
+    "level": "N5",
+    "title": {
+      "ja": "〜てもいいですか",
+      "en": "May I てもいいですか"
+    },
+    "pattern": "Verb て-form もいいですか",
+    "function": {
+      "ja": "許可を求める",
+      "en": "Asks for permission to do something"
+    },
+    "explanation": {
+      "ja": "「〜てもいいですか」は何かをしてもいいか許可を求める言い方です。答えは「はい、いいですよ」「すみません、ちょっと…」のようになります。",
+      "en": "てもいいですか asks whether something is allowed. Typical answers are はい、いいですよ (yes, that is fine) or a polite refusal."
+    },
+    "examples": [
+      {
+        "ja": "ここに座ってもいいですか。",
+        "reading": "ここにすわってもいいですか。",
+        "en": "May I sit here?"
+      },
+      {
+        "ja": "写真を撮ってもいいですか。",
+        "reading": "しゃしんをとってもいいですか。",
+        "en": "May I take a photo?"
+      }
+    ]
+  },
+  {
+    "id": "n5-tewa-ikemasen",
+    "level": "N5",
+    "title": {
+      "ja": "〜てはいけません",
+      "en": "Must not てはいけません"
+    },
+    "pattern": "Verb て-form はいけません",
+    "function": {
+      "ja": "禁止を伝える",
+      "en": "States that something is not allowed"
+    },
+    "explanation": {
+      "ja": "「〜てはいけません」は規則やマナーで許されないことを示す強い禁止です。教室や職場のルールでよく使われます。話し言葉では「〜ちゃいけません」になります。",
+      "en": "てはいけません is a strong prohibition used for rules and manners, common in classrooms and workplaces. In casual speech it becomes ちゃいけません."
+    },
+    "examples": [
+      {
+        "ja": "ここでたばこを吸ってはいけません。",
+        "reading": "ここでたばこをすってはいけません。",
+        "en": "You must not smoke here."
+      },
+      {
+        "ja": "図書館で大きな声で話してはいけません。",
+        "reading": "としょかんでおおきなこえではなしてはいけません。",
+        "en": "You must not talk loudly in the library."
+      }
+    ]
+  },
+  {
+    "id": "n5-ga-suki",
+    "level": "N5",
+    "title": {
+      "ja": "〜のが好きです",
+      "en": "Like doing 〜のが好きです"
+    },
+    "pattern": "Verb (plain) のが好きです",
+    "function": {
+      "ja": "好みを言う",
+      "en": "Says what activity someone likes"
+    },
+    "explanation": {
+      "ja": "動詞の辞書形またはない形に「のが好きです」を付けると、その動作が好きだと伝えられます。嫌いなときは「のが嫌いです」になります。",
+      "en": "Add のが好きです to a plain verb form to say you like doing that activity. For dislikes, use のが嫌いです instead."
+    },
+    "examples": [
+      {
+        "ja": "私は料理を作るのが好きです。",
+        "reading": "わたしはりょうりをつくるのがすきです。",
+        "en": "I like cooking."
+      },
+      {
+        "ja": "彼は朝早く起きるのが嫌いです。",
+        "reading": "かれはあさはやくおきるのがきらいです。",
+        "en": "He hates getting up early in the morning."
+      }
+    ]
+  },
+  {
+    "id": "n5-ga-jouzu",
+    "level": "N5",
+    "title": {
+      "ja": "〜のが上手です",
+      "en": "Good at doing 〜のが上手です"
+    },
+    "pattern": "Verb (plain) のが上手です",
+    "function": {
+      "ja": "能力を褒める、評価する",
+      "en": "Says someone is good or bad at an activity"
+    },
+    "explanation": {
+      "ja": "動詞に「のが上手です」を付けると、その動作が得意だと言えます。苦手なときは「のが下手です」を使います。",
+      "en": "Add のが上手です to a verb to praise someone's skill at that activity. Use のが下手です for the opposite meaning."
+    },
+    "examples": [
+      {
+        "ja": "妹は歌を歌うのが上手です。",
+        "reading": "いもうとはうたをうたうのがじょうずです。",
+        "en": "My little sister is good at singing."
+      },
+      {
+        "ja": "私は漢字を書くのが下手です。",
+        "reading": "わたしはかんじをかくのがへたです。",
+        "en": "I am bad at writing kanji."
+      }
+    ]
+  },
+  {
+    "id": "n5-toki",
+    "level": "N5",
+    "title": {
+      "ja": "〜とき",
+      "en": "When 〜とき"
+    },
+    "pattern": "Clause とき、…",
+    "function": {
+      "ja": "時間や場面を示す",
+      "en": "Marks the time or situation when something happens"
+    },
+    "explanation": {
+      "ja": "「とき」は何かが行われる時間や場面を示します。前に来る動詞が過去なら「〜たとき」、習慣なら辞書形やない形を使います。",
+      "en": "とき means 'when'. Use 〜たとき for a one-time past event, and the plain present or ない-form for habits or the future."
+    },
+    "examples": [
+      {
+        "ja": "暇なとき、本を読みます。",
+        "reading": "ひまなとき、ほんをよみます。",
+        "en": "When I am free, I read books."
+      },
+      {
+        "ja": "日本に来たとき、とても驚きました。",
+        "reading": "にほんにきたとき、とてもおどろきました。",
+        "en": "When I came to Japan, I was very surprised."
+      }
+    ]
+  },
+  {
+    "id": "n5-te-kara",
+    "level": "N5",
+    "title": {
+      "ja": "〜てから",
+      "en": "After doing 〜てから"
+    },
+    "pattern": "Verb て-form から、…",
+    "function": {
+      "ja": "動作の順番を示す",
+      "en": "Shows that one action is completed before the next"
+    },
+    "explanation": {
+      "ja": "「てから」は一つの動作が終わってから次の動作をするときに使います。順番をはっきりさせたいときに便利です。",
+      "en": "てから means 'after doing'. It makes clear that the first action finishes before the second one begins."
+    },
+    "examples": [
+      {
+        "ja": "手を洗ってから、ごはんを食べます。",
+        "reading": "てをあらってから、ごはんをたべます。",
+        "en": "I eat dinner after washing my hands."
+      },
+      {
+        "ja": "授業が終わってから、図書館に行きます。",
+        "reading": "じゅぎょうがおわってから、としょかんにいきます。",
+        "en": "I will go to the library after class ends."
+      }
+    ]
+  },
+  {
+    "id": "n5-mae-ni",
+    "level": "N5",
+    "title": {
+      "ja": "〜前に",
+      "en": "Before 〜前に"
+    },
+    "pattern": "Verb (dictionary form) 前に / Noun の前に",
+    "function": {
+      "ja": "〜より先にすると示す",
+      "en": "Shows something happens before another action"
+    },
+    "explanation": {
+      "ja": "「前に」は何かをする前に別のことをすると言いたいときに使います。動詞は辞書形になり、過去のことでも辞書形を使います。",
+      "en": "前に means 'before'. The verb before it is always the dictionary form, even when talking about the past."
+    },
+    "examples": [
+      {
+        "ja": "寝る前に歯を磨きます。",
+        "reading": "ねるまえにはをみがきます。",
+        "en": "I brush my teeth before going to bed."
+      },
+      {
+        "ja": "食事の前に手を洗ってください。",
+        "reading": "しょくじのまえにてをあらってください。",
+        "en": "Please wash your hands before the meal."
+      }
+    ]
+  },
+  {
+    "id": "n5-dake",
+    "level": "N5",
+    "title": {
+      "ja": "〜だけ",
+      "en": "Only だけ"
+    },
+    "pattern": "Noun / Verb だけ",
+    "function": {
+      "ja": "範囲を限定する",
+      "en": "Limits something to a small amount or range"
+    },
+    "explanation": {
+      "ja": "「だけ」は数量や範囲を「それだけ」と限定します。軽い言い方なので、普通の会話でよく使われます。",
+      "en": "だけ limits a quantity or range to 'only that much'. It is neutral and very common in everyday conversation."
+    },
+    "examples": [
+      {
+        "ja": "一つだけください。",
+        "reading": "ひとつだけください。",
+        "en": "Just one, please."
+      },
+      {
+        "ja": "日曜日だけ家にいます。",
+        "reading": "にちようびだけいえにいます。",
+        "en": "I stay home only on Sundays."
+      }
+    ]
+  },
+  {
+    "id": "n5-shika",
+    "level": "N5",
+    "title": {
+      "ja": "〜しか〜ない",
+      "en": "Only しか〜ない"
+    },
+    "pattern": "Noun しか + negative verb",
+    "function": {
+      "ja": "少ないことを強調する",
+      "en": "Emphasises that there is nothing but a small amount"
+    },
+    "explanation": {
+      "ja": "「しか」は「それ以外にない」と少なさを強調します。必ず否定の動詞と一緒に使います。「〜だけ」より気持ちが強く出ます。",
+      "en": "しか emphasises that there is nothing besides a small amount, and it must always be used with a negative verb. It feels stronger than だけ."
+    },
+    "examples": [
+      {
+        "ja": "財布の中に五百円しかありません。",
+        "reading": "さいふのなかにごひゃくえんしかありません。",
+        "en": "I have only 500 yen in my wallet."
+      },
+      {
+        "ja": "日本語が少ししか話せません。",
+        "reading": "にほんごがすこししかはなせません。",
+        "en": "I can speak only a little Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n5-mou",
+    "level": "N5",
+    "title": {
+      "ja": "〜もう",
+      "en": "Already もう"
+    },
+    "pattern": "もう + Verb た-form / です",
+    "function": {
+      "ja": "済んだことを示す",
+      "en": "Says something has already happened"
+    },
+    "explanation": {
+      "ja": "「もう」は何かがすでに終わった、済んだという意味です。過去形と一緒に使うことが多いです。",
+      "en": "もう means that something has already been done. It usually appears with the past tense."
+    },
+    "examples": [
+      {
+        "ja": "もう昼ごはんを食べました。",
+        "reading": "もうひるごはんをたべました。",
+        "en": "I have already eaten lunch."
+      },
+      {
+        "ja": "電車はもう出ました。",
+        "reading": "でんしゃはもうでました。",
+        "en": "The train has already left."
+      }
+    ]
+  },
+  {
+    "id": "n5-mada",
+    "level": "N5",
+    "title": {
+      "ja": "〜まだ〜ていません",
+      "en": "Not yet まだ〜ていません"
+    },
+    "pattern": "まだ + Verb て-form いません",
+    "function": {
+      "ja": "まだ済んでいないことを示す",
+      "en": "Says something has not happened yet"
+    },
+    "explanation": {
+      "ja": "「まだ」は「今はまだその状態ではない」と言いたいときに使います。動詞は「〜ていません」の形になります。",
+      "en": "まだ means 'not yet'. The verb takes the 〜ていません form to say the action has not been completed up to now."
+    },
+    "examples": [
+      {
+        "ja": "宿題はまだしていません。",
+        "reading": "しゅくだいはまだしていません。",
+        "en": "I have not done my homework yet."
+      },
+      {
+        "ja": "ごはんはまだ来ていません。",
+        "reading": "ごはんはまだきていません。",
+        "en": "The food has not come yet."
+      }
+    ]
+  },
+  {
+    "id": "n5-ichiban",
+    "level": "N5",
+    "title": {
+      "ja": "〜いちばん",
+      "en": "The most いちばん"
+    },
+    "pattern": "Noun が いちばん + Adjective",
+    "function": {
+      "ja": "一番だと比較する",
+      "en": "Says something is the best or most within a group"
+    },
+    "explanation": {
+      "ja": "「いちばん」は比較の中で最も程度が高いことを示します。範囲を言うときは「〜の中で」を前に付けます。",
+      "en": "いちばん marks the item at the top of a comparison. To state the group being compared, add 〜の中で before it."
+    },
+    "examples": [
+      {
+        "ja": "果物の中でりんごがいちばん好きです。",
+        "reading": "くだもののなかでりんごがいちばんすきです。",
+        "en": "Among fruits, I like apples the best."
+      },
+      {
+        "ja": "このクラスで彼がいちばん背が高いです。",
+        "reading": "このクラスでかれがいちばんせがたかいです。",
+        "en": "He is the tallest in this class."
+      }
+    ]
+  },
+  {
+    "id": "n5-yori",
+    "level": "N5",
+    "title": {
+      "ja": "〜より",
+      "en": "Than より"
+    },
+    "pattern": "A より B のほうが + Adjective",
+    "function": {
+      "ja": "二者を比べる",
+      "en": "Compares two items, saying which is more so"
+    },
+    "explanation": {
+      "ja": "「より」は比べる基準を示します。「AよりBのほうが〜」で、AよりもBの程度が高いと言えます。",
+      "en": "より marks the standard of comparison. In the pattern AよりBのほうが, B is stated to have more of the quality than A."
+    },
+    "examples": [
+      {
+        "ja": "電車より飛行機のほうが速いです。",
+        "reading": "でんしゃよりひこうきのほうがはやいです。",
+        "en": "Planes are faster than trains."
+      },
+      {
+        "ja": "今年の夏は去年より暑いです。",
+        "reading": "ことしのなつはきょねんよりあついです。",
+        "en": "This summer is hotter than last year."
+      }
+    ]
+  },
+  {
+    "id": "n5-aru-iru",
+    "level": "N5",
+    "title": {
+      "ja": "〜がある・いる",
+      "en": "There is ある・いる"
+    },
+    "pattern": "Noun が あります / います",
+    "function": {
+      "ja": "存在を示す",
+      "en": "States that something exists"
+    },
+    "explanation": {
+      "ja": "物や植物には「あります」、人や動物には「います」を使います。場所は「〜に」で示します。",
+      "en": "Use あります for objects and plants, and います for people and animals. The location is marked with に."
+    },
+    "examples": [
+      {
+        "ja": "机の上に本があります。",
+        "reading": "つくえのうえにほんがあります。",
+        "en": "There is a book on the desk."
+      },
+      {
+        "ja": "公園に子供たちがいます。",
+        "reading": "こうえんにこどもたちがいます。",
+        "en": "There are children in the park."
+      }
+    ]
+  },
+  {
+    "id": "n5-ga-demo",
+    "level": "N5",
+    "title": {
+      "ja": "〜が・でも",
+      "en": "But が・でも"
+    },
+    "pattern": "Clause が、Clause / Sentence。でも、…",
+    "function": {
+      "ja": "逆接を示す",
+      "en": "Connects two clauses with a contrast"
+    },
+    "explanation": {
+      "ja": "「が」は文の中で、「でも」は文の初めに置いて、前の文と反対のことを言うときに使います。丁寧なのは「が」です。",
+      "en": "が connects contrasting clauses inside one sentence, while でも starts a new sentence with 'but'. が is the more polite of the two."
+    },
+    "examples": [
+      {
+        "ja": "すみませんが、道が分かりません。",
+        "reading": "すみませんが、みちがわかりません。",
+        "en": "Excuse me, but I do not know the way."
+      },
+      {
+        "ja": "肉が食べたいです。でも、高いです。",
+        "reading": "にくがたべたいです。でも、たかいです。",
+        "en": "I want to eat meat. But it is expensive."
+      }
     ]
   }
 ]

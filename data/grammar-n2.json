@@ -2,91 +2,1161 @@
   {
     "id": "n2-nikakawarazu",
     "level": "N2",
-    "title": { "ja": "〜にもかかわらず", "en": "Despite にもかかわらず" },
+    "title": {
+      "ja": "〜にもかかわらず",
+      "en": "Despite にもかかわらず"
+    },
     "pattern": "Plain form / Noun である + にもかかわらず",
-    "function": { "ja": "逆接を改まって表す", "en": "Expresses 'despite' in formal style" },
+    "function": {
+      "ja": "逆接を改まって表す",
+      "en": "Expresses 'despite' in formal style"
+    },
     "explanation": {
       "ja": "「〜にもかかわらず」は予想に反する結果を表す、改まった表現です。",
       "en": "〜にもかかわらず is a formal expression for a result contrary to expectation."
     },
     "examples": [
-      { "ja": "雨が降っているにもかかわらず、試合は続きました。", "reading": "あめがふっているにもかかわらず、しあいはつづきました。", "en": "Despite the rain, the match continued." },
-      { "ja": "注意したにもかかわらず、彼はまた遅れました。", "reading": "ちゅういしたにもかかわらず、かれはまたおくれました。", "en": "Despite being warned, he was late again." }
+      {
+        "ja": "雨が降っているにもかかわらず、試合は続きました。",
+        "reading": "あめがふっているにもかかわらず、しあいはつづきました。",
+        "en": "Despite the rain, the match continued."
+      },
+      {
+        "ja": "注意したにもかかわらず、彼はまた遅れました。",
+        "reading": "ちゅういしたにもかかわらず、かれはまたおくれました。",
+        "en": "Despite being warned, he was late again."
+      }
     ]
   },
   {
     "id": "n2-mono-no",
     "level": "N2",
-    "title": { "ja": "〜ものの", "en": "Although ものの" },
+    "title": {
+      "ja": "〜ものの",
+      "en": "Although ものの"
+    },
     "pattern": "Plain form + ものの",
-    "function": { "ja": "部分的な譲歩を表す", "en": "Concedes a point before adding a contrast" },
+    "function": {
+      "ja": "部分的な譲歩を表す",
+      "en": "Concedes a point before adding a contrast"
+    },
     "explanation": {
       "ja": "「〜ものの」は前半を認めつつ、後半で留保を加える表現です。",
       "en": "〜ものの acknowledges the first clause while qualifying it in the second."
     },
     "examples": [
-      { "ja": "この本は面白いものの、少し長いです。", "reading": "このほんはおもしろいものの、すこしながいです。", "en": "The book is interesting, though a little long." },
-      { "ja": "彼は優秀なものの、経験は足りません。", "reading": "かれはゆうしゅうなものの、けいけんはたりません。", "en": "He is excellent, but lacks experience." }
+      {
+        "ja": "この本は面白いものの、少し長いです。",
+        "reading": "このほんはおもしろいものの、すこしながいです。",
+        "en": "The book is interesting, though a little long."
+      },
+      {
+        "ja": "彼は優秀なものの、経験は足りません。",
+        "reading": "かれはゆうしゅうなものの、けいけんはたりません。",
+        "en": "He is excellent, but lacks experience."
+      }
     ]
   },
   {
     "id": "n2-to-iie",
     "level": "N2",
-    "title": { "ja": "〜とはいえ", "en": "That said とはいえ" },
+    "title": {
+      "ja": "〜とはいえ",
+      "en": "That said とはいえ"
+    },
     "pattern": "Plain form / Noun + とはいえ",
-    "function": { "ja": "once は認めつつ別の面を出す", "en": "Adds a qualification after acknowledging a point" },
+    "function": {
+      "ja": "once は認めつつ別の面を出す",
+      "en": "Adds a qualification after acknowledging a point"
+    },
     "explanation": {
       "ja": "「〜とはいえ」は「そうではあるが」という意味で、前に述べたことを一度受け止めます。",
       "en": "〜とはいえ means 'even if that is true' and introduces a contrasting point."
     },
     "examples": [
-      { "ja": "彼は若いとはいえ、経験が豊富です。", "reading": "かれはわかいとはいえ、けいけんがほうふです。", "en": "He is young, but still highly experienced." },
-      { "ja": "安いとはいえ、品質は大切です。", "reading": "やすいとはいえ、ひんしつはたいせつです。", "en": "Even though it is cheap, quality still matters." }
+      {
+        "ja": "彼は若いとはいえ、経験が豊富です。",
+        "reading": "かれはわかいとはいえ、けいけんがほうふです。",
+        "en": "He is young, but still highly experienced."
+      },
+      {
+        "ja": "安いとはいえ、品質は大切です。",
+        "reading": "やすいとはいえ、ひんしつはたいせつです。",
+        "en": "Even though it is cheap, quality still matters."
+      }
     ]
   },
   {
     "id": "n2-bakari",
     "level": "N2",
-    "title": { "ja": "〜ばかり", "en": "Nothing but ばかり" },
+    "title": {
+      "ja": "〜ばかり",
+      "en": "Nothing but ばかり"
+    },
     "pattern": "Verb dictionary form + ばかり",
-    "function": { "ja": "同じことばかり繰り返す様子を表す", "en": "Means 'nothing but / always doing'" },
+    "function": {
+      "ja": "同じことばかり繰り返す様子を表す",
+      "en": "Means 'nothing but / always doing'"
+    },
     "explanation": {
       "ja": "「〜ばかり」は一つの動作や状態が繰り返されることを表します。",
       "en": "〜ばかり describes repeatedly doing only one thing."
     },
     "examples": [
-      { "ja": "彼は食べるばかりで、働きません。", "reading": "かれはたべるばかりで、はたらきません。", "en": "He does nothing but eat and never works." },
-      { "ja": "最近、ゲームばかりしています。", "reading": "さいきん、ゲームばかりしています。", "en": "Lately I have been doing nothing but play games." }
+      {
+        "ja": "彼は食べるばかりで、働きません。",
+        "reading": "かれはたべるばかりで、はたらきません。",
+        "en": "He does nothing but eat and never works."
+      },
+      {
+        "ja": "最近、ゲームばかりしています。",
+        "reading": "さいきん、ゲームばかりしています。",
+        "en": "Lately I have been doing nothing but play games."
+      }
     ]
   },
   {
     "id": "n2-okagede",
     "level": "N2",
-    "title": { "ja": "〜おかげで", "en": "Thanks to おかげで" },
+    "title": {
+      "ja": "〜おかげで",
+      "en": "Thanks to おかげで"
+    },
     "pattern": "Noun の / Plain form + おかげで",
-    "function": { "ja": "良い結果の原因を表す", "en": "Expresses a cause of a favourable result" },
+    "function": {
+      "ja": "良い結果の原因を表す",
+      "en": "Expresses a cause of a favourable result"
+    },
     "explanation": {
       "ja": "「〜おかげで」は良い結果が生じた理由を感謝を込めて表します。",
       "en": "〜おかげで gives the reason for a good outcome, often with gratitude."
     },
     "examples": [
-      { "ja": "先生のおかげで、試験に合格しました。", "reading": "せんせいのおかげで、しけんにごうかくしました。", "en": "Thanks to my teacher, I passed the exam." },
-      { "ja": "天気がよかったおかげで、良い写真が撮れました。", "reading": "てんきがよかったおかげで、いいしゃしんがとれました。", "en": "Thanks to the good weather, we got great photos." }
+      {
+        "ja": "先生のおかげで、試験に合格しました。",
+        "reading": "せんせいのおかげで、しけんにごうかくしました。",
+        "en": "Thanks to my teacher, I passed the exam."
+      },
+      {
+        "ja": "天気がよかったおかげで、良い写真が撮れました。",
+        "reading": "てんきがよかったおかげで、いいしゃしんがとれました。",
+        "en": "Thanks to the good weather, we got great photos."
+      }
     ]
   },
   {
     "id": "n2-kiri",
     "level": "N2",
-    "title": { "ja": "〜たきり", "en": "Ever since 〜たきり" },
+    "title": {
+      "ja": "〜たきり",
+      "en": "Ever since 〜たきり"
+    },
     "pattern": "Verb た form + きり",
-    "function": { "ja": "その動作を最後に変化がないことを表す", "en": "Means 'did X and never did anything further'" },
+    "function": {
+      "ja": "その動作を最後に変化がないことを表す",
+      "en": "Means 'did X and never did anything further'"
+    },
     "explanation": {
       "ja": "「〜たきり」は一度何かをしたきり、その後変化がないことを表します。",
       "en": "〜たきり expresses that after one action, nothing further happened."
     },
     "examples": [
-      { "ja": "彼は出かけたきり、戻ってきません。", "reading": "かれはでかけたきり、もどってきません。", "en": "He went out and has not come back since." },
-      { "ja": "一度会ったきり、連絡がありません。", "reading": "いちどあったきり、れんらくがありません。", "en": "We met once and have had no contact since." }
+      {
+        "ja": "彼は出かけたきり、戻ってきません。",
+        "reading": "かれはでかけたきり、もどってきません。",
+        "en": "He went out and has not come back since."
+      },
+      {
+        "ja": "一度会ったきり、連絡がありません。",
+        "reading": "いちどあったきり、れんらくがありません。",
+        "en": "We met once and have had no contact since."
+      }
+    ]
+  },
+  {
+    "id": "n2-zaru",
+    "level": "N2",
+    "title": {
+      "ja": "〜ざるを得ない",
+      "en": "Have no choice but ざるを得ない"
+    },
+    "pattern": "Verb ない-stem ざるを得ません",
+    "function": {
+      "ja": "やむを得ず〜する",
+      "en": "Forced by circumstances to do something"
+    },
+    "explanation": {
+      "ja": "書き言葉的な表現で、本当はしたくないけれど、事情があってしなければならないという意味です。「する」は「せざるを得ない」になります。",
+      "en": "A formal way to say you have no choice but to do something you would rather avoid. Note the irregular form せざるを得ない for する."
+    },
+    "examples": [
+      {
+        "ja": "台風のため、旅行は諦めざるを得ません。",
+        "reading": "たいふうのため、りょこうはあきらめざるをえません。",
+        "en": "Because of the typhoon, we have no choice but to give up the trip."
+      },
+      {
+        "ja": "証拠がある以上、彼は事実を認めざるを得ないだろう。",
+        "reading": "しょうこがあるいじょう、かれはじじつをみとめざるをえないだろう。",
+        "en": "Given the evidence, he will have no choice but to admit the truth."
+      }
+    ]
+  },
+  {
+    "id": "n2-zu-ni",
+    "level": "N2",
+    "title": {
+      "ja": "〜ずにはいられない",
+      "en": "Cannot help but ずにはいられない"
+    },
+    "pattern": "Verb ない-stem ずにはいられません",
+    "function": {
+      "ja": "抑えられない気持ち",
+      "en": "Says an urge or feeling cannot be suppressed"
+    },
+    "explanation": {
+      "ja": "〜しないではいられない、つまりどうしても〜してしまうという気持ちを表します。「する」は「せずにはいられない」になります。",
+      "en": "This pattern means you cannot resist doing something; the feeling is too strong to hold back. For する, use せずにはいられない."
+    },
+    "examples": [
+      {
+        "ja": "この映画を見ると、泣かずにはいられない。",
+        "reading": "このえいがをみると、なかずにはいられない。",
+        "en": "Whenever I watch this film, I cannot help crying."
+      },
+      {
+        "ja": "その冗談を聞いて、笑わずにはいられませんでした。",
+        "reading": "そのじょうだんをきいて、わらわずにはいられませんでした。",
+        "en": "Hearing that joke, I could not help laughing."
+      }
+    ]
+  },
+  {
+    "id": "n2-kaneru",
+    "level": "N2",
+    "title": {
+      "ja": "〜かねる",
+      "en": "Cannot (politely) かねる"
+    },
+    "pattern": "Verb ます-stem かねます",
+    "function": {
+      "ja": "丁寧にできないと言う",
+      "en": "Politely states something is difficult or impossible"
+    },
+    "explanation": {
+      "ja": "ビジネスでよく使う謙虚な断り方です。「〜しかねる」は「〜することが難しい」という意味になります。",
+      "en": "A polite, formal way to say something cannot be done, common in business Japanese. かねる makes a soft refusal."
+    },
+    "examples": [
+      {
+        "ja": "その件については、こちらからはお答えしかねます。",
+        "reading": "そのけんについては、こちらからはおこたえしかねます。",
+        "en": "Regarding that matter, I am afraid we cannot answer."
+      },
+      {
+        "ja": "残念ながら、そのリクエストには応じかねます。",
+        "reading": "ざんねんながら、そのリクエストにはおうじかねます。",
+        "en": "Unfortunately, we cannot accommodate that request."
+      }
+    ]
+  },
+  {
+    "id": "n2-kanenai",
+    "level": "N2",
+    "title": {
+      "ja": "〜かねない",
+      "en": "Might well かねない"
+    },
+    "pattern": "Verb ます-stem かねません",
+    "function": {
+      "ja": "悪い可能性を警告する",
+      "en": "Warns that a bad outcome is quite possible"
+    },
+    "explanation": {
+      "ja": "「〜かもしれない」より強く、悪いことが起こる可能性が高いと警告するときに使います。",
+      "en": "かねない warns that something undesirable could very well happen, stronger in tone than かもしれない."
+    },
+    "examples": [
+      {
+        "ja": "そんな運転をすると、事故を起こしかねません。",
+        "reading": "そんなうんてんをすると、じこをおこしかねません。",
+        "en": "Driving like that could well cause an accident."
+      },
+      {
+        "ja": "この天気では、フライトが遅れかねない。",
+        "reading": "このてんきでは、フライトがおくれかねない。",
+        "en": "In this weather, flights might well be delayed."
+      }
+    ]
+  },
+  {
+    "id": "n2-osore",
+    "level": "N2",
+    "title": {
+      "ja": "〜恐れがある",
+      "en": "There is a risk of 恐れがある"
+    },
+    "pattern": "Verb (dictionary form) / Noun の 恐れがあります",
+    "function": {
+      "ja": "悪い予測を公に伝える",
+      "en": "Announces a feared negative possibility"
+    },
+    "explanation": {
+      "ja": "ニュースや公式な発表で、悪いことが起こる可能性があると伝えるときに使う硬い表現です。",
+      "en": "A stiff, formal pattern used in news and official announcements to say something bad may happen."
+    },
+    "examples": [
+      {
+        "ja": "台風が近づき、洪水の恐れがあります。",
+        "reading": "たいふうがちかづき、こうずいのおそれがあります。",
+        "en": "The typhoon is approaching, and there is a risk of flooding."
+      },
+      {
+        "ja": "今後、地震が再発する恐れがあるという。",
+        "reading": "こんご、じしんがさいはつするおそれがあるという。",
+        "en": "It is said the earthquake may recur in the future."
+      }
+    ]
+  },
+  {
+    "id": "n2-tsutsu",
+    "level": "N2",
+    "title": {
+      "ja": "〜つつ",
+      "en": "While / although つつ"
+    },
+    "pattern": "Verb ます-stem つつ",
+    "function": {
+      "ja": "同時進行や逆接",
+      "en": "Marks simultaneous action or a contrast"
+    },
+    "explanation": {
+      "ja": "書き言葉的な表現です。二つのことが同時に進む場合と、「〜と知りつつ」のように逆接（わかっているのに）の場合があります。",
+      "en": "A formal connective with two uses: two actions in progress at once, or a contrast like 'although knowing full well...'."
+    },
+    "examples": [
+      {
+        "ja": "悪いと知りつつ、株式会社の株を買ってしまった。",
+        "reading": "わるいとしりつつ、かぶしきがいしゃのかぶをかってしまった。",
+        "en": "Although I knew it was wrong, I ended up buying the shares."
+      },
+      {
+        "ja": "働きつつ、勉強を続けるのは大変だ。",
+        "reading": "はたらきつつ、べんきょうをつづけるのはたいへんだ。",
+        "en": "Studying while working is tough."
+      }
+    ]
+  },
+  {
+    "id": "n2-tsutsu-aru",
+    "level": "N2",
+    "title": {
+      "ja": "〜つつある",
+      "en": "In the process of つつある"
+    },
+    "pattern": "Verb ます-stem つつあります",
+    "function": {
+      "ja": "変化が進行中",
+      "en": "Says a change is currently underway"
+    },
+    "explanation": {
+      "ja": "硬い表現で、変化が今まさに進行していることを示します。「〜ている」の改まった形です。",
+      "en": "A formal version of ている, used for changes that are actively in progress, often in news or formal writing."
+    },
+    "examples": [
+      {
+        "ja": "この町の人口は減りつつある。",
+        "reading": "このまちのじんこうはへりつつある。",
+        "en": "The population of this town is steadily decreasing."
+      },
+      {
+        "ja": "技術は日々進歩しつつあります。",
+        "reading": "ぎじゅつはひびしんぽしつつあります。",
+        "en": "Technology is progressing day by day."
+      }
+    ]
+  },
+  {
+    "id": "n2-gachi",
+    "level": "N2",
+    "title": {
+      "ja": "〜がち",
+      "en": "Tend to がち"
+    },
+    "pattern": "Verb ます-stem / Noun がち",
+    "function": {
+      "ja": "起こりやすい傾向",
+      "en": "Describes a frequent, often negative tendency"
+    },
+    "explanation": {
+      "ja": "「〜しがち」は〜ということが起きやすい、または〜という性質がありがちだという意味です。悪い傾向に使うことが多いです。",
+      "en": "がち says something happens easily or often, usually with a negative nuance, such as forgetting or getting sick easily."
+    },
+    "examples": [
+      {
+        "ja": "冬は運動不足になりがちです。",
+        "reading": "ふゆはうんどうぶそくになりがちです。",
+        "en": "People tend to lack exercise in winter."
+      },
+      {
+        "ja": "彼は最近、忘れっぽくなり、物を忘れがちだ。",
+        "reading": "かれはさいきん、わすれっぽくなり、ものをわすれがちだ。",
+        "en": "He has become forgetful lately and often misplaces things."
+      }
+    ]
+  },
+  {
+    "id": "n2-kigimi",
+    "level": "N2",
+    "title": {
+      "ja": "〜気味",
+      "en": "Slightly 〜気味"
+    },
+    "pattern": "Noun / Verb ます-stem 気味",
+    "function": {
+      "ja": "少しその傾向",
+      "en": "Says there is a slight touch of a condition"
+    },
+    "explanation": {
+      "ja": "「〜気味」は程度は軽いが、少し〜の状態にあるという意味です。多くの場合、好ましくない状態に使います。",
+      "en": "気味 indicates a slight, mild sign of a condition, often an unwelcome one such as fatigue or a cold."
+    },
+    "examples": [
+      {
+        "ja": "最近少し疲れ気味です。",
+        "reading": "さいきんすこしつかれぎみです。",
+        "en": "I have been feeling a bit tired lately."
+      },
+      {
+        "ja": "今朝は風邪気味で、頭が重い。",
+        "reading": "けさはかぜぎみで、あたまがおもい。",
+        "en": "I feel slightly off with a cold this morning, and my head is heavy."
+      }
+    ]
+  },
+  {
+    "id": "n2-ge",
+    "level": "N2",
+    "title": {
+      "ja": "〜げ",
+      "en": "Seemingly 〜げ"
+    },
+    "pattern": "い-adjective stem / Noun げ",
+    "function": {
+      "ja": "外から見た様子",
+      "en": "Describes an appearance suggesting a feeling"
+    },
+    "explanation": {
+      "ja": "外見からその気持ちがありそうだと感じるときに使います。「悲しげ」「心配げ」のように他者の様子を描写します。",
+      "en": "げ describes how someone seems from their appearance, such as looking sad or worried, based on outward signs."
+    },
+    "examples": [
+      {
+        "ja": "彼女は悲しげな顔で、窓の外を見ていた。",
+        "reading": "かのじょはかなしげなかおで、まどのそとをみていた。",
+        "en": "She was looking out of the window with a sad expression."
+      },
+      {
+        "ja": "子供たちは楽しげに遊んでいる。",
+        "reading": "こどもたちはたのしげにあそんでいる。",
+        "en": "The children are playing happily."
+      }
+    ]
+  },
+  {
+    "id": "n2-ppoi",
+    "level": "N2",
+    "title": {
+      "ja": "〜っぽい",
+      "en": "-ish っぽい"
+    },
+    "pattern": "Noun / Verb ます-stem っぽい",
+    "function": {
+      "ja": "性質が強い",
+      "en": "Says something has a strong quality of the noun"
+    },
+    "explanation": {
+      "ja": "「〜っぽい」は「〜の性質が強い」「〜という特徴が目立つ」という意味です。会話でよく使われます。",
+      "en": "っぽい attaches to nouns or verb stems to say something has a strong quality of that thing, like 'childish' or 'forgetful'."
+    },
+    "examples": [
+      {
+        "ja": "彼はまだ子供っぽいところがある。",
+        "reading": "かれはまだこどもっぽいところがある。",
+        "en": "He still has childish sides."
+      },
+      {
+        "ja": "最近、忘れっぽくなりました。",
+        "reading": "さいきん、わすれっぽくなりました。",
+        "en": "I have become forgetful recently."
+      }
+    ]
+  },
+  {
+    "id": "n2-muke",
+    "level": "N2",
+    "title": {
+      "ja": "〜向け・〜向き",
+      "en": "Intended for / suited to 向け・向き"
+    },
+    "pattern": "Noun 向け / Noun 向き",
+    "function": {
+      "ja": "対象や適性を示す",
+      "en": "Marks the target audience or suitability"
+    },
+    "explanation": {
+      "ja": "「向け」は「〜のために作られた」、「向き」は「〜に適している」という意味です。商品やコンテンツの説明でよく使います。",
+      "en": "向け means something is made for a certain audience, while 向き means it merely suits that audience. Both are common in describing products and content."
+    },
+    "examples": [
+      {
+        "ja": "これは初心者向けの教科書です。",
+        "reading": "これはしょしんしゃむけのきょうかしょです。",
+        "en": "This is a textbook for beginners."
+      },
+      {
+        "ja": "このコースは体力が必要なので、若い人向きだ。",
+        "reading": "このコースはたいりょくがひつようなので、わかいひとむきだ。",
+        "en": "This course requires stamina, so it suits young people."
+      }
+    ]
+  },
+  {
+    "id": "n2-shidai",
+    "level": "N2",
+    "title": {
+      "ja": "〜次第",
+      "en": "As soon as 〜次第"
+    },
+    "pattern": "Verb ます-stem 次第",
+    "function": {
+      "ja": "すぐに次の行動",
+      "en": "The next action follows immediately"
+    },
+    "explanation": {
+      "ja": "何かが終わり次第、すぐに次のことをするという意味です。ビジネスでよく使う丁寧な表現です。名詞に付くと「〜次第だ」は「〜によって決まる」という意味になります。",
+      "en": "次第 means 'as soon as A happens, B will be done' and is common in polite business messages. With a noun, 〜次第だ means 'it depends on...'."
+    },
+    "examples": [
+      {
+        "ja": "詳細が分かり次第、お知らせします。",
+        "reading": "しょうさいがわかりしだい、おしらせします。",
+        "en": "As soon as we know the details, we will inform you."
+      },
+      {
+        "ja": "できるかどうかは、君の努力次第だ。",
+        "reading": "できるかどうかは、きみのどりょくしだいだ。",
+        "en": "Whether you can do it depends on your effort."
+      }
+    ]
+  },
+  {
+    "id": "n2-todan",
+    "level": "N2",
+    "title": {
+      "ja": "〜途端に",
+      "en": "The moment 〜途端に"
+    },
+    "pattern": "Verb た-form 途端に",
+    "function": {
+      "ja": "瞬間的に起こる",
+      "en": "Something happens the instant another does"
+    },
+    "explanation": {
+      "ja": "前の動作が終わった瞬間に、すぐ次のことが起こったという意味です。予想外の出来事に使うことが多いです。",
+      "en": "途端に marks an event happening at the very instant the first action completed, often something unexpected."
+    },
+    "examples": [
+      {
+        "ja": "席に着いた途端に、電話が鳴った。",
+        "reading": "せきについたとたんに、でんわがなった。",
+        "en": "The moment I sat down, the phone rang."
+      },
+      {
+        "ja": "彼は私を見る途端に、逃げ出した。",
+        "reading": "かれはわたしをみるとたんに、にげだした。",
+        "en": "The moment he saw me, he ran off."
+      }
+    ]
+  },
+  {
+    "id": "n2-uewa",
+    "level": "N2",
+    "title": {
+      "ja": "〜上は",
+      "en": "Now that 〜上は"
+    },
+    "pattern": "Verb (plain) 上は",
+    "function": {
+      "ja": "覚悟を決めて",
+      "en": "Since the situation is set, one must act"
+    },
+    "explanation": {
+      "ja": "「上は」はそうなってしまった以上は、という覚悟や決意を表す硬い表現です。",
+      "en": "上は is a formal pattern expressing resolve: since it has come to this, the speaker is determined to see it through."
+    },
+    "examples": [
+      {
+        "ja": "引き受けた上は、最後まで責任を持ちます。",
+        "reading": "ひきうけたうえは、さいごまでせきにんをもります。",
+        "en": "Now that I have taken it on, I will take responsibility to the end."
+      },
+      {
+        "ja": "やると決めた上は、悔いのないよう全力を尽くす。",
+        "reading": "やるときめたうえは、くいのないようぜんりょくをつくす。",
+        "en": "Having decided to do it, I will give it my all with no regrets."
+      }
+    ]
+  },
+  {
+    "id": "n2-kara-toitte",
+    "level": "N2",
+    "title": {
+      "ja": "〜からといって",
+      "en": "Just because からといって"
+    },
+    "pattern": "Clause からといって、…(ない)",
+    "function": {
+      "ja": "理由でも結果は保証されない",
+      "en": "Says a reason does not justify the conclusion"
+    },
+    "explanation": {
+      "ja": "「〜からといって」は「〜という理由だけで、〜とは限らない」という意味です。後半はたいてい否定形です。",
+      "en": "からといって means that a reason does not automatically justify a conclusion. The second clause is usually negative."
+    },
+    "examples": [
+      {
+        "ja": "安いからといって、たくさん買うのは良くない。",
+        "reading": "やすいからといって、たくさんかうのはよくない。",
+        "en": "Just because it is cheap does not mean you should buy a lot."
+      },
+      {
+        "ja": "一度失敗したからといって、諦める必要はない。",
+        "reading": "いちどしっぱいしたからといって、あきらめるひつようはない。",
+        "en": "Failing once does not mean you should give up."
+      }
+    ]
+  },
+  {
+    "id": "n2-dokoro-dewa",
+    "level": "N2",
+    "title": {
+      "ja": "〜どころではない",
+      "en": "No time for どころではない"
+    },
+    "pattern": "Noun / Verb どころではありません",
+    "function": {
+      "ja": "そんな状況ではない",
+      "en": "Says one is in no situation for that"
+    },
+    "explanation": {
+      "ja": "何かで大変だったり忙しかったりして、〜に気を配る余裕がないという意味です。",
+      "en": "どころではない says one is in no position to think about something, being too busy or overwhelmed by another matter."
+    },
+    "examples": [
+      {
+        "ja": "仕事が忙しくて、旅行どころではありません。",
+        "reading": "しごとがいそがしくて、りょこうどころではありません。",
+        "en": "Work is so busy that a trip is out of the question."
+      },
+      {
+        "ja": "試験前なので、遊ぶどころではない。",
+        "reading": "しけんまえなので、あそぶどころではない。",
+        "en": "With exams coming, there is no time for playing around."
+      }
+    ]
+  },
+  {
+    "id": "n2-nomi",
+    "level": "N2",
+    "title": {
+      "ja": "〜のみならず",
+      "en": "Not only 〜のみならず"
+    },
+    "pattern": "Noun / Verb (plain) のみならず",
+    "function": {
+      "ja": "範囲を広げる",
+      "en": "Expands the scope beyond the stated item"
+    },
+    "explanation": {
+      "ja": "「〜だけでなく」の硬い言い方です。書き言葉やスピーチでよく使われます。",
+      "en": "A formal equivalent of だけでなく (not only), common in writing and formal speeches."
+    },
+    "examples": [
+      {
+        "ja": "この問題は日本のみならず、世界中に影響を与えている。",
+        "reading": "このもんだいはにほんのみならず、せかいじゅうにえいきょうをあたえている。",
+        "en": "This problem affects not only Japan but the whole world."
+      },
+      {
+        "ja": "彼は成績優秀であるのみならず、人格も立派だ。",
+        "reading": "かれはせいせきゆうしゅうであるのみならず、じんかくもりっぱだ。",
+        "en": "He is not only academically excellent but also of fine character."
+      }
+    ]
+  },
+  {
+    "id": "n2-motoyori",
+    "level": "N2",
+    "title": {
+      "ja": "〜はもとより",
+      "en": "Needless to say はもとより"
+    },
+    "pattern": "Noun はもとより",
+    "function": {
+      "ja": "当然のことを前提に",
+      "en": "Treats the obvious case, then extends it"
+    },
+    "explanation": {
+      "ja": "「〜は言うまでもなく」という意味で、当然知られていることを挙げて、さらに範囲を広げます。",
+      "en": "はもとより starts from the case that goes without saying, then extends the statement to less obvious ones."
+    },
+    "examples": [
+      {
+        "ja": "このアプリは若者はもとより、年配の方にも人気だ。",
+        "reading": "このアプリはわかものはもとより、ねんぱいのかたにもにんきだ。",
+        "en": "This app is popular not only with young people, naturally, but also with older users."
+      },
+      {
+        "ja": "彼は平日はもとより、週末も働いている。",
+        "reading": "かれはへいじつはもとより、しゅうまつもはたらいている。",
+        "en": "He works on weekends, let alone weekdays."
+      }
+    ]
+  },
+  {
+    "id": "n2-mai",
+    "level": "N2",
+    "title": {
+      "ja": "〜まい",
+      "en": "Will not まい"
+    },
+    "pattern": "Verb (dictionary form) まい",
+    "function": {
+      "ja": "否定の意志や推量",
+      "en": "Expresses negative intention or supposition"
+    },
+    "explanation": {
+      "ja": "「〜まい」は「もう〜しない」という強い意志や、「〜ないだろう」という推量を表す硬い言い方です。",
+      "en": "まい is a formal way to say 'I will not do...' (strong volition) or to suppose 'probably will not...'."
+    },
+    "examples": [
+      {
+        "ja": "二度と同じ失敗はするまいと心に誓った。",
+        "reading": "にどとおなじしっぱいはするまいとこころにちかった。",
+        "en": "I vowed never to make the same mistake again."
+      },
+      {
+        "ja": "彼はもう戻ってくることはあるまい。",
+        "reading": "かれはもうもどってくることはあるまい。",
+        "en": "He probably will never come back."
+      }
+    ]
+  },
+  {
+    "id": "n2-wari",
+    "level": "N2",
+    "title": {
+      "ja": "〜わりに",
+      "en": "Considering 〜わりに"
+    },
+    "pattern": "Noun / Clause (plain) わりに",
+    "function": {
+      "ja": "予想と釣り合わない",
+      "en": "Says the result does not match expectations"
+    },
+    "explanation": {
+      "ja": "「〜の割には」は、その程度や条件から予想されることと実際が違うという意味です。",
+      "en": "わりに means the outcome does not match what one would expect from the stated condition: 'considering...'."
+    },
+    "examples": [
+      {
+        "ja": "この店は値段のわりに、おいしい。",
+        "reading": "このみせはねだんのわりに、おいしい。",
+        "en": "Considering the price, this restaurant's food is good."
+      },
+      {
+        "ja": "彼は年齢のわりに、落ち着いている。",
+        "reading": "かれはねんれいのわりに、おちついている。",
+        "en": "He is calm for his age."
+      }
+    ]
+  },
+  {
+    "id": "n2-darake",
+    "level": "N2",
+    "title": {
+      "ja": "〜だらけ",
+      "en": "Full of だらけ"
+    },
+    "pattern": "Noun だらけ",
+    "function": {
+      "ja": "たくさんあって困る",
+      "en": "Says something is covered or cluttered with X"
+    },
+    "explanation": {
+      "ja": "「〜だらけ」は好ましくないものがたくさんあるという意味です。「間違いだらけ」「泥だらけ」のように使います。",
+      "en": "だらけ says a place or thing is covered with many instances of something undesirable, like mistakes or mud."
+    },
+    "examples": [
+      {
+        "ja": "この作文は間違いだらけです。",
+        "reading": "このさくぶんはまちがいだらけです。",
+        "en": "This essay is full of mistakes."
+      },
+      {
+        "ja": "雨の日は、犬が泥だらけになってしまう。",
+        "reading": "あめのひは、いぬがどろだらけになってしまう。",
+        "en": "On rainy days, the dog gets covered in mud."
+      }
+    ]
+  },
+  {
+    "id": "n2-nuki",
+    "level": "N2",
+    "title": {
+      "ja": "〜抜きで",
+      "en": "Without 〜抜きで"
+    },
+    "pattern": "Noun 抜きで / 抜きに",
+    "function": {
+      "ja": "除いて行う",
+      "en": "Does something leaving out the noun"
+    },
+    "explanation": {
+      "ja": "「〜を抜きにして」という意味です。「冗談抜きで」のように、普段つく要素を外して話すときに使います。",
+      "en": "抜きで means doing or discussing something without the stated element, as in 'jokes aside' or 'without the usual formality'."
+    },
+    "examples": [
+      {
+        "ja": "今日は冗談抜きで、まじめに話しましょう。",
+        "reading": "きょうはじょうだんぬきで、まじめにはなしましょう。",
+        "en": "Today let's talk seriously, without any jokes."
+      },
+      {
+        "ja": "朝食抜きで学校に行くのは良くない。",
+        "reading": "ちょうしょくぬきでがっこうにいくのはよくない。",
+        "en": "Going to school without breakfast is not good."
+      }
+    ]
+  },
+  {
+    "id": "n2-megutte",
+    "level": "N2",
+    "title": {
+      "ja": "〜をめぐって",
+      "en": "Concerning (a dispute) をめぐって"
+    },
+    "pattern": "Noun をめぐって",
+    "function": {
+      "ja": "問題の周りで争う",
+      "en": "Marks an issue people argue or negotiate around"
+    },
+    "explanation": {
+      "ja": "ある問題を巡って、意見が対立したり議論が行われたりする場合に使う硬い表現です。ニュースでよく使われます。",
+      "en": "をめぐって is a formal pattern used for disputes, debates or negotiations centred on an issue, common in news writing."
+    },
+    "examples": [
+      {
+        "ja": "遺産をめぐって、家族が争った。",
+        "reading": "いさんをめぐって、かぞくがあらそった。",
+        "en": "The family fought over the inheritance."
+      },
+      {
+        "ja": "新法案をめぐって、議論が続いている。",
+        "reading": "しんほうあんをめぐって、ぎろんがつづいている。",
+        "en": "The debate over the new bill continues."
+      }
+    ]
+  },
+  {
+    "id": "n2-moto-ni",
+    "level": "N2",
+    "title": {
+      "ja": "〜をもとに",
+      "en": "Based on をもとに"
+    },
+    "pattern": "Noun をもとに",
+    "function": {
+      "ja": "材料にして作る",
+      "en": "Creates something using the noun as material"
+    },
+    "explanation": {
+      "ja": "「〜を材料・参考にして」という意味です。実際の出来事をもとにした映画などに使います。",
+      "en": "をもとに says something was made based on the stated material, such as a film based on real events."
+    },
+    "examples": [
+      {
+        "ja": "実際の事件をもとに、この映画は作られた。",
+        "reading": "じっさいのじけんをもとに、このえいがはつくられた。",
+        "en": "This film was based on a real incident."
+      },
+      {
+        "ja": "アンケートの結果をもとに、新製品を開発した。",
+        "reading": "アンケートのけっかをもとに、しんせいひんをかいはつした。",
+        "en": "They developed the new product based on the survey results."
+      }
+    ]
+  },
+  {
+    "id": "n2-nitomotte",
+    "level": "N2",
+    "title": {
+      "ja": "〜に伴って",
+      "en": "Along with 〜に伴って"
+    },
+    "pattern": "Verb (dictionary form) / Noun に伴って",
+    "function": {
+      "ja": "比例して変わる",
+      "en": "Says one change accompanies another"
+    },
+    "explanation": {
+      "ja": "一方が進むと、それに応じて他方も変わるという意味です。硬い文書や説明でよく使われます。",
+      "en": "に伴って means that as one thing advances, another changes accordingly. It is common in formal writing."
+    },
+    "examples": [
+      {
+        "ja": "経済の成長に伴って、人口も増えた。",
+        "reading": "けいざいのせいちょうにともって、じんこうもふえた。",
+        "en": "Along with economic growth, the population also increased."
+      },
+      {
+        "ja": "高齢化の進行に伴って、医療費が増加している。",
+        "reading": "こうれいかのしんこうにともって、いりょうひがぞうかしている。",
+        "en": "As ageing progresses, medical costs are rising."
+      }
+    ]
+  },
+  {
+    "id": "n2-nioujite",
+    "level": "N2",
+    "title": {
+      "ja": "〜に応じて",
+      "en": "In response to 〜に応じて"
+    },
+    "pattern": "Noun に応じて",
+    "function": {
+      "ja": "対応して変わる",
+      "en": "Says something changes to match the noun"
+    },
+    "explanation": {
+      "ja": "状況や条件に合わせて、方法や量を変えるという意味です。「収入に応じて」のように使います。",
+      "en": "に応じて means varying an action or amount to match a situation or condition, such as adjusting prices to income."
+    },
+    "examples": [
+      {
+        "ja": "経験に応じて、給料が決まります。",
+        "reading": "けいけんにおうじて、きゅうりょうがきまります。",
+        "en": "Salaries are set according to experience."
+      },
+      {
+        "ja": "人数に応じて、部屋を用意します。",
+        "reading": "にんずうにおうじて、へやをよういします。",
+        "en": "We will prepare rooms to match the number of people."
+      }
+    ]
+  },
+  {
+    "id": "n2-nisotte",
+    "level": "N2",
+    "title": {
+      "ja": "〜に沿って",
+      "en": "Along / in line with 〜に沿って"
+    },
+    "pattern": "Noun に沿って",
+    "function": {
+      "ja": "基準や方針に従う",
+      "en": "Follows a guideline, plan or path"
+    },
+    "explanation": {
+      "ja": "「〜に従って」「〜の線に沿って」という意味で、方針や計画、道に沿って進むときに使います。",
+      "en": "に沿って means proceeding along a path or in line with a policy, plan or guideline."
+    },
+    "examples": [
+      {
+        "ja": "マニュアルに沿って、操作してください。",
+        "reading": "マニュアルにそって、そうさしてください。",
+        "en": "Please operate it following the manual."
+      },
+      {
+        "ja": "川に沿って、散歩道が続いている。",
+        "reading": "かわにそって、さんぽみちがつづいている。",
+        "en": "A walking path runs along the river."
+      }
+    ]
+  },
+  {
+    "id": "n2-nikagitte",
+    "level": "N2",
+    "title": {
+      "ja": "〜に限って",
+      "en": "Only / precisely に限って"
+    },
+    "pattern": "Noun に限って",
+    "function": {
+      "ja": "特定の場合だけ",
+      "en": "Says only that particular case applies"
+    },
+    "explanation": {
+      "ja": "「〜の時だけ」「〜に限って限りに」という意味です。「肝心な時に限って」のように、都合の悪い場面で使うことが多いです。",
+      "en": "に限って limits a statement to one particular case, often one that is inconvenient, as in 'precisely when it matters most'."
+    },
+    "examples": [
+      {
+        "ja": "急いでいる時に限って、電車が遅れる。",
+        "reading": "いそいでいるときにかぎって、でんしゃがおくれる。",
+        "en": "The train is delayed precisely when I am in a hurry."
+      },
+      {
+        "ja": "大事な日に限って、体調が悪くなる。",
+        "reading": "だいじなひにかぎって、たいちょうがわるくなる。",
+        "en": "I feel sick only on important days."
+      }
+    ]
+  },
+  {
+    "id": "n2-nikagirazu",
+    "level": "N2",
+    "title": {
+      "ja": "〜に限らず",
+      "en": "Not limited to に限らず"
+    },
+    "pattern": "Noun に限らず",
+    "function": {
+      "ja": "範囲を広げる",
+      "en": "Extends the statement beyond one case"
+    },
+    "explanation": {
+      "ja": "「〜だけでなく、他の場合も」と範囲を広げる表現です。",
+      "en": "に限らず means the statement is not limited to the stated case but applies more widely."
+    },
+    "examples": [
+      {
+        "ja": "この店は週末に限らず、いつも混んでいる。",
+        "reading": "このみせはしゅうまつにかぎらず、いつもこんでいる。",
+        "en": "This restaurant is crowded not just on weekends but all the time."
+      },
+      {
+        "ja": "日本に限らず、世界中でこの問題が起きている。",
+        "reading": "にほんにかぎらず、せかいじゅうでこのもんだいがおきている。",
+        "en": "This problem occurs not only in Japan but around the world."
+      }
+    ]
+  },
+  {
+    "id": "n2-nakushite",
+    "level": "N2",
+    "title": {
+      "ja": "〜なくして",
+      "en": "Without 〜なくして"
+    },
+    "pattern": "Noun なくして（は）",
+    "function": {
+      "ja": "それがなければ不可能",
+      "en": "Says something is impossible without the noun"
+    },
+    "explanation": {
+      "ja": "「〜がなければ、〜は成り立たない」という硬い表現です。大切なものを強調するときに使います。",
+      "en": "なくして is a formal pattern stressing that without the stated thing, the result would be impossible."
+    },
+    "examples": [
+      {
+        "ja": "信頼なくして、本当の友情はない。",
+        "reading": "しんらいなくして、ほんとうのゆうじょうはない。",
+        "en": "Without trust, there is no true friendship."
+      },
+      {
+        "ja": "努力なくして、成功は得られない。",
+        "reading": "どりょくなくして、せいこうはえられない。",
+        "en": "Success cannot be attained without effort."
+      }
+    ]
+  },
+  {
+    "id": "n2-tekaradenai",
+    "level": "N2",
+    "title": {
+      "ja": "〜てからでないと",
+      "en": "Unless after doing てからでないと"
+    },
+    "pattern": "Verb て-form からでないと、…(negative)",
+    "function": {
+      "ja": "順序の条件",
+      "en": "Says the second step needs the first done first"
+    },
+    "explanation": {
+      "ja": "前のことをしてからでないと、次のことができないという条件を示します。後半は否定形です。",
+      "en": "てからでないと means that unless the first action is completed, the second cannot be done. The second clause is negative."
+    },
+    "examples": [
+      {
+        "ja": "担当者に確認してからでないと、お返事できません。",
+        "reading": "たんとうしゃにかくにんしてからでないと、おへんじできません。",
+        "en": "Unless I check with the person in charge, I cannot reply."
+      },
+      {
+        "ja": "許可を取ってからでないと、中に入れません。",
+        "reading": "きょかをとってからでないと、なかにはいれません。",
+        "en": "You cannot enter without getting permission first."
+      }
+    ]
+  },
+  {
+    "id": "n2-temade",
+    "level": "N2",
+    "title": {
+      "ja": "〜てまで",
+      "en": "Go so far as 〜てまで"
+    },
+    "pattern": "Verb て-form まで、…",
+    "function": {
+      "ja": "極端な手段を疑問視",
+      "en": "Questions doing something by extreme means"
+    },
+    "explanation": {
+      "ja": "「〜してまで〜する必要があるのか」と、極端な手段を取ることへの疑問や後悔に使います。",
+      "en": "てまで questions whether an extreme means is worth the goal: 'do I really need to go that far?'"
+    },
+    "examples": [
+      {
+        "ja": "借金してまで、車を買う必要はない。",
+        "reading": "しゃっきんしてまで、くるまをかうひつようはない。",
+        "en": "There is no need to go into debt just to buy a car."
+      },
+      {
+        "ja": "残業してまで、この仕事を終わらせたいとは思わない。",
+        "reading": "ざんぎょうしてまで、このしごとをおわらせたいとはおもわない。",
+        "en": "I do not want to finish this work so badly that I stay overtime for it."
+      }
+    ]
+  },
+  {
+    "id": "n2-hikikae",
+    "level": "N2",
+    "title": {
+      "ja": "〜にひきかえ",
+      "en": "In contrast にひきかえ"
+    },
+    "pattern": "Noun / Clause (plain) のにひきかえ",
+    "function": {
+      "ja": "大きく対比する",
+      "en": "Strongly contrasts two things or situations"
+    },
+    "explanation": {
+      "ja": "二つのものを比べて、差が大きいと言いたいときに使うやや硬い表現です。",
+      "en": "にひきかえ makes a strong contrast between two items, stressing how different they are."
+    },
+    "examples": [
+      {
+        "ja": "去年の不調にひきかえ、今年は絶好調だ。",
+        "reading": "きょねんのふちょうにひきかえ、ことしはぜっこうちょうだ。",
+        "en": "In contrast to last year's slump, this year is going great."
+      },
+      {
+        "ja": "兄の慎重さにひきかえ、弟は無鉄砲だ。",
+        "reading": "あにのしんちょうさにひきかえ、おとうとはむてっぽうだ。",
+        "en": "In contrast to my careful older brother, my younger brother is reckless."
+      }
     ]
   }
 ]

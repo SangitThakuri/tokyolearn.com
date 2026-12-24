@@ -2,91 +2,1161 @@
   {
     "id": "n4-teiru",
     "level": "N4",
-    "title": { "ja": "〜ている", "en": "Ongoing action / state ている" },
+    "title": {
+      "ja": "〜ている",
+      "en": "Ongoing action / state ている"
+    },
     "pattern": "Verb て + いる",
-    "function": { "ja": "進行中や結果の状態を表す", "en": "Describes an action in progress or a resulting state" },
+    "function": {
+      "ja": "進行中や結果の状態を表す",
+      "en": "Describes an action in progress or a resulting state"
+    },
     "explanation": {
       "ja": "「〜ている」は今行われている動作や、変化後の状態を表します。",
       "en": "〜ている describes something happening now or a state that results from a change."
     },
     "examples": [
-      { "ja": "今、雨が降っています。", "reading": "いま、あめがふっています。", "en": "It is raining now." },
-      { "ja": "ドアが開いています。", "reading": "ドアがあいています。", "en": "The door is open." }
+      {
+        "ja": "今、雨が降っています。",
+        "reading": "いま、あめがふっています。",
+        "en": "It is raining now."
+      },
+      {
+        "ja": "ドアが開いています。",
+        "reading": "ドアがあいています。",
+        "en": "The door is open."
+      }
     ]
   },
   {
     "id": "n4-nagara",
     "level": "N4",
-    "title": { "ja": "〜ながら", "en": "Doing two actions at once ながら" },
+    "title": {
+      "ja": "〜ながら",
+      "en": "Doing two actions at once ながら"
+    },
     "pattern": "Verb ます-stem ながら …",
-    "function": { "ja": "二つの動作を同時に行う", "en": "Does two actions at the same time" },
+    "function": {
+      "ja": "二つの動作を同時に行う",
+      "en": "Does two actions at the same time"
+    },
     "explanation": {
       "ja": "「〜ながら」は主な動作と、それと同時に行う動作を結びます。",
       "en": "〜ながら links a main action with another action done at the same time."
     },
     "examples": [
-      { "ja": "音楽を聞きながら勉強します。", "reading": "おんがくをききながらべんきょうします。", "en": "I study while listening to music." },
-      { "ja": "歩きながら電話します。", "reading": "あるきながらでんわします。", "en": "I talk on the phone while walking." }
+      {
+        "ja": "音楽を聞きながら勉強します。",
+        "reading": "おんがくをききながらべんきょうします。",
+        "en": "I study while listening to music."
+      },
+      {
+        "ja": "歩きながら電話します。",
+        "reading": "あるきながらでんわします。",
+        "en": "I talk on the phone while walking."
+      }
     ]
   },
   {
     "id": "n4-tari",
     "level": "N4",
-    "title": { "ja": "〜たり〜たりする", "en": "Listing actions たり〜たり" },
+    "title": {
+      "ja": "〜たり〜たりする",
+      "en": "Listing actions たり〜たり"
+    },
     "pattern": "Verb た form + り … する",
-    "function": { "ja": "動作を列挙する", "en": "Lists example actions" },
+    "function": {
+      "ja": "動作を列挙する",
+      "en": "Lists example actions"
+    },
     "explanation": {
       "ja": "「〜たり〜たりする」は同じ種類の動作をいくつか挙げるときに使います。",
       "en": "〜たり〜たりする lists several actions of the same kind among others."
     },
     "examples": [
-      { "ja": "週末は映画を見たり本を読んだりします。", "reading": "しゅうまつはえいがをみたりほんをよんだりします。", "en": "On weekends I watch movies, read books, and so on." },
-      { "ja": "旅行で買い物したり写真を撮ったりしました。", "reading": "りょこうでかいものしたりしゃしんをとったりしました。", "en": "On the trip we shopped, took photos, and did other things." }
+      {
+        "ja": "週末は映画を見たり本を読んだりします。",
+        "reading": "しゅうまつはえいがをみたりほんをよんだりします。",
+        "en": "On weekends I watch movies, read books, and so on."
+      },
+      {
+        "ja": "旅行で買い物したり写真を撮ったりしました。",
+        "reading": "りょこうでかいものしたりしゃしんをとったりしました。",
+        "en": "On the trip we shopped, took photos, and did other things."
+      }
     ]
   },
   {
     "id": "n4-sou-appearance",
     "level": "N4",
-    "title": { "ja": "〜そうです（様態）", "en": "Looks like そうです" },
+    "title": {
+      "ja": "〜そうです（様態）",
+      "en": "Looks like そうです"
+    },
     "pattern": "Stem / い-adjective そうです",
-    "function": { "ja": "見た目や様子を表す", "en": "Describes how something looks" },
+    "function": {
+      "ja": "見た目や様子を表す",
+      "en": "Describes how something looks"
+    },
     "explanation": {
       "ja": "「〜そうです」は見た目から判断した様子を表します。",
       "en": "〜そうです reports an appearance or impression based on what you see."
     },
     "examples": [
-      { "ja": "このケーキはおいしそうです。", "reading": "このケーキはおいしそうです。", "en": "This cake looks delicious." },
-      { "ja": "雨が降りそうです。", "reading": "あめがふりそうです。", "en": "It looks like rain." }
+      {
+        "ja": "このケーキはおいしそうです。",
+        "reading": "このケーキはおいしそうです。",
+        "en": "This cake looks delicious."
+      },
+      {
+        "ja": "雨が降りそうです。",
+        "reading": "あめがふりそうです。",
+        "en": "It looks like rain."
+      }
     ]
   },
   {
     "id": "n4-you",
     "level": "N4",
-    "title": { "ja": "〜ようです", "en": "Seems / appears ようです" },
+    "title": {
+      "ja": "〜ようです",
+      "en": "Seems / appears ようです"
+    },
     "pattern": "Plain form + ようです",
-    "function": { "ja": "推測や様子を表す", "en": "Expresses a judgement or inference" },
+    "function": {
+      "ja": "推測や様子を表す",
+      "en": "Expresses a judgement or inference"
+    },
     "explanation": {
       "ja": "「〜ようです」は状況から判断した推測を表します。",
       "en": "〜ようです conveys an inference based on the situation or evidence."
     },
     "examples": [
-      { "ja": "彼は疲れているようです。", "reading": "かれはつかれているようです。", "en": "He seems tired." },
-      { "ja": "この問題は難しいようです。", "reading": "このもんだいはむずかしいようです。", "en": "This problem seems difficult." }
+      {
+        "ja": "彼は疲れているようです。",
+        "reading": "かれはつかれているようです。",
+        "en": "He seems tired."
+      },
+      {
+        "ja": "この問題は難しいようです。",
+        "reading": "このもんだいはむずかしいようです。",
+        "en": "This problem seems difficult."
+      }
     ]
   },
   {
     "id": "n4-tame",
     "level": "N4",
-    "title": { "ja": "〜ため（に）", "en": "Purpose / reason ため" },
+    "title": {
+      "ja": "〜ため（に）",
+      "en": "Purpose / reason ため"
+    },
     "pattern": "Noun の / Plain form + ため（に）",
-    "function": { "ja": "目的や理由を表す", "en": "States a purpose or reason" },
+    "function": {
+      "ja": "目的や理由を表す",
+      "en": "States a purpose or reason"
+    },
     "explanation": {
       "ja": "「〜ため」は目的や原因・理由を表します。書き言葉でよく使います。",
       "en": "〜ため expresses a purpose or a cause/reason and is common in writing."
     },
     "examples": [
-      { "ja": "健康のために運動します。", "reading": "けんこうのためにうんどうします。", "en": "I exercise for my health." },
-      { "ja": "遅刻したため、電話しました。", "reading": "ちこくしたため、でんわしました。", "en": "Because I was late, I called." }
+      {
+        "ja": "健康のために運動します。",
+        "reading": "けんこうのためにうんどうします。",
+        "en": "I exercise for my health."
+      },
+      {
+        "ja": "遅刻したため、電話しました。",
+        "reading": "ちこくしたため、でんわしました。",
+        "en": "Because I was late, I called."
+      }
+    ]
+  },
+  {
+    "id": "n4-tearu",
+    "level": "N4",
+    "title": {
+      "ja": "〜てある",
+      "en": "Resultant state てある"
+    },
+    "pattern": "Transitive Verb て-form あります",
+    "function": {
+      "ja": "誰かがした結果の状態を示す",
+      "en": "Describes the state left behind by a deliberate action"
+    },
+    "explanation": {
+      "ja": "他動詞のて形に「ある」を付けると、誰かが意図してしたことの結果が残っている状態を表します。対象は「〜が」で示します。",
+      "en": "てある describes a state that remains because someone deliberately did something. The object is marked with が, as in 窓が開けてあります."
+    },
+    "examples": [
+      {
+        "ja": "窓が開けてあります。",
+        "reading": "まどがあけてあります。",
+        "en": "The window has been opened (and is still open)."
+      },
+      {
+        "ja": "お客さんのためにケーキが買ってあります。",
+        "reading": "おきゃくさんのためにケーキがかってあります。",
+        "en": "A cake has been bought for the guests."
+      }
+    ]
+  },
+  {
+    "id": "n4-teoku",
+    "level": "N4",
+    "title": {
+      "ja": "〜ておく",
+      "en": "Do in advance ておく"
+    },
+    "pattern": "Verb て-form おきます",
+    "function": {
+      "ja": "準備をする",
+      "en": "Does something in advance to prepare for later"
+    },
+    "explanation": {
+      "ja": "「ておく」は準備のために、先に何かをしておく意味です。後に便利になるようにすることを表します。",
+      "en": "ておく means doing something now in order to be ready for later. The action is a preparation or leaves a useful result."
+    },
+    "examples": [
+      {
+        "ja": "旅行の前にホテルを予約しておきます。",
+        "reading": "りょこうのまえにホテルをよやくしておきます。",
+        "en": "I will book a hotel before the trip."
+      },
+      {
+        "ja": "晩ごはんを作っておきました。",
+        "reading": "ばんごはんをつくっておきました。",
+        "en": "I made dinner in advance."
+      }
+    ]
+  },
+  {
+    "id": "n4-teshimau",
+    "level": "N4",
+    "title": {
+      "ja": "〜てしまう",
+      "en": "Complete / regret てしまう"
+    },
+    "pattern": "Verb て-form しまいます",
+    "function": {
+      "ja": "完了や残念な気持ちを示す",
+      "en": "Marks completion, often with regret"
+    },
+    "explanation": {
+      "ja": "「てしまう」は動作が完全に終わったことを示します。失敗や残念な気持ちを含めることも多いです。話し言葉では「〜ちゃう」になります。",
+      "en": "てしまう shows that an action is completely finished. It often carries a nuance of regret or something happening unfortunately. In casual speech it becomes ちゃう."
+    },
+    "examples": [
+      {
+        "ja": "宿題はもうしてしまいました。",
+        "reading": "しゅくだいはもうしてしまいました。",
+        "en": "I have already finished my homework."
+      },
+      {
+        "ja": "財布を忘れてしまいました。",
+        "reading": "さいふをわすれてしまいました。",
+        "en": "I unfortunately forgot my wallet."
+      }
+    ]
+  },
+  {
+    "id": "n4-temiru",
+    "level": "N4",
+    "title": {
+      "ja": "〜てみる",
+      "en": "Try doing てみる"
+    },
+    "pattern": "Verb て-form みます",
+    "function": {
+      "ja": "試しにする",
+      "en": "Tries an action to see what happens"
+    },
+    "explanation": {
+      "ja": "「てみる」は試しに何かをしてみる意味です。新しい経験や挑戦を表します。",
+      "en": "てみる means to try doing something to see how it goes or what it is like. It is used for new experiences and attempts."
+    },
+    "examples": [
+      {
+        "ja": "この料理は一度食べてみたいです。",
+        "reading": "このりょうりはいちどたべてみたいです。",
+        "en": "I would like to try eating this dish once."
+      },
+      {
+        "ja": "彼に電話してみました。",
+        "reading": "かれにでんわしてみました。",
+        "en": "I tried calling him."
+      }
+    ]
+  },
+  {
+    "id": "n4-teageru",
+    "level": "N4",
+    "title": {
+      "ja": "〜てあげる",
+      "en": "Do for someone てあげる"
+    },
+    "pattern": "Verb て-form あげます",
+    "function": {
+      "ja": "人のためにする",
+      "en": "Does something for someone else's benefit"
+    },
+    "explanation": {
+      "ja": "「てあげる」は話し手や目上の人ではなく、他の人のために何かをするときに使います。目上の人には「てさしあげる」を使います。",
+      "en": "てあげる means doing something to benefit another person. For someone of higher status, use the humbler てさしあげる instead."
+    },
+    "examples": [
+      {
+        "ja": "友だちに日本語を教えてあげました。",
+        "reading": "ともだちににほんごをおしえてあげました。",
+        "en": "I taught Japanese to my friend for her benefit."
+      },
+      {
+        "ja": "重い荷物を持ってあげましょう。",
+        "reading": "おもいにもつをもってあげましょう。",
+        "en": "Let me carry that heavy bag for you."
+      }
+    ]
+  },
+  {
+    "id": "n4-tekureru",
+    "level": "N4",
+    "title": {
+      "ja": "〜てくれる",
+      "en": "Someone does for me てくれる"
+    },
+    "pattern": "Verb て-form くれます",
+    "function": {
+      "ja": "誰かが自分のためにする",
+      "en": "Someone does something for the speaker's benefit"
+    },
+    "explanation": {
+      "ja": "「てくれる」は他の人が話し手のために何かをすることを表します。恩恵を受けた話し手の視点です。",
+      "en": "てくれる is used when someone else does something that benefits the speaker. The viewpoint is the receiver of the favour."
+    },
+    "examples": [
+      {
+        "ja": "友だちが駅まで送ってくれました。",
+        "reading": "ともだちがえきまできおくってくれました。",
+        "en": "My friend gave me a ride to the station."
+      },
+      {
+        "ja": "先生がゆっくり説明してくれます。",
+        "reading": "せんせいがゆっくりせつめいしてくれます。",
+        "en": "The teacher explains things slowly for us."
+      }
+    ]
+  },
+  {
+    "id": "n4-temorau",
+    "level": "N4",
+    "title": {
+      "ja": "〜てもらう",
+      "en": "Receive a favour てもらう"
+    },
+    "pattern": "Verb て-form もらいます",
+    "function": {
+      "ja": "依頼して受け取る",
+      "en": "The speaker receives a favour by asking for it"
+    },
+    "explanation": {
+      "ja": "「てもらう」は誰かに頼んで、その人から何かをしてもらうことです。してくれた人には「〜に」を使います。",
+      "en": "てもらう means receiving a favour that the speaker asked for. The person who did the favour is marked with に."
+    },
+    "examples": [
+      {
+        "ja": "写真を撮ってもらいました。",
+        "reading": "しゃしんをとってもらいました。",
+        "en": "I had someone take my photo."
+      },
+      {
+        "ja": "先生に作文を直してもらいました。",
+        "reading": "せんせいにさくぶんをなおしてもらいました。",
+        "en": "I had the teacher correct my essay."
+      }
+    ]
+  },
+  {
+    "id": "n4-nai-hou",
+    "level": "N4",
+    "title": {
+      "ja": "〜ないほうがいい",
+      "en": "Had better not ないほうがいい"
+    },
+    "pattern": "Verb ない-form ほうがいい",
+    "function": {
+      "ja": "助言や警告をする",
+      "en": "Gives advice to avoid an action"
+    },
+    "explanation": {
+      "ja": "「〜ないほうがいい」はしない方がよいという助言です。心配や警告の気持ちを込めるときに使います。",
+      "en": "ないほうがいい advises someone not to do something. It carries a feeling of concern or warning."
+    },
+    "examples": [
+      {
+        "ja": "夜遅くに電話しないほうがいいですよ。",
+        "reading": "よるおそくにでんわしないほうがいいですよ。",
+        "en": "You had better not call late at night."
+      },
+      {
+        "ja": "そんなにたくさん食べないほうがいいです。",
+        "reading": "そんなにたくさんたべないほうがいいです。",
+        "en": "You should not eat that much."
+      }
+    ]
+  },
+  {
+    "id": "n4-ta-koto",
+    "level": "N4",
+    "title": {
+      "ja": "〜たことがある",
+      "en": "Have done before たことがある"
+    },
+    "pattern": "Verb た-form ことがあります",
+    "function": {
+      "ja": "経験を示す",
+      "en": "Expresses past experience"
+    },
+    "explanation": {
+      "ja": "「〜たことがある」は今までにその経験があるという意味です。一度もない場合は「〜たことがありません」になります。",
+      "en": "たことがある means the speaker has the experience of having done something at least once. Use たことがありません to say you never have."
+    },
+    "examples": [
+      {
+        "ja": "富士山に登ったことがあります。",
+        "reading": "ふじさんにのぼったことがあります。",
+        "en": "I have climbed Mt. Fuji before."
+      },
+      {
+        "ja": "納豆を食べたことがありません。",
+        "reading": "なっとうをたべたことがありません。",
+        "en": "I have never eaten natto."
+      }
+    ]
+  },
+  {
+    "id": "n4-koto-ga-dekiru",
+    "level": "N4",
+    "title": {
+      "ja": "〜ことができる",
+      "en": "Can do ことができる"
+    },
+    "pattern": "Verb (dictionary form) ことができます",
+    "function": {
+      "ja": "能力や可能性を示す",
+      "en": "Expresses ability or possibility"
+    },
+    "explanation": {
+      "ja": "「〜ことができる」は可能の意味の丁寧な言い方です。「〜れる・られる」と意味は同じで、書き言葉や丁寧な場面で好まれます。",
+      "en": "ことができる is a polite way to express ability, equivalent to the potential form 〜れる・られる. It is preferred in writing and formal situations."
+    },
+    "examples": [
+      {
+        "ja": "私は日本語を話すことができます。",
+        "reading": "わたしはにほんごをはなすことができます。",
+        "en": "I can speak Japanese."
+      },
+      {
+        "ja": "ここで写真を撮ることができません。",
+        "reading": "ここでしゃしんをとることができません。",
+        "en": "You cannot take photos here."
+      }
+    ]
+  },
+  {
+    "id": "n4-koto-ni-suru",
+    "level": "N4",
+    "title": {
+      "ja": "〜ことにする",
+      "en": "Decide to ことにする"
+    },
+    "pattern": "Verb (plain) ことにします",
+    "function": {
+      "ja": "自分で決める",
+      "en": "The subject decides to do something"
+    },
+    "explanation": {
+      "ja": "「〜ことにする」は話し手自身が決めたことを表します。計画や決意を伝えるときに使います。",
+      "en": "ことにする expresses a decision made by the subject, such as a plan or resolution the speaker has settled on."
+    },
+    "examples": [
+      {
+        "ja": "来月からジムに行くことにしました。",
+        "reading": "らいげつからジムにいくことにしました。",
+        "en": "I have decided to go to the gym from next month."
+      },
+      {
+        "ja": "今年は旅行しないことにします。",
+        "reading": "ことしはりょこうしないことにします。",
+        "en": "I have decided not to travel this year."
+      }
+    ]
+  },
+  {
+    "id": "n4-koto-ni-naru",
+    "level": "N4",
+    "title": {
+      "ja": "〜ことになる",
+      "en": "It has been decided ことになる"
+    },
+    "pattern": "Verb (plain) ことになります",
+    "function": {
+      "ja": "決まったことを示す",
+      "en": "A decision made by circumstances or others"
+    },
+    "explanation": {
+      "ja": "「〜ことになる」は周囲や状況によって決まったことを表します。自分の意志ではなく、結果として決まったときに使います。",
+      "en": "ことになる describes a decision that came from outside, such as a rule or arrangement made by others. It is not the speaker's own choice."
+    },
+    "examples": [
+      {
+        "ja": "四月から東京支社に転勤することになりました。",
+        "reading": "しがつからとうきょうしてんにてんきんすることになりました。",
+        "en": "It has been decided that I will transfer to the Tokyo branch in April."
+      },
+      {
+        "ja": "来週会議があることになりました。",
+        "reading": "らいしゅうかいぎがあることになりました。",
+        "en": "It has been arranged that there will be a meeting next week."
+      }
+    ]
+  },
+  {
+    "id": "n4-tsumori",
+    "level": "N4",
+    "title": {
+      "ja": "〜つもり",
+      "en": "Intend to つもり"
+    },
+    "pattern": "Verb (dictionary form) つもりです",
+    "function": {
+      "ja": "意図を示す",
+      "en": "States an intention to do something"
+    },
+    "explanation": {
+      "ja": "「つもり」はこれからしようと考えている気持ちを表します。辞書形は肯定、ない形は否定の意図です。",
+      "en": "つもり expresses what the speaker intends to do. Use the dictionary form for a positive intention and the ない-form for a negative one."
+    },
+    "examples": [
+      {
+        "ja": "夏休みに国へ帰るつもりです。",
+        "reading": "なつやすみにくにへかえるつもりです。",
+        "en": "I intend to go back to my country during summer break."
+      },
+      {
+        "ja": "今日はもう出かけないつもりでした。",
+        "reading": "きょうはもうでかけないつもりでした。",
+        "en": "I had intended not to go out again today."
+      }
+    ]
+  },
+  {
+    "id": "n4-to-omou",
+    "level": "N4",
+    "title": {
+      "ja": "〜と思う",
+      "en": "I think と思う"
+    },
+    "pattern": "Clause と思います",
+    "function": {
+      "ja": "意見や推量を言う",
+      "en": "Expresses opinion or conjecture"
+    },
+    "explanation": {
+      "ja": "「〜と思う」は話し者の意見や推測を表します。丁寧に言いたいときは「〜と思います」を使い、直接的な言い方をやわらげます。",
+      "en": "と思う presents an opinion or guess, and it softens statements that would sound too direct. The polite form と思います is used in most conversations."
+    },
+    "examples": [
+      {
+        "ja": "明日は雨が降ると思います。",
+        "reading": "あしたはあめがふるとおもいます。",
+        "en": "I think it will rain tomorrow."
+      },
+      {
+        "ja": "この本は面白いと思いますか。",
+        "reading": "このほんはおもしろいとおもいますか。",
+        "en": "Do you think this book is interesting?"
+      }
+    ]
+  },
+  {
+    "id": "n4-deshou",
+    "level": "N4",
+    "title": {
+      "ja": "〜でしょう",
+      "en": "Probably でしょう"
+    },
+    "pattern": "Clause でしょう",
+    "function": {
+      "ja": "推量を丁寧に言う",
+      "en": "Polite conjecture about what is likely"
+    },
+    "explanation": {
+      "ja": "「でしょう」は「たぶん〜だ」という推量を表します。確信がないことを丁寧に言うときに使います。",
+      "en": "でしょう expresses supposition, like saying 'probably'. It politely states something the speaker is not certain about."
+    },
+    "examples": [
+      {
+        "ja": "明日は晴れるでしょう。",
+        "reading": "あしたははれるでしょう。",
+        "en": "It will probably be sunny tomorrow."
+      },
+      {
+        "ja": "彼はもう着いたでしょう。",
+        "reading": "かれはもうついたでしょう。",
+        "en": "He has probably already arrived."
+      }
+    ]
+  },
+  {
+    "id": "n4-kamoshirenai",
+    "level": "N4",
+    "title": {
+      "ja": "〜かもしれません",
+      "en": "Might かもしれません"
+    },
+    "pattern": "Clause かもしれません",
+    "function": {
+      "ja": "可能性を示す",
+      "en": "Says something is possible but uncertain"
+    },
+    "explanation": {
+      "ja": "「かもしれません」は「〜の可能性もある」という意味で、確率が低いことや不確実なことを言うときに使います。",
+      "en": "かもしれません says that something might happen or might be true. The chance is lower than with でしょう."
+    },
+    "examples": [
+      {
+        "ja": "電車が遅れているかもしれません。",
+        "reading": "でんしゃがおくれているかもしれません。",
+        "en": "The train might be delayed."
+      },
+      {
+        "ja": "明日は雪が降るかもしれません。",
+        "reading": "あしたはゆきがふるかもしれません。",
+        "en": "It might snow tomorrow."
+      }
+    ]
+  },
+  {
+    "id": "n4-sugiru",
+    "level": "N4",
+    "title": {
+      "ja": "〜すぎる",
+      "en": "Too much すぎる"
+    },
+    "pattern": "Verb stem / Adjective すぎます",
+    "function": {
+      "ja": "程度が過ぎると言う",
+      "en": "Says a quality or action goes too far"
+    },
+    "explanation": {
+      "ja": "動詞のます形の語幹や形容詞に「すぎる」を付けると、程度が過ぎると言えます。い形容詞は「い」を取ります。",
+      "en": "Attach すぎる to a verb stem or an adjective to say something is excessive. For い-adjectives, drop the final い before すぎる."
+    },
+    "examples": [
+      {
+        "ja": "このかばんは高すぎます。",
+        "reading": "このかばんはたかすぎます。",
+        "en": "This bag is too expensive."
+      },
+      {
+        "ja": "昨日は食べすぎました。",
+        "reading": "きのうはたべすぎました。",
+        "en": "I ate too much yesterday."
+      }
+    ]
+  },
+  {
+    "id": "n4-yasui-nikui",
+    "level": "N4",
+    "title": {
+      "ja": "〜やすい・にくい",
+      "en": "Easy / hard to 〜やすい・にくい"
+    },
+    "pattern": "Verb stem やすい / にくい",
+    "function": {
+      "ja": "しやすさを言う",
+      "en": "Says an action is easy or difficult to do"
+    },
+    "explanation": {
+      "ja": "動詞のます形の語幹に「やすい」や「にくい」を付けると、その動作がしやすいか、しにくいかを表します。",
+      "en": "Attach やすい or にくい to a verb stem to describe how easy or hard an action is to carry out."
+    },
+    "examples": [
+      {
+        "ja": "このペンはとても書きやすいです。",
+        "reading": "このペンはとてもかきやすいです。",
+        "en": "This pen is very easy to write with."
+      },
+      {
+        "ja": "彼の字は読みにくいです。",
+        "reading": "かれのじはよみにくいです。",
+        "en": "His handwriting is hard to read."
+      }
+    ]
+  },
+  {
+    "id": "n4-kata",
+    "level": "N4",
+    "title": {
+      "ja": "〜方",
+      "en": "Way of doing 〜方"
+    },
+    "pattern": "Verb stem 方",
+    "function": {
+      "ja": "方法を示す",
+      "en": "Refers to the method or way of doing something"
+    },
+    "explanation": {
+      "ja": "動詞のます形の語幹に「方」を付けると、その動作のやり方という名詞になります。「使い方」「作り方」など生活でよく使います。",
+      "en": "Adding 方 to a verb stem turns it into a noun meaning 'the way of doing'. Words like 使い方 (how to use) and 作り方 (how to make) are common in daily life."
+    },
+    "examples": [
+      {
+        "ja": "この料理の作り方を教えてください。",
+        "reading": "このりょうりのつくりかたをおしえてください。",
+        "en": "Please tell me how to make this dish."
+      },
+      {
+        "ja": "この機械の使い方が分かりません。",
+        "reading": "このきかいのつかいかたがわかりません。",
+        "en": "I do not know how to use this machine."
+      }
+    ]
+  },
+  {
+    "id": "n4-shi",
+    "level": "N4",
+    "title": {
+      "ja": "〜し",
+      "en": "Listing reasons し"
+    },
+    "pattern": "Clause し、Clause し、…",
+    "function": {
+      "ja": "理由や特徴を並べる",
+      "en": "Lists several reasons or features"
+    },
+    "explanation": {
+      "ja": "文の終わりに「し」を付けると、理由や特徴をいくつも並べられます。最後に結論を言うことが多いです。",
+      "en": "し lets you list multiple reasons or characteristics, usually followed by a conclusion such as だから行きたい (so I want to go)."
+    },
+    "examples": [
+      {
+        "ja": "この店は安いし、おいしいし、よく行きます。",
+        "reading": "このみせはやすいし、おいしいし、よくいきます。",
+        "en": "This restaurant is cheap and tasty, so I often go."
+      },
+      {
+        "ja": "今日は疲れているし、雨も降っているし、出かけません。",
+        "reading": "きょうはつかれているし、あめもふっているし、でかけません。",
+        "en": "I am tired today and it is raining, so I will not go out."
+      }
+    ]
+  },
+  {
+    "id": "n4-ni-tsuite",
+    "level": "N4",
+    "title": {
+      "ja": "〜について",
+      "en": "About 〜について"
+    },
+    "pattern": "Noun について",
+    "function": {
+      "ja": "話題を示す",
+      "en": "Marks the topic of speech or thought"
+    },
+    "explanation": {
+      "ja": "「について」は「そのことを題材にして」という意味で、話したり考えたりする内容を示します。",
+      "en": "について marks the theme being discussed or thought about, like 'about' or 'regarding' in English."
+    },
+    "examples": [
+      {
+        "ja": "日本の文化について話しました。",
+        "reading": "にほんのぶんかについてはなしました。",
+        "en": "We talked about Japanese culture."
+      },
+      {
+        "ja": "この問題についてどう思いますか。",
+        "reading": "このもんだいについてどうおもいますか。",
+        "en": "What do you think about this issue?"
+      }
+    ]
+  },
+  {
+    "id": "n4-toshite",
+    "level": "N4",
+    "title": {
+      "ja": "〜として",
+      "en": "As / in the role of として"
+    },
+    "pattern": "Noun として",
+    "function": {
+      "ja": "資格や立場を示す",
+      "en": "Marks a role, capacity or qualification"
+    },
+    "explanation": {
+      "ja": "「として」は「〜の立場で」「〜の資格で」という意味です。役割を示すときに使います。",
+      "en": "として means 'in the capacity of' or 'as'. It clarifies the role or position from which something is done."
+    },
+    "examples": [
+      {
+        "ja": "彼は医者として有名です。",
+        "reading": "かれはいしゃとしてゆうめいです。",
+        "en": "He is famous as a doctor."
+      },
+      {
+        "ja": "留学生として日本に来ました。",
+        "reading": "りゅうがくせいとしてにほんにきました。",
+        "en": "I came to Japan as an international student."
+      }
+    ]
+  },
+  {
+    "id": "n4-aida",
+    "level": "N4",
+    "title": {
+      "ja": "〜間に",
+      "en": "During / while 〜間に"
+    },
+    "pattern": "Clause / Noun の 間に、…",
+    "function": {
+      "ja": "ある時間の中で行う",
+      "en": "Marks an action done within a time span"
+    },
+    "explanation": {
+      "ja": "「間に」はある一定の時間の中で何かが行われることを表します。動作の前後関係をはっきりしたいときに便利です。",
+      "en": "間に marks an action completed within a certain time span, such as while someone was out or during a stay abroad."
+    },
+    "examples": [
+      {
+        "ja": "私が留守の間に、友だちが来ました。",
+        "reading": "わたしがるすのあいだに、ともだちがきました。",
+        "en": "A friend came while I was out."
+      },
+      {
+        "ja": "夏休みの間に本を三冊読みました。",
+        "reading": "なつやすみのあいだにほんをさんさつよみました。",
+        "en": "I read three books during the summer holidays."
+      }
+    ]
+  },
+  {
+    "id": "n4-teiku-kuru",
+    "level": "N4",
+    "title": {
+      "ja": "〜ていく・〜てくる",
+      "en": "Change over time 〜ていく・〜てくる"
+    },
+    "pattern": "Verb て-form いきます / きます",
+    "function": {
+      "ja": "変化や継続の方向を示す",
+      "en": "Shows change or continuation toward/away from now"
+    },
+    "explanation": {
+      "ja": "「ていく」はこれから変わっていくこと、「てくる」は今まで変わってきたことを表します。空間の移動にも使えます。",
+      "en": "ていく describes a change that will continue into the future, while てくる describes something that has been changing up to now. Both also express physical movement."
+    },
+    "examples": [
+      {
+        "ja": "これから人口は減っていきます。",
+        "reading": "これからじんこうはへっていきます。",
+        "en": "The population will keep decreasing from now on."
+      },
+      {
+        "ja": "最近、日本語が話せるようになってきました。",
+        "reading": "さいきん、にほんごがはなせるようになってきました。",
+        "en": "Lately, I have become able to speak Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n4-ta-bakari",
+    "level": "N4",
+    "title": {
+      "ja": "〜たばかり",
+      "en": "Just did たばかり"
+    },
+    "pattern": "Verb た-form ばかり",
+    "function": {
+      "ja": "直前であることを示す",
+      "en": "Says something happened only a short time ago"
+    },
+    "explanation": {
+      "ja": "「〜たばかり」は動作が終わってまだ時間が経っていないことを表します。話し手の感覚で近いと判断します。",
+      "en": "たばかり means an action has just been completed and not much time has passed. How recent is up to the speaker's perception."
+    },
+    "examples": [
+      {
+        "ja": "昼ごはんを食べたばかりです。",
+        "reading": "ひるごはんをたべたばかりです。",
+        "en": "I have just eaten lunch."
+      },
+      {
+        "ja": "彼は起きたばかりのようです。",
+        "reading": "かれはおきたばかりのようです。",
+        "en": "He seems to have just woken up."
+      }
+    ]
+  },
+  {
+    "id": "n4-tokoro",
+    "level": "N4",
+    "title": {
+      "ja": "〜ところ",
+      "en": "About to / just did ところ"
+    },
+    "pattern": "Verb (dict. / た-form / て-form いる) ところ",
+    "function": {
+      "ja": "動作の段階を示す",
+      "en": "Shows the stage of an action: about to, in progress, or just done"
+    },
+    "explanation": {
+      "ja": "辞書形＋「ところ」はこれからする、て形＋「ているところ」はしている最中、た形＋「ところ」はちょうど終わったことを表します。",
+      "en": "The dictionary form plus ところ means about to do, ているところ means in the middle of doing, and たところ means just finished doing."
+    },
+    "examples": [
+      {
+        "ja": "今から出かけるところです。",
+        "reading": "いまからでかけるところです。",
+        "en": "I am just about to go out."
+      },
+      {
+        "ja": "ちょうどごはんを食べたところです。",
+        "reading": "ちょうどごはんをたべたところです。",
+        "en": "I have just finished eating."
+      }
+    ]
+  },
+  {
+    "id": "n4-naide",
+    "level": "N4",
+    "title": {
+      "ja": "〜ないで",
+      "en": "Without doing ないで"
+    },
+    "pattern": "Verb ない-form ないで、…",
+    "function": {
+      "ja": "〜しない状態で次をすると示す",
+      "en": "Does the next action without doing the first"
+    },
+    "explanation": {
+      "ja": "「ないで」は前の動作をしないまま、次のことをすることを表します。「朝ごはんを食べないで学校へ行きました」のように使います。",
+      "en": "ないで means doing the second action without doing the first, as in going to school without having breakfast."
+    },
+    "examples": [
+      {
+        "ja": "昨日は朝ごはんを食べないで出ました。",
+        "reading": "きのうはあさごはんをたべないででました。",
+        "en": "Yesterday I left without eating breakfast."
+      },
+      {
+        "ja": "勉強しないで遊んでいます。",
+        "reading": "べんきょうしないであそんでいます。",
+        "en": "He is playing without studying."
+      }
+    ]
+  },
+  {
+    "id": "n4-passive",
+    "level": "N4",
+    "title": {
+      "ja": "〜られる（受身）",
+      "en": "Passive られる"
+    },
+    "pattern": "Verb passive form られます",
+    "function": {
+      "ja": "〜されることを示す",
+      "en": "Says someone is affected by another's action"
+    },
+    "explanation": {
+      "ja": "受身形は主語が他の人の動作を受けることを表します。動作をする人には「〜に」を使います。被害のニュアンスを含むこともあります。",
+      "en": "The passive form shows that the subject receives someone else's action. The doer is marked with に. It can also imply that the subject suffered as a result."
+    },
+    "examples": [
+      {
+        "ja": "私は先生に褒められました。",
+        "reading": "わたしはせんせいにほめられました。",
+        "en": "I was praised by the teacher."
+      },
+      {
+        "ja": "財布を盗まれました。",
+        "reading": "さいふをぬすまれました。",
+        "en": "My wallet was stolen."
+      }
+    ]
+  },
+  {
+    "id": "n4-causative",
+    "level": "N4",
+    "title": {
+      "ja": "〜させる（使役）",
+      "en": "Causative させる"
+    },
+    "pattern": "Verb causative form させます",
+    "function": {
+      "ja": "〜に〜させる",
+      "en": "Makes or lets someone do something"
+    },
+    "explanation": {
+      "ja": "使役形は誰かに何かをさせる、または許すことを表します。命令のときは「〜に〜をさせる」、許可のときは「〜させてもらう」を使うことが多いです。",
+      "en": "The causative form means making or letting someone do something. The person made to act is marked with に."
+    },
+    "examples": [
+      {
+        "ja": "母は子供に野菜を食べさせます。",
+        "reading": "はははこどもにやさいをたべさせます。",
+        "en": "The mother makes her child eat vegetables."
+      },
+      {
+        "ja": "少し休ませてください。",
+        "reading": "すこしやすませてください。",
+        "en": "Please let me rest a little."
+      }
+    ]
+  },
+  {
+    "id": "n4-tara",
+    "level": "N4",
+    "title": {
+      "ja": "〜たら",
+      "en": "If / when たら"
+    },
+    "pattern": "Verb た-form ら、…",
+    "function": {
+      "ja": "条件を示す",
+      "en": "Expresses a conditional 'if' or temporal 'when'"
+    },
+    "explanation": {
+      "ja": "「たら」は一つのことが起きたら次のことが起こるという条件を表します。実際に起きる場合も、仮定の場合も両方使えます。",
+      "en": "たら sets a condition: once the first thing happens, the second follows. It works for real events and hypothetical ones alike."
+    },
+    "examples": [
+      {
+        "ja": "時間があったら、映画を見に行きます。",
+        "reading": "じかんがあったら、えいがをみにいきます。",
+        "en": "If I have time, I will go see a movie."
+      },
+      {
+        "ja": "駅に着いたら、電話してください。",
+        "reading": "えきについたら、でんわしてください。",
+        "en": "Please call me when you arrive at the station."
+      }
+    ]
+  },
+  {
+    "id": "n4-nara",
+    "level": "N4",
+    "title": {
+      "ja": "〜なら",
+      "en": "If it's the case that なら"
+    },
+    "pattern": "Noun / Clause なら、…",
+    "function": {
+      "ja": "相手の話を受けて条件を示す",
+      "en": "Responds to the other person's idea with a condition"
+    },
+    "explanation": {
+      "ja": "「なら」は相手が言ったことや既に出た情報を受けて、「それなら」と言うときに使います。文の後半で意見や助言を述べます。",
+      "en": "なら picks up on what the other person said and answers with advice or an opinion about that case, like 'if that's the situation, then...'."
+    },
+    "examples": [
+      {
+        "ja": "日本に行くなら、京都がおすすめです。",
+        "reading": "にほんにいくなら、きょうとがおすすめです。",
+        "en": "If you are going to Japan, I recommend Kyoto."
+      },
+      {
+        "ja": "辞書を買うなら、駅前の本屋が安いですよ。",
+        "reading": "じしょをかうなら、えきまえのほんやがやすいですよ。",
+        "en": "If you buy a dictionary, the bookstore in front of the station is cheap."
+      }
+    ]
+  },
+  {
+    "id": "n4-temo",
+    "level": "N4",
+    "title": {
+      "ja": "〜ても",
+      "en": "Even if ても"
+    },
+    "pattern": "Verb て-form も、…",
+    "function": {
+      "ja": "逆の結果でも成り立つ",
+      "en": "Says the result holds even under the condition"
+    },
+    "explanation": {
+      "ja": "「ても」は「その条件が成り立っても、結果は変わらない」という意味です。許可の「〜てもいい」とは形が同じなので注意しましょう。",
+      "en": "ても means that even if the condition happens, the result stays the same. Be careful not to confuse it with the permission pattern てもいい."
+    },
+    "examples": [
+      {
+        "ja": "雨が降っても、試合はあります。",
+        "reading": "あめがふっても、しあいはあります。",
+        "en": "Even if it rains, the game will be held."
+      },
+      {
+        "ja": "高くても、この靴を買います。",
+        "reading": "たかくても、このくつをかいます。",
+        "en": "Even if they are expensive, I will buy these shoes."
+      }
+    ]
+  },
+  {
+    "id": "n4-you-ni",
+    "level": "N4",
+    "title": {
+      "ja": "〜ように",
+      "en": "So that 〜ように"
+    },
+    "pattern": "Verb (non-volitional) ように、…",
+    "function": {
+      "ja": "目標や願いを示す",
+      "en": "Expresses a goal, hope or habitual change"
+    },
+    "explanation": {
+      "ja": "「ように」は目的や願いを表します。可能形やない形など、意志のない動詞と一緒に使い、「〜が成立するように」と言います。",
+      "en": "ように states a goal or hope. It attaches to non-volitional forms such as the potential or the ない-form, meaning 'so that X can happen'."
+    },
+    "examples": [
+      {
+        "ja": "忘れないように、メモを書きました。",
+        "reading": "わすれないように、メモをかきました。",
+        "en": "I wrote a note so that I would not forget."
+      },
+      {
+        "ja": "よく聞こえるように、大きい声で話します。",
+        "reading": "よくきこえるように、おおきいこえではなします。",
+        "en": "I speak loudly so that everyone can hear well."
+      }
+    ]
+  },
+  {
+    "id": "n4-mitai",
+    "level": "N4",
+    "title": {
+      "ja": "〜みたい",
+      "en": "Seems like みたい"
+    },
+    "pattern": "Noun / Verb (plain) みたいです",
+    "function": {
+      "ja": "推量を柔らかく言う",
+      "en": "A softer, casual way to say something seems so"
+    },
+    "explanation": {
+      "ja": "「みたい」は見た目や情報から「たぶん〜だ」と推測する言い方です。「〜ようだ」の会話的な形です。名詞にも動詞にも付きます。",
+      "en": "みたい is the conversational equivalent of ようだ, used to guess based on appearance or information. It attaches to nouns and plain verbs."
+    },
+    "examples": [
+      {
+        "ja": "彼は疲れているみたいです。",
+        "reading": "かれはつかれているみたいです。",
+        "en": "He seems to be tired."
+      },
+      {
+        "ja": "あの人は先生みたいですね。",
+        "reading": "あのひとはせんせいみたいですね。",
+        "en": "That person looks like a teacher, doesn't he?"
+      }
     ]
   }
 ]
